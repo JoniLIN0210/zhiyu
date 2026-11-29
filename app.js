@@ -1168,19 +1168,13 @@ const CONTACT = 'linjunru0210@gmail.com';
 function renderFoot() {
   const d = today(), so = solar(d);
   $('#foot').innerHTML = `<div class="page">
-    <div class="foot-top">
-      <div class="foot-logo"><b>植遇</b><span>Zhiyu — A field guide to everyday plants</span></div>
-      <p class="foot-say">一本关于身边植物的图鉴。<br>认识它，记住它，在四季里与它重逢。</p>
+    <div class="foot-row">
+      <div class="foot-id"><b>植遇</b><span>一本关于身边植物的图鉴</span></div>
+      <p class="foot-src">照片来自 Wikimedia Commons，资料整理自维基百科、中国植物志等公开资料，遇见笔记由 DeepSeek 提供。<button class="u" id="credits">图片来源</button></p>
+      <p class="foot-me">由 Joni 设计与编辑。疑问与合作，欢迎来信<br><a href="mailto:${CONTACT}">${CONTACT}</a></p>
     </div>
-    <div class="foot-cols">
-      <div><h6>栏目 · Sections</h6><nav class="foot-nav">${TABS.map(([id, name]) => `<button data-ft="${id}">${name}</button>`).join('')}</nav></div>
-      <div><h6>本刊 · About</h6><p>收录 ${PLANTS.length} 种植物，分为 ${CATS.length} 类；花历按二十四节气编排，遇见手记只保存在你自己的浏览器里。</p></div>
-      <div><h6>出处 · Sources</h6><p>照片来自 Wikimedia Commons，按知识共享许可使用。资料整理自维基百科、中国植物志等公开资料。遇见笔记与看图猜名由 DeepSeek 提供。</p><button class="u" id="credits">全部图片来源</button></div>
-      <div><h6>来信 · Contact</h6><p>植遇由 Joni 设计与编辑。<br>疑问、建议或合作，欢迎来信：</p><a class="foot-mail" href="mailto:${CONTACT}">${CONTACT}</a></div>
-    </div>
-    <div class="foot-bot"><span>© ${d.getFullYear()} 植遇 Zhiyu · Designed by Joni</span><span>Vol. ${String(d.getFullYear()).slice(2)} — No. ${weekNo(d)} · ${so.cur}</span><button id="ftTop">回到封面 ↑</button></div>
+    <div class="foot-bot"><span>© ${d.getFullYear()} 植遇 Zhiyu</span><span>Vol. ${String(d.getFullYear()).slice(2)} — No. ${weekNo(d)} · ${so.cur}</span><button id="ftTop">回到顶部 ↑</button></div>
   </div>`;
-  $$('[data-ft]').forEach(b => b.onclick = () => go(b.dataset.ft));
   $('#credits').onclick = openCredits;
   $('#ftTop').onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
 }

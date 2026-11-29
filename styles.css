@@ -1030,37 +1030,42 @@ h1.nameless, h3.nameless, h4.nameless { color: var(--ink2); }
   .mine-sec { margin-top: 64px; }
 }
 
-/* ───────── v10 封底：深绿色，全站共用；不放装饰图案 ───────── */
-.foot { position: relative; margin-top: 140px; background: #1A3B2E; color: rgba(255,255,255,.88); overflow: hidden; }
-.foot.grain::after { mix-blend-mode: overlay; opacity: .35; }
-.foot > .page { position: relative; z-index: 1; padding-top: 104px; padding-bottom: 36px; }
-.foot-top { display: grid; grid-template-columns: 7fr 5fr; gap: 64px; align-items: end; padding-bottom: 60px; border-bottom: 1px solid rgba(255,255,255,.2); }
-.foot-logo b { display: block; font-family: "Zhiyu Logo", "Hiragino Mincho ProN", var(--serif); font-weight: 400; font-size: clamp(110px, 13vw, 200px); line-height: .88; letter-spacing: .08em; color: #fff; }
-.foot-logo span { display: block; margin-top: 22px; font-family: var(--latin); font-style: italic; font-size: 19px; color: rgba(255,255,255,.55); }
-.foot-say { font-family: var(--serif); font-weight: 300; font-size: 22px; line-height: 1.95; color: rgba(255,255,255,.9); }
-.foot-cols { display: grid; grid-template-columns: 2fr 3fr 3fr 3fr; gap: 56px; padding: 48px 0 72px; }
-.foot-cols h6 { font-size: 10.5px; font-weight: 600; letter-spacing: .24em; color: rgba(255,255,255,.5); margin-bottom: 18px; }
-.foot-cols p { font-size: 13.5px; line-height: 2; color: rgba(255,255,255,.78); }
-.foot-nav button { display: block; font-family: var(--serif); font-size: 18px; line-height: 2.05; color: rgba(255,255,255,.9); transition: color .2s, transform .3s var(--ease); }
-.foot-nav button:hover { color: #fff; transform: translateX(4px); }
-.foot .u { margin-top: 12px; font-size: 13px; color: rgba(255,255,255,.85); border-bottom: 1px solid rgba(255,255,255,.35); padding-bottom: 2px; }
-.foot-mail { text-decoration: none; display: inline-block; margin-top: 12px; font-family: var(--latin); font-size: 20px; color: #fff; border-bottom: 1px solid rgba(255,255,255,.35); padding-bottom: 3px; transition: border-color .2s; word-break: break-all; }
-.foot .u:hover, .foot-mail:hover { border-color: #fff; color: #fff; }
-.foot-bot { display: flex; justify-content: space-between; align-items: center; gap: 12px 24px; flex-wrap: wrap; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.2); font-size: 11px; letter-spacing: .16em; color: rgba(255,255,255,.5); }
-.foot-bot button { font-size: 11px; letter-spacing: .16em; color: rgba(255,255,255,.7); }
-.foot-bot button:hover { color: #fff; }
-@media (max-width: 1180px) { .foot-cols { grid-template-columns: 1fr 1fr; gap: 44px 40px; } }
+/* ───────── v10 封底：低调的版权页，和正文同宽 ───────── */
+.foot { margin-top: 120px; }
+.foot > .page { padding-top: 0; padding-bottom: 40px; }
+.foot-row { display: grid; grid-template-columns: 3fr 5fr 4fr; gap: 48px; align-items: start; padding: 30px 0 34px; border-top: 1px solid var(--ink); }
+.foot-id b { display: block; font-family: "Zhiyu Logo", "Hiragino Mincho ProN", var(--serif); font-weight: 400; font-size: 26px; letter-spacing: .1em; color: var(--spot); line-height: 1.2; }
+.foot-id span { display: block; margin-top: 6px; font-size: 12px; color: var(--mute); letter-spacing: .06em; }
+.foot-src, .foot-me { font-size: 12.5px; line-height: 1.95; color: var(--ink2); }
+.foot .u { margin-left: 6px; font-size: 12.5px; color: var(--ink2); border-bottom: 1px solid var(--rule); }
+.foot-me a { font-family: var(--latin); font-size: 15px; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); transition: border-color .2s, color .2s; }
+.foot .u:hover, .foot-me a:hover { color: var(--spot); border-color: var(--spot); }
+.foot-bot { display: flex; justify-content: space-between; align-items: center; gap: 8px 24px; flex-wrap: wrap; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 10.5px; letter-spacing: .16em; color: var(--mute); }
+.foot-bot button { font-size: 10.5px; letter-spacing: .16em; color: var(--mute); }
+.foot-bot button:hover { color: var(--ink); }
 @media (max-width: 760px) {
   .main { padding-bottom: 0; }
-  .foot { margin-top: 96px; }
-  .foot > .page { padding-top: 64px; padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
-  .foot-top { grid-template-columns: 1fr; gap: 26px; padding-bottom: 40px; }
-  .foot-logo b { font-size: 96px; }
-  .foot-logo span { font-size: 15px; margin-top: 16px; }
-  .foot-say { font-size: 17.5px; }
-  .foot-cols { grid-template-columns: 1fr 1fr; gap: 36px 20px; padding: 36px 0 48px; }
-  .foot-cols > div:nth-child(n+3) { grid-column: 1 / -1; }
-  .foot-nav button { font-size: 17px; }
-  .foot-mail { font-size: 18px; }
-  .foot-bot { flex-direction: column; align-items: flex-start; }
+  .foot { margin-top: 80px; }
+  .foot > .page { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+  .foot-row { grid-template-columns: 1fr; gap: 14px; padding: 24px 0 22px; }
+  .foot-bot { flex-direction: column; align-items: flex-start; gap: 6px; }
 }
+
+/* ───────── v10 图鉴索引：悬停照片放在中间空白处，不挡英文；行不再位移；去掉重复的横线 ───────── */
+.index { border-top: 0; }
+.index .r:hover { padding-left: 0; }
+.index .r h3, .index .r .n { transition: color .3s; }
+.index .r:hover h3, .index .r:hover .n { color: var(--spot); }
+.index .float { right: auto; left: 46%; width: 230px; }
+
+/* ───────── v10 此刻正当时：主图和右侧两张等高，下面一排四张 ───────── */
+.ed .feat { grid-row: auto; display: flex; flex-direction: column; }
+.ed .feat .ph { flex: 1; aspect-ratio: auto; min-height: 380px; }
+.ed .side { grid-template-columns: 1fr; gap: 36px; }
+.ed .side .ph { aspect-ratio: 16 / 10; }
+@media (max-width: 1180px) {
+  .ed .feat .ph { flex: none; aspect-ratio: 4 / 3; min-height: 0; }
+  .ed .side { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .ed .side .ph { aspect-ratio: 4 / 5; }
+}
+@media (max-width: 760px) { .index .r .thumb { position: relative; overflow: hidden; } }
