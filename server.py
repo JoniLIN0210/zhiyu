@@ -1,14 +1,15 @@
 """植遇 · 后台服务（本地开发和阿里云函数计算共用这一份）
 - /api/status    识别服务是否已配置、今天还剩几次
 - /api/config    保存 DeepSeek API Key（仅本地模式；公开模式下关闭）
-- /api/identify  把照片转发给 DeepSeek（deepseek-flash 看图）并返回 JSON
+- /api/guess     看图猜名字：返回最多 3 个候选（仅供参考，用户自己确认）
+- /api/note      为一次遇见写「遇见笔记」：用户给出名字，照片只用来描写细节
 - /api/lookup    按植物名请 DeepSeek 查询
 
 本地运行：python3 server.py [--port 8803]
 公开模式（阿里云函数计算 Web 函数）：环境变量 ZHIYU_PUBLIC=1，监听 0.0.0.0:$FC_SERVER_PORT（默认 9000）
   DEEPSEEK_API_KEY   DeepSeek Key（只在云端后台填写）
   ALLOWED_ORIGINS    允许调用接口的网页地址，逗号分隔
-  PER_IP_DAILY       每个访客每天可用次数（默认 5）
+  PER_IP_DAILY       每个访客每天可用次数（默认 10；猜名字和写笔记各算 1 次）
   GLOBAL_DAILY       全站每天可用次数（默认 200）
 """
 import datetime, json, os, ssl, sys, threading, time, urllib.error, urllib.request
@@ -21,7 +22,7 @@ MODEL = 'deepseek-flash'
 CTX = ssl.create_default_context(cafile='/etc/ssl/cert.pem') if os.path.exists('/etc/ssl/cert.pem') else ssl.create_default_context()
 PUBLIC = os.environ.get('ZHIYU_PUBLIC') == '1'
 ALLOWED = [o.strip().rstrip('/') for o in os.environ.get('ALLOWED_ORIGINS', 'https://jonilin0210.github.io').split(',') if o.strip()]
-PER_IP = int(os.environ.get('PER_IP_DAILY', '5'))
+PER_IP = int(os.environ.get('PER_IP_DAILY', '10'))
 GLOBAL = int(os.environ.get('GLOBAL_DAILY', '200'))
 
 
@@ -64,8 +65,18 @@ def load_conf():
         return {}
 
 
+def dotenv_key():
+    """本地开发时直接读同目录 .env 里的 ZHIYU_DEEPSEEK_KEY（.env 不进 Git，也不会上传到函数计算）。"""
+    try:
+        for line in open(os.path.join(ROOT, '.env')):
+            if line.startswith('ZHIYU_DEEPSEEK_KEY='): return line.split('=', 1)[1].strip()
+    except Exception:
+        pass
+    return ''
+
+
 def api_key():
-    return os.environ.get('DEEPSEEK_API_KEY') or load_conf().get('deepseek_api_key', '')
+    return os.environ.get('DEEPSEEK_API_KEY') or load_conf().get('deepseek_api_key', '') or ('' if PUBLIC else dotenv_key())
 
 
 def library_lines():
@@ -167,6 +178,77 @@ def identify(image_b64=None, name=None):
     return 200, result
 
 
+GUESS_PROMPT = """你帮植物手账 App「植遇」看图猜植物的名字。只输出一个 json 对象，格式：
+{"is_plant": true, "candidates": [{"name_cn": "中文名", "name_latin": "学名", "confidence": "high"}], "seen": "一句话描述照片里看到的植物特征"}
+规则：
+- candidates 按可能性从高到低，最多 3 个；外形相近的品种都列出来，不要只给一个。
+- 中文名用国内最通行的叫法，花市俗名和正式名不同时写成「正式名（俗名）」。
+- confidence 只能是 high / medium / low，宁可保守。
+- 照片里没有植物时 is_plant 为 false，candidates 为空数组，seen 写看到了什么。"""
+
+NOTE_EXAMPLE = {'note': '……', 'name_latin': '……', 'family_cn': '……', 'category': 'tree',
+                'facts': ['……', '……', '……'], 'persona': '……', 'kin': '……', 'care_tip': ''}
+
+
+def note_prompt(full):
+    extra = f"""
+另外补充这种植物的资料（用户的图鉴里没有它）：name_latin 学名，family_cn 科名，category 从 {CATS} 中选一个，
+facts 正好 3 条有可靠来源的事实（不确定的数字宁可不写），persona 是它第一人称的一两句自我介绍，
+kin 一句话说它和哪些常见植物同科或同属，care_tip 适合家养就给一句养护建议否则留空。
+如果这个名字不是一种植物，note 留空并加上 "is_plant": false。
+输出格式示例：{json.dumps(NOTE_EXAMPLE, ensure_ascii=False)}""" if full else """
+输出格式：{"note": "……"}"""
+    return f"""你是植物杂志「植遇」的编辑，为读者的一次植物遇见写一段「遇见笔记」，印在他自己的手账页上。只输出一个 json 对象。
+
+写 note 的要求：
+- 2 到 3 句，70 到 110 个字，简体中文，像杂志图注一样克制、具体、有画面，不用感叹号，不写口号和鸡汤。
+- 植物名以用户给的为准，不要质疑或改名。照片只用来描写这一株此刻的样子（颜色、花叶的状态、周围环境），看不清就不写照片细节。
+- 结合日期和节气，再自然带出一个关于这种植物的真实知识点；给了「已核对的资料」时只能从中选，没给时只写你非常确定的常识。不编造诗句、数据和研究。
+- 用第二人称「你」或不出现人称都可以，不要写「我」。{extra}"""
+
+
+def call_deepseek(system, user_content, max_tokens=1200):
+    key = api_key()
+    if not key:
+        return 400, {'error': 'no_key', 'message': '还没有配置 DeepSeek API Key'}
+    body = {'model': MODEL, 'messages': [{'role': 'system', 'content': system}, {'role': 'user', 'content': user_content}],
+            'thinking': {'type': 'disabled'}, 'response_format': {'type': 'json_object'}, 'max_tokens': max_tokens}
+    req = urllib.request.Request(API, data=json.dumps(body).encode(), method='POST', headers={
+        'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key})
+    t0 = time.time()
+    try:
+        with urllib.request.urlopen(req, timeout=90, context=CTX) as r:
+            data = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        msg = {401: 'AI 服务的 Key 无效。', 402: 'AI 服务余额不足。', 429: '请求太频繁，稍后再试。'}.get(e.code, f'AI 服务返回错误（{e.code}）')
+        return 502, {'error': 'upstream', 'status': e.code, 'message': msg}
+    except Exception as e:
+        return 502, {'error': 'network', 'message': '连不上 AI 服务，稍后再试。', 'detail': str(e)[:200]}
+    choice = data['choices'][0]
+    content = (choice['message'].get('content') or '').strip()
+    try:
+        result = json.loads(content)
+    except Exception:
+        return 502, {'error': 'bad_json', 'message': 'AI 返回的内容不完整，再试一次。'}
+    result['_meta'] = {'model': MODEL, 'seconds': round(time.time() - t0, 1)}
+    return 200, result
+
+
+def guess(image_b64):
+    return call_deepseek(GUESS_PROMPT, [
+        {'type': 'image_url', 'image_url': {'url': 'data:image/jpeg;base64,' + image_b64}},
+        {'type': 'text', 'text': '猜猜这是什么植物，按要求输出 json。'}], max_tokens=500)
+
+
+def write_note(name, latin='', in_library=False, image_b64='', date='', term='', place='', known=None):
+    facts = f'植物：{name}' + (f'（{latin}）' if latin else '') + f'\n日期：{date or "今天"}' + (f'，节气：{term}' if term else '') + (f'\n地点：{place}' if place else '')
+    if known:   # 图鉴里核对过的资料：知识点只能从这里选，避免 AI 自己编
+        facts += '\n已核对的资料（知识点只能从这里选一条改写，不要添加别的说法和数字）：\n' + '\n'.join('- ' + str(k)[:200] for k in known[:6])
+    content = ([{'type': 'image_url', 'image_url': {'url': 'data:image/jpeg;base64,' + image_b64}}] if image_b64 else []) + [
+        {'type': 'text', 'text': facts + ('\n这是我拍下的照片。' if image_b64 else '\n没有照片。') + '按要求输出 json。'}]
+    return call_deepseek(note_prompt(not in_library), content, max_tokens=500 if in_library else 1400)
+
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *a, **kw):
         super().__init__(*a, directory=ROOT, **kw)
@@ -230,6 +312,27 @@ class Handler(SimpleHTTPRequestHandler):
                 json.dump(conf, f)
             os.chmod(CONF, 0o600)
             return self.send_json(200, {'configured': bool(api_key())})
+        if self.path in ('/api/guess', '/api/note'):
+            img = (body.get('image') or '')[:3_000_000]
+            name = (body.get('name') or '').strip()[:40]
+            if self.path == '/api/guess' and not img:
+                return self.send_json(400, {'message': '没有收到图片'})
+            if self.path == '/api/note' and not name:
+                return self.send_json(400, {'message': '没有收到植物名'})
+            ip = self.client_ip()
+            over = QUOTA.take(ip)
+            if over:
+                return self.send_json(429, {'error': 'quota_' + over, 'message': f'今天的 AI 次数用完了（每人每天 {PER_IP} 次），明天再来。记录照常可以保存。'
+                                            if over == 'ip' else '今天全站的 AI 次数已经用完，明天再来。记录照常可以保存。'})
+            if self.path == '/api/guess':
+                code, obj = guess(img)
+            else:
+                code, obj = write_note(name, str(body.get('latin') or '')[:80], bool(body.get('inLibrary')), img,
+                                       str(body.get('date') or '')[:20], str(body.get('term') or '')[:6], str(body.get('place') or '')[:40],
+                                       [k for k in (body.get('known') or []) if isinstance(k, str)][:6])
+            if code != 200: QUOTA.refund(ip)
+            else: obj['_remaining'] = QUOTA.remaining(ip)
+            return self.send_json(code, obj)
         if self.path in ('/api/identify', '/api/lookup'):
             img = body.get('image') or '' if self.path == '/api/identify' else ''
             name = (body.get('name') or '').strip()[:40] if self.path == '/api/lookup' else ''

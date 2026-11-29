@@ -32,7 +32,7 @@ resources:
         PATH: /var/fc/lang/python3.10/bin:/usr/local/bin:/usr/bin:/bin
         ZHIYU_PUBLIC: '1'
         ALLOWED_ORIGINS: https://jonilin0210.github.io
-        PER_IP_DAILY: '5'
+        PER_IP_DAILY: '10'
         GLOBAL_DAILY: '200'
         DEEPSEEK_API_KEY: ${env('ZHIYU_DEEPSEEK_KEY')}
       triggers:

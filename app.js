@@ -64,9 +64,6 @@ async function refreshSvc() {
   SVC.down = !!API && !(SVC.server && SVC.configured);
   const d = $('#svcDot'); if (d) d.classList.toggle('ok', SVC.configured);
 }
-const MAINT_HTML = `<h2>识别服务暂时维护中</h2><p>拍照识别和 AI 查询暂时用不了，通常很快就会恢复。图鉴、花历、问答和你的植物记录都可以照常使用。</p>
-  <button class="btn ink" id="maintGo">去翻图鉴</button>`;
-function showMaint() { const sh = openSheet(MAINT_HTML); $('#maintGo', sh).onclick = () => { closeSheet(); go('atlas'); }; }
 
 // ───────────────────────── 通用 UI
 function toast(html) {
@@ -118,7 +115,7 @@ let current = 'home';
 function renderNav() {
   $('#nav').innerHTML = TABS.map(([id, name]) => `<button data-tab="${id}" class="${current === id ? 'on' : ''}">${name}</button>`).join('');
   const t = TABS.map(([id, name, icon]) => `<button class="tab ${current === id ? 'on' : ''}" data-tab="${id}">${ic(icon)}${name}</button>`);
-  t.splice(2, 0, `<button class="tab cam" data-cam>${ic('cam')}识别</button>`);
+  t.splice(2, 0, `<button class="tab cam" data-cam>${ic('cam')}记录</button>`);
   $('#tabbar').innerHTML = t.join('');
   $$('[data-tab]').forEach(b => b.onclick = () => go(b.dataset.tab));
   $$('#tabbar [data-cam]').forEach(b => b.onclick = openCamSheet);
@@ -275,7 +272,7 @@ function renderHome() {
     <footer class="colophon band grain">
       <div><div class="word"><b>植遇</b><span>Zhiyu</span></div><p style="margin-top:10px">一本关于身边植物的图鉴。拍下遇见的植物，认识它，记住它。</p></div>
       <div><h5>图片</h5>植物照片来自 Wikimedia Commons，按各自的知识共享协议使用，作者署名见每张图下方。<br><button id="credits">全部图片来源</button></div>
-      <div><h5>内容</h5>冷知识与问答整理自维基百科、中国植物志等公开资料，每篇文章末尾列有来源；拍照识别由 DeepSeek 提供。</div>
+      <div><h5>内容</h5>冷知识与问答整理自维基百科、中国植物志等公开资料，每篇文章末尾列有来源；遇见笔记和看图猜名由 DeepSeek 提供。</div>
     </footer>`;
 
   const v = $('#v-home'); bind(v);
@@ -387,7 +384,7 @@ function renderAtlasBody() {
   const list = atlasList();
   $('#atlasN').textContent = `${list.length} species`;
   const body = $('#atlasBody');
-  if (!list.length) { body.innerHTML = `<div class="nores">没有找到"${esc(atlas.q)}"<small>换个名字试试，或者直接拍照识别。</small></div>`; return; }
+  if (!list.length) { body.innerHTML = `<div class="nores">没有找到"${esc(atlas.q)}"<small>换个名字试试。遇见了也可以拍下来，记一页手记。</small></div>`; return; }
   body.innerHTML = atlas.view === 'grid'
     ? `<div class="grid4">${list.map((p, i) => item(p, `${esc(p.family)} · ${catOf(p.cat).name}`).replace('class="item', `style="animation-delay:${Math.min(i, 12) * 30}ms" class="item`)).join('')}</div>`
     : `<table class="tbl"><thead><tr><th>编号</th><th></th><th>中文名</th><th>学名</th><th class="hide-m">科</th><th class="hide-m">分类</th><th class="hide-m">观赏期</th><th class="hide-m">状态</th></tr></thead><tbody>
@@ -521,7 +518,7 @@ function openDetail(id) {
 }
 
 function meetSheet(p, after) {
-  const sh = openSheet(`<h2>在哪儿遇见了${esc(p.cn)}？</h2><p>记下地点，图鉴和足迹里都会留下这一页。</p>
+  const sh = openSheet(`<h2>在哪儿遇见了${esc(p.cn)}？</h2><p>记下地点，遇见手记里会多一页。想放自己拍的照片，可以用「记一次遇见」。</p>
     <div class="field"><label>地点（选填）</label><input id="mPlace" placeholder="比如：小区门口、公司楼下、西湖边"></div>
     <div class="field"><label>一句话（选填）</label><input id="mNote" placeholder="比如：叶子黄透了"></div>
     <button class="btn ink" id="mOk">${ic('pin')}记下这次遇见</button>`);
@@ -562,77 +559,93 @@ function addToGarden(plantId, after) {
 // 选一种自己在养的植物：全部 251 种都能搜，适合家养的排前面
 function pickHomePlant() {
   const all = [...PLANTS].sort((a, b) => (b.home ? 1 : 0) - (a.home ? 1 : 0));
-  const sh = openSheet(`<h2>你在养哪一种？</h2><p>输入名字、别名或学名。没有收录的植物，可以拍照识别后加进来。</p>
+  const sh = openSheet(`<h2>你在养哪一种？</h2><p>输入名字、别名或学名。可以按家养习惯排序，适合家养的排在前面。</p>
     <div class="field"><input id="pkQ" placeholder="比如：桂花、龟背竹、Monstera" autocomplete="off"></div>
     <p class="note" id="pkN"></p><div class="pick" id="pkList"></div>`);
   const draw = q => {
     const k = norm(q);
     const list = k ? all.filter(p => [p.cn, p.latin, ...(p.alias || [])].some(s => norm(s).includes(k))) : all.filter(p => p.home).slice(0, 24);
-    $('#pkN', sh).textContent = k ? (list.length ? `找到 ${list.length} 种` : '图鉴里没有找到，可以换个叫法，或者拍照识别。') : '常见的家养植物';
+    $('#pkN', sh).textContent = k ? (list.length ? `找到 ${list.length} 种` : '图鉴里没有找到，可以换个叫法试试。') : '常见的家养植物';
     $('#pkList', sh).innerHTML = list.slice(0, 48).map(p => `<button data-pk="${p.id}">${p.photo ? `<img src="${p.photo.src}" alt="" loading="lazy">` : ''}${esc(p.cn)}${p.home ? '' : '<small class="pk-out">户外为主</small>'}</button>`).join('');
     $$('[data-pk]', sh).forEach(b => b.onclick = () => addToGarden(b.dataset.pk));
   };
   draw(''); const inp = $('#pkQ', sh); inp.oninput = e => draw(e.target.value); setTimeout(() => inp.focus(), 60);
 }
 
-function mineCard(e, i) {
-  const g = e.g, j = e.j, p = plantOf(g ? g.plantId : j.plantId);
-  const name = g ? g.name : j.name;
-  let fig, sub, acts = '';
-  if (e.kind === 'met') {
-    fig = `${dot(j.date)} 遇见${j.photo ? ' · 我拍的' : ''}${j.ai && !j.demo ? ' · AI 识别' : ''}`;
-    sub = `${j.place ? esc(j.place) : '未记录地点'}${j.note ? ' · ' + esc(j.note) : ''}`;
-  } else if (e.kind === 'growing') {
-    const left = waterLeft(g), start = g.added || (g.log && g.log[0]) || g.last;
+function mineCard(g, i) {
+  const p = plantOf(g.plantId), start = g.added || (g.log && g.log[0]) || g.last;
+  let fig, sub, acts;
+  if (g.status !== 'past') {
+    const left = waterLeft(g);
     fig = `养了 ${span(start, iso(today()))} 天`;
     sub = `每 ${g.every} 天浇水 · <span class="${left <= 0 ? 'due' : ''}">${left <= 0 ? (left < 0 ? `晚了 ${-left} 天` : '今天该浇了') : `${left} 天后浇水`}</span>`;
     acts = `<div class="card-acts"><button data-w="${g.gid}">${ic('drop', 'style="width:13px;height:13px"')}浇好了</button><button data-end="${g.gid}">不养了</button></div>`;
   } else {
-    const start = g.added || (g.log && g.log[0]) || g.last;
     fig = `养过 · ${dot(start)}–${dot(g.ended || g.last)}`;
-    sub = `一共养了 ${span(start, g.ended || g.last)} 天${p && p.cn !== name ? ' · ' + esc(p.cn) : ''}`;
+    sub = `一共养了 ${span(start, g.ended || g.last)} 天${p && p.cn !== g.name ? ' · ' + esc(p.cn) : ''}`;
     acts = `<div class="card-acts"><button data-again="${g.gid}">又养上了</button></div>`;
   }
-  const photo = j && j.photo ? raw(j.photo, name) : img(p);
-  return `<div class="item hov sr mc" data-mk="${e.kind}" data-id="${g ? g.gid : j.jid}" style="transition-delay:${(i % 4) * 60}ms">
-    <div class="ph">${photo}<span class="st st-${e.kind}">${STATUS[e.kind]}</span></div>
-    <div class="cap"><span class="fig">${fig}</span><h4>${esc(name)}</h4><p>${sub}</p>${acts}</div></div>`;
+  return `<div class="item hov sr mc" data-id="${g.gid}" style="transition-delay:${(i % 4) * 60}ms">
+    <div class="ph">${img(p)}<span class="st st-${g.status === 'past' ? 'past' : 'growing'}">${g.status === 'past' ? '养过' : '正在养'}</span></div>
+    <div class="cap"><span class="fig">${fig}</span><h4>${esc(g.name)}</h4><p>${sub}</p>${acts}</div></div>`;
+}
+
+// 遇见手记：最新一页做成封面，其余按页码排成目录
+const jName = j => j.name || '还不知道名字的植物';
+const jStory = j => j.story || j.note || (plantOf(j.plantId) || {}).persona || '';
+function journalHTML(J, nos) {
+  if (!J.length) return `<section class="jr"><div class="jr-h"><div><span class="kicker spot">Field notes</span><h2>遇见手记</h2></div></div>
+    <div class="jr-empty"><p>路上遇见一株植物，拍下来，就是这本手记的第一页。</p><button class="btn ink" data-cam>${ic('cam')}记一次遇见</button></div></section>`;
+  const [f, ...rest] = J, fd = parse(f.date);
+  return `<section class="jr">
+    <div class="jr-h"><div><span class="kicker spot">Field notes</span><h2>遇见手记</h2></div><span class="cnt">${J.length} ${J.length > 1 ? 'pages' : 'page'}</span></div>
+    <div class="jr-cover sr" data-j="${f.jid}">
+      <div class="ph">${jImg(f, jName(f))}<span class="no"><small>No.</small>${pad3(nos.get(f))}</span></div>
+      <div class="t"><span class="kicker">最新一页 · ${ymd(fd)} · ${f.term || solar(fd).cur}</span>
+        <h3 class="${f.name ? '' : 'nameless'}">${esc(jName(f))}</h3>${f.latin ? `<div class="latin">${esc(f.latin)}</div>` : ''}
+        ${jStory(f) ? `<p>${esc(jStory(f))}</p>` : ''}
+        <span class="go">${f.place ? esc(f.place) + ' · ' : ''}翻开这一页 →</span></div>
+    </div>
+    ${rest.length ? `<div class="jr-grid">${rest.map((j, i) => { const d = parse(j.date); return `<div class="jr-card sr" data-j="${j.jid}" style="transition-delay:${(i % 4) * 60}ms">
+      <div class="ph">${jImg(j, jName(j))}<span class="no">${pad3(nos.get(j))}</span></div>
+      <div class="cap"><span class="fig">${ymd(d)} · ${j.term || solar(d).cur}</span><h4 class="${j.name ? '' : 'nameless'}">${esc(jName(j))}</h4><p>${esc(j.place || jStory(j))}</p></div></div>`; }).join('')}</div>` : ''}
+  </section>`;
 }
 
 function renderMine() {
   const G = S.garden.map(g => ({ ...g, status: g.status || 'growing' }));
   const growing = G.filter(g => g.status === 'growing'), past = G.filter(g => g.status === 'past');
   const due = growing.filter(g => waterLeft(g) <= 0);
-  const entries = [
-    ...S.journal.map(j => ({ kind: 'met', date: j.date, j })),
-    ...growing.map(g => ({ kind: 'growing', date: g.added || (g.log && g.log[0]) || g.last, g })),
-    ...past.map(g => ({ kind: 'past', date: g.ended || g.last, g })),
-  ].sort((a, b) => b.date.localeCompare(a.date));
-  const counts = { all: entries.length, met: S.journal.length, growing: growing.length, past: past.length };
-  const list = mine.f === 'all' ? entries : entries.filter(e => e.kind === mine.f);
-  const got = Object.keys(S.collected).length;
-  const deck = !entries.length ? '遇见的、正在养的、养过的植物，都记在这里。'
+  const J = [...S.journal].sort(byNewest), nos = new Map([...J].reverse().map((j, i) => [j, i + 1]));
+  const counts = { all: J.length + growing.length + past.length, met: J.length, growing: growing.length, past: past.length };
+  const got = Object.keys(S.collected).length, f = mine.f;
+  const deck = !counts.all ? '遇见的、正在养的、养过的植物，都记在这里。'
     : due.length ? `今天有 ${due.length} 盆等着喝水：${due.map(g => esc(g.name)).join('、')}。`
-    : growing.length ? `正在养的 ${growing.length} 盆今天都喝饱了。` : '路上遇见的每一种植物，都记在这里。';
+    : J.length ? `手记已经写到第 ${J.length} 页。` : `正在养的 ${growing.length} 盆今天都喝饱了。`;
+  const gridSec = (title, en, list) => `<section class="mine-sec"><div class="grp-h"><h3>${title}</h3><span>${list.length} ${en}</span></div><div class="grid4">${list.map(mineCard).join('')}</div></section>`;
 
   $('#v-mine').innerHTML = `
     <div class="ph-head rv"><div><span class="kicker spot">My plants</span><h1>我的植物</h1></div>
       <div><p class="deck">${deck}</p>
-        <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap"><button class="btn ink" id="mAdd">${ic('pot')}我在养…</button><button class="btn out" data-cam>${ic('cam')}拍照记下遇见</button></div></div></div>
-    <div class="statline"><div><b>${counts.met}</b><span>次遇见</span></div><div><b>${counts.growing}</b><span>盆正在养</span></div><div><b>${counts.past}</b><span>种养过</span></div><div><b>${Math.round(got / PLANTS.length * 100)}%</b><span>图鉴完成 · ${got}/${PLANTS.length}</span></div></div>
+        <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap"><button class="btn ink" data-cam>${ic('cam')}记一次遇见</button><button class="btn out" id="mAdd">${ic('pot')}我在养…</button></div></div></div>
+    <div class="statline"><div><b>${counts.met}</b><span>页遇见手记</span></div><div><b>${counts.growing}</b><span>盆正在养</span></div><div><b>${counts.past}</b><span>种养过</span></div><div><b>${Math.round(got / PLANTS.length * 100)}%</b><span>图鉴完成 · ${got}/${PLANTS.length}</span></div></div>
     ${due.length ? `<section class="due"><div class="grp-h"><h3>今天要浇水</h3><span>${due.length} pots</span></div>
       <div class="g-list">${due.map(g => { const p = plantOf(g.plantId); const left = waterLeft(g);
         return `<div class="gl"><div class="ph" data-open="${p.id}">${img(p)}</div><div><span class="fig">${NO(p)}</span><h3>${esc(g.name)}</h3>
           <div class="sp">${esc(p.cn)} · 每 ${g.every} 天浇水</div><span class="when due">${left < 0 ? `已经晚了 ${-left} 天` : '今天该浇水了'}</span></div>
           <button class="wbtn" data-w="${g.gid}" title="记录一次浇水">${ic('drop')}</button></div>`; }).join('')}</div></section>` : ''}
-    ${entries.length ? `<div class="bar-f" style="margin-top:56px"><div class="tabs">${[['all', '全部'], ['met', '遇见'], ['growing', '正在养'], ['past', '养过']].map(([k, n]) =>
-        `<button class="${mine.f === k ? 'on' : ''}" data-mf="${k}">${n}<sup>${counts[k]}</sup></button>`).join('')}</div><span class="cnt">${list.length} entries</span></div>
-      ${list.length ? `<div class="grid4">${list.map(mineCard).join('')}</div>` : `<div class="nores">这里还空着</div>`}`
-    : `<div class="empty"><h3>还没有记录</h3><p>路上遇见一种植物，拍下来；家里养着的，点「我在养」加进来。</p></div>`}`;
+    <div class="bar-f" style="margin-top:56px"><div class="tabs">${[['all', '全部'], ['met', '遇见手记'], ['growing', '正在养'], ['past', '养过']].map(([k, n]) =>
+        `<button class="${f === k ? 'on' : ''}" data-mf="${k}">${n}<sup>${counts[k]}</sup></button>`).join('')}</div></div>
+    ${f === 'all' || f === 'met' ? journalHTML(J, nos) : ''}
+    ${(f === 'all' || f === 'growing') && growing.length ? gridSec('正在养', 'pots', growing) : ''}
+    ${(f === 'all' || f === 'past') && past.length ? gridSec('养过', 'plants', past) : ''}
+    ${f === 'growing' && !growing.length ? `<div class="nores">还没有在养的植物<small>点「我在养…」把家里的植物加进来。</small></div>` : ''}
+    ${f === 'past' && !past.length ? `<div class="nores">这里还空着</div>` : ''}`;
 
-  const v = $('#v-mine'); bind(v);
+  const v = $('#v-mine'); bind(v); hydrate(v);
   $('#mAdd').onclick = pickHomePlant;
   $$('[data-mf]', v).forEach(b => b.onclick = () => { mine.f = b.dataset.mf; renderMine(); reveal(v); });
+  $$('[data-j]', v).forEach(el => el.onclick = () => { const j = S.journal.find(x => x.jid === el.dataset.j); if (j) openEntry(j); });
   const findG = id => S.garden.find(x => x.gid === id);
   $$('[data-w]', v).forEach(b => b.onclick = e => { e.stopPropagation(); const g = findG(b.dataset.w);
     g.last = iso(today()); g.log = [...(g.log || []), g.last].slice(-60); save(); toast(`给 <b>${esc(g.name)}</b> 浇好水了`); rerender(); });
@@ -640,10 +653,7 @@ function renderMine() {
     g.status = 'past'; g.ended = iso(today()); save(); toast(`<b>${esc(g.name)}</b> 移到了「养过」`); rerender(); });
   $$('[data-again]', v).forEach(b => b.onclick = e => { e.stopPropagation(); const g = findG(b.dataset.again);
     g.status = 'growing'; delete g.ended; g.last = iso(today()); save(); toast(`<b>${esc(g.name)}</b> 回到了「正在养」`); rerender(); });
-  $$('.mc', v).forEach(el => el.onclick = () => {
-    if (el.dataset.mk === 'met') { const j = S.journal.find(x => x.jid === el.dataset.id); if (j.ai) showResult(j.ai, j.photo, j); else if (j.plantId) openDetail(j.plantId); }
-    else { const g = findG(el.dataset.id); if (g) openDetail(g.plantId); }
-  });
+  $$('.mc', v).forEach(el => el.onclick = () => { const g = findG(el.dataset.id); if (g) openDetail(g.plantId); });
 }
 
 const RENDER = { home: renderHome, atlas: renderAtlas, calendar: renderCalendar, mine: renderMine };
@@ -652,26 +662,25 @@ const RENDER = { home: renderHome, atlas: renderAtlas, calendar: renderCalendar,
 async function openSettings() {
   await refreshSvc();
   const sh = openSheet(`<h2>设置</h2>
-    <div class="sec-t">拍照识别</div>
-    ${SVC.public || API ? `<p class="p">拍照识别和 AI 查询由 DeepSeek 提供。为了控制费用，每人每天可以用 ${SVC.per_ip || 5} 次，两者合计。</p>
-      <div class="status-line"><i class="${SVC.remaining ? 'ok' : ''}"></i>${SVC.down ? '识别服务暂时维护中' : `今天还可以用 ${SVC.remaining} 次`}</div>
-      <p class="note">你拍的照片只会发给 DeepSeek 用来识别，不会保存在服务器上。图鉴、花历和你的植物记录都存在你自己的浏览器里。</p>`
-    : `<p class="p">识别使用 DeepSeek 的看图模型 deepseek-flash，按用量计费，一张照片大约一千多个 token。Key 只保存在这台电脑的本地服务里，网页读不到。</p>
-      <div class="status-line"><i class="${SVC.configured ? 'ok' : ''}"></i>${!SVC.server ? (API ? '识别服务暂时维护中' : '没有连上识别服务') : SVC.configured ? (SVC.from_env ? '已开启真实识别（Key 来自系统环境变量）' : '已开启真实识别') : '未配置：当前是演示模式'}</div>
-      ${SVC.server && !SVC.from_env ? `<div class="field"><label>DEEPSEEK API KEY</label><input id="sKey" type="password" placeholder="${SVC.configured ? '已保存，输入新的可替换' : 'sk-…'}"></div><button class="btn ink" id="sSave">保存</button>` : ''}
-      <p class="note">没有配置时，识别会进入演示模式，随机给出图鉴里的一种，并明确标注"不是真实识别"。</p>`}
+    <div class="sec-t">AI 小助手</div>
+    ${SVC.public || API ? `<p class="p">看图猜名、遇见笔记和 AI 查询由 DeepSeek 提供。为了控制费用，每人每天可以用 ${SVC.per_ip || 10} 次，每用一项算一次。</p>
+      <div class="status-line"><i class="${SVC.remaining ? 'ok' : ''}"></i>${SVC.down ? 'AI 小助手暂时在休息' : `今天还可以用 ${SVC.remaining} 次`}</div>
+      <p class="note">照片只会发给 DeepSeek 用来猜名字、写笔记，不会保存在服务器上。你的遇见手记、照片和植物记录都只存在你自己的浏览器里。</p>`
+    : `<p class="p">AI 功能使用 DeepSeek 的 deepseek-flash，按用量计费。Key 只保存在这台电脑的本地服务里，网页读不到。</p>
+      <div class="status-line"><i class="${SVC.configured ? 'ok' : ''}"></i>${!SVC.server ? '没有连上本地服务' : SVC.configured ? (SVC.from_env ? 'AI 已开启（Key 来自系统环境变量）' : 'AI 已开启') : '未配置：AI 功能关闭，记录照常可用'}</div>
+      ${SVC.server && !SVC.from_env ? `<div class="field"><label>DEEPSEEK API KEY</label><input id="sKey" type="password" placeholder="${SVC.configured ? '已保存，输入新的可替换' : 'sk-…'}"></div><button class="btn ink" id="sSave">保存</button>` : ''}`}
     <div class="sec-t">体验数据</div>
     <button class="opt" id="sDemo"><span class="oi">${ic('spark')}</span><span><b>载入示例数据</b><small>放几条遇见记录和几盆在养的植物</small></span></button>
-    <button class="opt" id="sClear"><span class="oi">${ic('close')}</span><span><b>清空本地数据</b><small>图鉴点亮、遇见和在养的记录都会清空</small></span></button>`);
+    <button class="opt" id="sClear"><span class="oi">${ic('close')}</span><span><b>清空本地数据</b><small>图鉴点亮、遇见手记（含照片）和在养的记录都会清空</small></span></button>`);
   const sv = $('#sSave', sh);
   if (sv) sv.onclick = async () => {
     const key = $('#sKey', sh).value.trim(); if (!key && SVC.configured) return closeSheet();
     try { const r = await fetch(API + '/api/config', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ apiKey: key }) }); SVC = { ...SVC, ...(await r.json()) }; }
     catch { return toast('保存失败，本地服务没有响应'); }
-    $('#svcDot').classList.toggle('ok', SVC.configured); closeSheet(); toast(SVC.configured ? '已保存，<b>真实识别</b>已开启' : '已清除 Key');
+    $('#svcDot').classList.toggle('ok', SVC.configured); closeSheet(); toast(SVC.configured ? '已保存，<b>AI</b> 已开启' : '已清除 Key');
   };
   $('#sDemo', sh).onclick = () => { loadSample(); closeSheet(); toast('示例数据已载入'); rerender(); };
-  $('#sClear', sh).onclick = () => { if (confirm('确定清空图鉴、足迹和阳台？')) { S = blank(); save(); closeSheet(); rerender(); toast('已清空'); } };
+  $('#sClear', sh).onclick = () => { if (confirm('确定清空图鉴点亮、遇见手记和在养的植物？照片也会一起删掉。')) { S.journal.forEach(j => j.pic && PHOTOS.del(j.jid)); S = blank(); save(); closeSheet(); rerender(); toast('已清空'); } };
 }
 function loadSample() {
   const t = today(), ago = n => iso(new Date(t - n * DAY));
@@ -689,67 +698,320 @@ function openCredits() {
     <div class="credits-list">${PLANTS.filter(p => p.photo).map(p => `${esc(p.cn)}：<a href="${esc(p.photo.page)}" target="_blank" rel="noopener">${esc(p.photo.author || '未署名')}</a> · ${licHtml(p.photo.license)}`).join('<br>')}</div>`);
 }
 
-// ───────────────────────── 拍照识别
+// ───────────────────────── 照片仓库（IndexedDB：空间比 localStorage 大得多，原图也存得下）
+const PHOTOS = (() => {
+  let dbp = null;
+  const open = () => dbp || (dbp = new Promise((res, rej) => {
+    if (!window.indexedDB) return rej(new Error('no indexedDB'));
+    const r = indexedDB.open('zhiyu-photos', 1);
+    r.onupgradeneeded = () => r.result.createObjectStore('p');
+    r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+  }));
+  const run = (mode, fn) => open().then(db => new Promise((res, rej) => {
+    const t = db.transaction('p', mode), q = fn(t.objectStore('p'));
+    t.oncomplete = () => res(q.result); t.onerror = t.onabort = () => rej(t.error);
+  }));
+  const urls = {};
+  const forget = k => { if (urls[k]) URL.revokeObjectURL(urls[k]); delete urls[k]; };
+  return {
+    put: (k, blob) => run('readwrite', s => s.put(blob, k)).then(() => { forget(k); urls[k] = URL.createObjectURL(blob); }),
+    url: k => urls[k] ? Promise.resolve(urls[k]) : run('readonly', s => s.get(k)).then(b => b ? (urls[k] = URL.createObjectURL(b)) : ''),
+    cached: k => urls[k] || '',
+    del: k => run('readwrite', s => s.delete(k)).then(() => forget(k)).catch(() => {}),
+  };
+})();
+const pad3 = n => String(n).padStart(3, '0');
+const ymd = d => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
+const jPhoto = j => j.photo || (j.pic ? PHOTOS.cached(j.jid) : '');
+// 遇见记录的照片：自己拍的优先，IndexedDB 里的异步取出后再填进 <img>
+const jImg = (j, alt = '') => {
+  if (!j.photo && !j.pic) return img(plantOf(j.plantId));
+  const src = jPhoto(j);
+  return `<span class="lz" style="background:#20261f"><img ${src ? `src="${src}"` : ''} ${!j.photo ? `data-jp="${j.jid}"` : ''} alt="${esc(alt)}" onload="this.classList.add('ok')"></span>`;
+};
+function hydrate(root) {
+  $$('img[data-jp]', root).forEach(im => { if (im.getAttribute('src')) return; PHOTOS.url(im.dataset.jp).then(u => { if (u) im.src = u; }).catch(() => {}); });
+}
+const byNewest = (a, b) => b.date.localeCompare(a.date) || String(b.jid).localeCompare(String(a.jid));
+function entryNo(j) { return [...S.journal].sort(byNewest).reverse().indexOf(j) + 1; }
+// 名字 → 图鉴里的植物：中文名、别名、学名都算；「正式名（俗名）」两部分都试
+function matchPlant(v) {
+  const parts = String(v || '').split(/[（）()、,，\/]/).map(norm).filter(Boolean);
+  return parts.length ? PLANTS.find(p => [p.cn, p.latin, ...(p.alias || [])].some(s => parts.includes(norm(s)))) || null : null;
+}
+// 名字输入框：边输边联想图鉴里的植物
+function nameSuggest(inp, sug, onLink) {
+  const draw = () => {
+    const v = inp.value.trim(), p = matchPlant(v); onLink(p, true);
+    const hits = v && !p ? searchPlants(v).hits.slice(0, 5) : [];
+    sug.innerHTML = hits.map(({ p }) => `<button type="button" data-s="${p.id}"><span class="ph">${img(p)}</span><b>${esc(p.cn)}</b><i>${esc(p.latin)}</i></button>`).join('');
+    $$('[data-s]', sug).forEach(b => b.onclick = () => { const q = plantOf(b.dataset.s); inp.value = q.cn; sug.innerHTML = ''; onLink(q, true); });
+  };
+  inp.addEventListener('input', draw);
+}
+const linkHTML = p => p ? `<span class="ph">${img(p)}</span><span><small>已关联图鉴 · ${NO(p)}</small><b>${esc(p.cn)}</b> <i>${esc(p.latin)}</i></span>` : '';
+
+const AI_OK = () => SVC.configured && !SVC.down;
+async function postAI(path, body, signal) {
+  let r;
+  try { r = await fetch(API + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal }); }
+  catch (e) { if (signal && signal.aborted) throw e; throw new Error('AI 服务没有响应，稍后再试。'); }
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(d.message || `AI 服务出错（${r.status}）`);
+  if (typeof d._remaining === 'number') SVC.remaining = d._remaining;
+  return d;
+}
+const noteBody = (j, p, image) => ({ name: j.name, latin: j.latin || '', inLibrary: !!p, image, date: j.date, term: j.term, place: j.place || '',
+  known: p ? [...(p.facts || []), p.persona].filter(Boolean) : undefined });
+const pickInfo = r => ({ family_cn: r.family_cn || '', category: r.category || '', facts: r.facts || [], persona: r.persona || '', kin: r.kin || '', care_tip: r.care_tip || '' });
+
+// ───────────────────────── 记一次遇见：选照片 → 自己填名字（不知道可以让 AI 猜）→ 装订成页
+function loadCanvas(src, max) {
+  return new Promise((res, rej) => {
+    const im = new Image(), url = src instanceof Blob ? URL.createObjectURL(src) : src;
+    im.onload = () => {
+      const k = Math.min(1, max / Math.max(im.width, im.height)), cv = document.createElement('canvas');
+      cv.width = Math.round(im.width * k); cv.height = Math.round(im.height * k);
+      cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height);
+      if (src instanceof Blob) URL.revokeObjectURL(url); res(cv);
+    };
+    im.onerror = () => rej(new Error('图片读取失败'));
+    im.src = url;
+  });
+}
+const toBlob = (cv, q) => new Promise(r => cv.toBlob(r, 'image/jpeg', q));
+const smallB64 = cv => { const k = Math.min(1, 768 / Math.max(cv.width, cv.height)), c = document.createElement('canvas');
+  c.width = Math.round(cv.width * k); c.height = Math.round(cv.height * k); c.getContext('2d').drawImage(cv, 0, 0, c.width, c.height);
+  return c.toDataURL('image/jpeg', .8).split(',')[1]; };
+
 function openCamSheet() {
-  if (SVC.down) return showMaint();
-  const sh = openSheet(`<h2>遇见了什么植物？</h2><p>让叶子或花占满画面，识别会更准。${SVC.public ? `今天还可以识别 ${SVC.remaining} 次。` : SVC.configured ? '' : '当前是演示模式，可以在设置里开启真实识别。'}</p>
+  const sh = openSheet(`<h2>记一次遇见</h2><p>拍下你遇见的植物，或者从相册里选一张，植遇会把它排成手记里的一页。</p>
     <div style="margin-top:14px;border-top:1px solid var(--rule)">
     <button class="opt" id="oCam"><span class="oi">${ic('cam')}</span><span><b>拍一张</b><small>手机上会直接打开相机</small></span></button>
     <button class="opt" id="oLib"><span class="oi">${ic('img')}</span><span><b>从相册选</b><small>以前拍过的植物照片也可以</small></span></button></div>`);
   $('#oCam', sh).onclick = () => $('#fileCam').click();
   $('#oLib', sh).onclick = () => $('#fileLib').click();
 }
-['#fileCam', '#fileLib'].forEach(s => $(s).onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) { closeSheet(); startScan(f); } });
-function shrink(file, max, q) {
-  return new Promise((res, rej) => {
-    const im = new Image();
-    im.onload = () => { const k = Math.min(1, max / Math.max(im.width, im.height)); const cv = document.createElement('canvas'); cv.width = Math.round(im.width * k); cv.height = Math.round(im.height * k);
-      cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height); URL.revokeObjectURL(im.src); res(cv.toDataURL('image/jpeg', q)); };
-    im.onerror = () => rej(new Error('图片读取失败'));
-    im.src = URL.createObjectURL(file);
-  });
-}
-let scanAbort = null;
-async function startScan(file) {
-  let big, thumb;
-  try { [big, thumb] = await Promise.all([shrink(file, 1280, .85), shrink(file, 900, .8)]); }
-  catch { return toast('这张图片打不开，换一张试试'); }
-  await refreshSvc();
-  if (SVC.down) return showMaint();
-  const scan = $('#scan'); $('#scanImg').src = thumb; scan.classList.add('open'); document.body.classList.add('lock');
-  const steps = ['观察叶形', '数一数花瓣和叶脉', '翻一翻图鉴', '找找它的亲戚', '整理冷知识'];
-  let i = 0; $('#scanStatus').textContent = steps[0];
-  $('#scanSub').textContent = SVC.configured ? 'IDENTIFYING WITH DEEPSEEK' : 'DEMO MODE · 结果不是真实识别';
-  const tick = setInterval(() => { i = (i + 1) % steps.length; $('#scanStatus').textContent = steps[i]; }, 1500);
-  scanAbort = new AbortController();
-  const stop = () => { clearInterval(tick); scan.classList.remove('open'); if (!stack.length) document.body.classList.remove('lock'); };
-  $('#scanCancel').onclick = () => { scanAbort.abort(); stop(); };
-  try {
-    const r = SVC.configured ? await identify(big.split(',')[1], scanAbort.signal) : await demoIdentify(scanAbort.signal);
-    stop();
-    if (!r.is_plant) { const sh = openSheet(`<h2>好像没看到植物</h2><p>${esc(r.clues || '照片里没有找到明显的植物。')}换个角度，让叶子或花占满画面再试一次。</p><button class="btn ink" id="again">${ic('cam')}再拍一张</button>`); $('#again', sh).onclick = () => $('#fileCam').click(); return; }
-    if (typeof r._remaining === 'number') SVC.remaining = r._remaining;
-    showResult(r, thumb);
-  } catch (err) {
-    stop(); if (scanAbort.signal.aborted) return;
-    const sh = openSheet(`<h2>识别没成功</h2><p>${esc(err.message || '未知错误')}</p><button class="btn out" id="eSet">检查设置</button>`);
-    $('#eSet', sh).onclick = openSettings;
+['#fileCam', '#fileLib'].forEach(s => $(s).onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) { closeSheet(); compose(f); } });
+
+const GUESS_NOTE = '植遇把心思花在记录上，看图认名只是顺手帮你猜一猜。外形相近的品种可能会认混，拿不准的话，可以用微信「扫一扫 → 识物」或「形色」核对一下，再把名字改过来。';
+async function compose(file) {
+  let cv;
+  try { cv = await loadCanvas(file, 1600); } catch { return toast('这张图片打不开，换一张试试'); }
+  const big = await toBlob(cv, .86), preview = URL.createObjectURL(big);
+  const d = today(), so = solar(d), no = pad3(S.journal.length + 1);
+  let picked = null, guessed = false, guessLatin = '';
+  const el = openArticle(`${aBar('新的一页 · New entry', 'No. ' + no)}
+    <div class="cmp">
+      <figure class="cmp-ph"><img src="${preview}" alt=""><figcaption><span>No. ${no}</span><span>${ymd(d)} · ${so.cur}</span></figcaption></figure>
+      <div class="cmp-form">
+        <span class="kicker spot">遇见手记 · Field notes</span>
+        <h1>它叫什么？</h1>
+        <p class="cmp-lead">名字由你来定。图鉴里有的植物会自动关联；没有的直接写，不知道也可以先空着。</p>
+        <div class="cmp-name"><input id="cName" placeholder="比如：桂花、龟背竹" autocomplete="off"><div class="cmp-sug" id="cSug"></div></div>
+        <div class="cmp-link" id="cLink"></div>
+        <div id="cGuessBox"></div>
+        <div class="field"><label>在哪儿遇见的 · 选填</label><input id="cPlace" placeholder="比如：小区门口、西湖边" maxlength="30"></div>
+        <div class="field"><label>写一句 · 选填</label><input id="cNote" placeholder="比如：先闻到香味，才找到它" maxlength="80"></div>
+      </div>
+    </div>
+    <div class="a-actions"><button class="btn ink" id="cBind">${ic('book')}装订成页</button></div>`);
+  const inp = $('#cName', el), box = $('#cGuessBox', el);
+  const setLink = (p, manual) => { picked = p; $('#cLink', el).innerHTML = linkHTML(p); if (manual) { guessed = false; guessLatin = ''; $$('[data-g]', box).forEach(x => x.classList.remove('on')); } };
+  nameSuggest(inp, $('#cSug', el), setLink);
+  const drawGuessBtn = () => {
+    if (box.dataset.done) return;
+    box.innerHTML = AI_OK() ? `<button class="cmp-guess" id="cGuess">${ic('spark')}不知道它叫什么？让 AI 看图猜一猜</button>`
+      : SVC.down ? `<p class="cmp-hint">AI 小助手暂时在休息，名字可以先空着，之后在这一页里随时补上。</p>` : '';
+    const g = $('#cGuess', box); if (g) g.onclick = doGuess;
+  };
+  drawGuessBtn(); refreshSvc().then(drawGuessBtn);
+  async function doGuess() {
+    box.dataset.done = 1;
+    box.innerHTML = `<div class="guess"><span class="ai-loading"><i></i>AI 正在看图…</span></div>`;
+    try {
+      const r = await postAI('/api/guess', { image: smallB64(cv) });
+      const cs = (r.candidates || []).slice(0, 3);
+      if (!r.is_plant || !cs.length) { box.innerHTML = `<div class="guess"><p class="g-note">${esc(r.seen || '照片里好像没有看到植物。')}名字可以先空着。</p></div>`; return; }
+      box.innerHTML = `<div class="guess"><span class="kicker">AI 的猜测 · 点一下填入</span>
+        <div class="gs-list">${cs.map((c, i) => { const p = matchPlant(c.name_cn) || matchPlant(c.name_latin); const [cl] = CONF[c.confidence] || CONF.medium;
+          return `<button type="button" data-g="${i}">${p && p.photo ? `<img src="${p.photo.src}" alt="">` : `<span class="g-i">${esc((c.name_cn || '?')[0])}</span>`}<span><b>${esc(c.name_cn)}</b><i>${esc(c.name_latin || '')}</i></span><em class="c-${esc(c.confidence)}">${cl}</em></button>`; }).join('')}</div>
+        <p class="g-note">${GUESS_NOTE}</p></div>`;
+      $$('[data-g]', box).forEach(b => b.onclick = () => {
+        const c = cs[+b.dataset.g], p = matchPlant(c.name_cn) || matchPlant(c.name_latin);
+        inp.value = p ? p.cn : c.name_cn; $('#cSug', el).innerHTML = '';
+        setLink(p); guessed = true; guessLatin = p ? '' : (c.name_latin || '');
+        $$('[data-g]', box).forEach(x => x.classList.toggle('on', x === b));
+      });
+    } catch (e) { delete box.dataset.done; box.innerHTML = `<div class="guess"><p class="g-note err">${esc(e.message)}</p></div>`; }
   }
+  $('#cBind', el).onclick = async () => {
+    const name = inp.value.trim(), p = picked || matchPlant(name);
+    const j = { jid: Date.now().toString(36), date: iso(d), term: so.cur, plantId: p ? p.id : null, name: p ? p.cn : name, latin: p ? p.latin : guessLatin,
+      family: p ? p.family : '', cat: p ? p.cat : '', place: $('#cPlace', el).value.trim(), note: $('#cNote', el).value.trim(), guessed };
+    const first = p && !S.collected[p.id];
+    const ov = binding(preview, no);
+    try { await PHOTOS.put(j.jid, big); j.pic = true; }
+    catch { j.photo = (await loadCanvas(big, 900)).toDataURL('image/jpeg', .8); }   // 不支持 IndexedDB 时退回旧办法
+    let err = '';
+    if (name && AI_OK()) {
+      try {
+        const r = await postAI('/api/note', noteBody(j, p, smallB64(cv)), ov.signal);
+        if (r.is_plant !== false && r.note) j.story = r.note;
+        if (!p && r.is_plant !== false) { j.info = pickInfo(r); if (!j.latin && r.name_latin) j.latin = r.name_latin; if (!j.family) j.family = r.family_cn || ''; }
+      } catch (e) { if (!ov.signal.aborted) err = e.message; }
+    }
+    ov.close();
+    const saved = record(j);
+    closeArticle(el); rerender(); openEntry(saved);
+    toast(err ? `这一页装订好了，笔记没写成：${esc(err)}` : first ? `装订好了 · 图鉴点亮了 <b>${esc(p.cn)}</b>` : `装订好了 · No. ${no}`);
+  };
 }
-async function identify(b64, signal) {
-  let r;
-  try { r = await fetch(API + '/api/identify', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ image: b64 }), signal }); }
-  catch (e) { if (signal.aborted) throw e; throw new Error('本地服务没有响应，确认 server.py 正在运行。'); }
-  const data = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(data.message || `识别服务出错（${r.status}）`);
-  return data;
+// 装订中的遮罩：可以跳过笔记直接装订
+function binding(src, no) {
+  const scan = $('#scan'), ctrl = new AbortController();
+  $('#scanImg').src = src; scan.classList.add('open'); document.body.classList.add('lock');
+  const steps = ['裁切照片', '排版', '写一段遇见笔记', '装订'];
+  let i = 0; $('#scanStatus').textContent = steps[0]; $('#scanSub').textContent = `BINDING · No. ${no}`;
+  const tick = setInterval(() => { i = Math.min(steps.length - 1, i + 1); $('#scanStatus').textContent = steps[i]; }, 1300);
+  $('#scanCancel').textContent = '跳过笔记，直接装订';
+  $('#scanCancel').onclick = () => ctrl.abort();
+  return { signal: ctrl.signal, close: () => { clearInterval(tick); scan.classList.remove('open'); if (!stack.length) document.body.classList.remove('lock'); } };
 }
-function demoIdentify(signal) {
-  return new Promise((res, rej) => {
-    const t = setTimeout(() => { const p = PLANTS[Math.floor(Math.random() * PLANTS.length)];
-      res({ is_plant: true, library_id: p.id, name_cn: p.cn, name_latin: p.latin, family_cn: p.family, category: p.cat, confidence: 'medium', clues: '', persona: p.persona, facts: p.facts, kin: p.kin && p.kin.text, care_tip: '', look_alikes: [], demo: true }); }, 2600);
-    signal.addEventListener('abort', () => { clearTimeout(t); rej(new Error('aborted')); });
-  });
+
+// ───────────────────────── 遇见手记的一页
+function openEntry(j) {
+  const p = plantOf(j.plantId), no = pad3(entryNo(j)), d = parse(j.date);
+  const info = j.info || (j.ai && !j.demo ? pickInfo(j.ai) : null);
+  const name = j.name || '还不知道名字的植物', latin = j.latin || (p && p.latin) || '';
+  const term = j.term || solar(d).cur, own = j.photo || j.pic;
+  const voice = j.story ? ['遇见笔记', j.story] : p && p.persona ? [`${p.cn} 说`, p.persona] : info && info.persona ? [`${name} 说`, info.persona] : null;
+  const facts = !p && info ? info.facts || [] : [];
+  const el = openArticle(`${aBar('遇见手记 · Field notes', 'No. ' + no)}
+    <article class="ent">
+      <div class="ent-open">
+        <figure class="ent-ph">${own ? jImg(j, name) : img(p)}
+          <div class="ent-mark"><span>植遇 · 遇见手记</span><span>${d.getFullYear()}</span></div>
+          <div class="ent-no"><small>No.</small>${no}</div>
+          ${!own && p && p.photo ? `<div class="ent-cred">图鉴照片 · ${esc(p.photo.author || 'Wikimedia Commons')}</div>` : ''}
+        </figure>
+        <div class="ent-txt">
+          <div class="ent-date">${ymd(d)} <i>·</i> 星期${WEEK[d.getDay()]} <i>·</i> ${term}</div>
+          <h1 class="${j.name ? '' : 'nameless'}">${esc(name)}</h1>
+          ${latin ? `<div class="latin">${esc(latin)}</div>` : ''}
+          <div class="ent-meta">${j.place ? `<span>${ic('pin')}${esc(j.place)}</span>` : ''}${p ? `<span>${esc(catOf(p.cat).name)}</span><span>${esc(p.family)}</span>` : j.family ? `<span>${esc(j.family)}</span>` : ''}${j.guessed ? '<span class="g">名字来自 AI 的猜测</span>' : ''}</div>
+          ${voice ? `<div class="ent-story"><span class="kicker spot">${esc(voice[0])}</span><p>${esc(voice[1])}</p></div>` : ''}
+          ${j.note ? `<blockquote class="ent-quote"><p>${esc(j.note)}</p><cite>我写下</cite></blockquote>` : ''}
+          ${!j.name ? `<button class="ent-fill" data-edit>给它补上名字 →</button>` : ''}
+        </div>
+      </div>
+      <div class="page ent-more">
+        ${p ? `<button class="ent-lib" data-open="${p.id}"><span class="ph">${img(p)}</span><span><small>图鉴 · ${NO(p)}</small><b>读「${esc(p.cn)}」全文</b><em>${esc((p.facts || [])[0] || '')}</em></span><span class="go">→</span></button>` : ''}
+        ${facts.length ? factsHTML(facts, '关于它 · AI 整理，仅供参考') : ''}
+        ${!p && info && info.kin ? `<section class="a-sec"><span class="kicker">亲戚关系</span><p class="body-p">${esc(info.kin)}</p></section>` : ''}
+        <p class="ent-foot">${j.story ? `遇见笔记由 AI 根据你的照片${p ? '和图鉴资料' : ''}撰写。` : ''}这一页只保存在你自己的浏览器里。</p>
+      </div>
+    </article>
+    <div class="a-actions"><button class="btn out" data-edit>修改</button><button class="btn ink" id="eShare">${ic('img')}存为图片</button></div>`);
+  hydrate(el); bind(el);
+  $$('[data-edit]', el).forEach(b => b.onclick = () => editEntry(j, el));
+  $('#eShare', el).onclick = () => shareCard(j);
+}
+
+function editEntry(j, el) {
+  let link = plantOf(j.plantId);
+  const sh = openSheet(`<h2>修改这一页</h2>
+    <div class="field"><label>名字</label><div class="cmp-name"><input id="xName" value="${esc(j.name || '')}" placeholder="比如：桂花" autocomplete="off"><div class="cmp-sug" id="xSug"></div></div></div>
+    <div class="cmp-link" id="xLink">${linkHTML(link)}</div>
+    <div class="field"><label>在哪儿遇见的</label><input id="xPlace" value="${esc(j.place || '')}" maxlength="30"></div>
+    <div class="field"><label>写一句</label><input id="xNote" value="${esc(j.note || '')}" maxlength="80"></div>
+    <p class="note" id="xTip">${AI_OK() ? '改了名字的话，会按新名字重写遇见笔记（算 1 次 AI 次数）。' : ''}</p>
+    <button class="btn ink" id="xOk">${ic('check')}保存</button>
+    <button class="opt danger" id="xDel"><span class="oi">${ic('close')}</span><span><b>删除这一页</b><small>照片和笔记会一起删掉，不能恢复</small></span></button>`);
+  const inp = $('#xName', sh);
+  nameSuggest(inp, $('#xSug', sh), p => { link = p; $('#xLink', sh).innerHTML = linkHTML(p); });
+  $('#xOk', sh).onclick = async () => {
+    const name = inp.value.trim(), p = link || matchPlant(name), renamed = name !== (j.name || '');
+    j.place = $('#xPlace', sh).value.trim(); j.note = $('#xNote', sh).value.trim();
+    if (renamed) {
+      Object.assign(j, { name: p ? p.cn : name, plantId: p ? p.id : null, latin: p ? p.latin : '', family: p ? p.family : '', cat: p ? p.cat : '', guessed: false });
+      delete j.story; delete j.info; delete j.ai;
+      if (p && !S.collected[p.id]) S.collected[p.id] = { date: j.date, place: j.place };
+      if (name && AI_OK()) {
+        $('#xOk', sh).disabled = true; $('#xOk', sh).innerHTML = '<span class="ai-loading"><i></i>正在重写遇见笔记…</span>';
+        try {
+          const src = jPhoto(j) || (j.pic ? await PHOTOS.url(j.jid) : '');
+          const r = await postAI('/api/note', noteBody(j, p, src ? smallB64(await loadCanvas(src, 768)) : ''));
+          if (r.is_plant !== false && r.note) j.story = r.note;
+          if (!p && r.is_plant !== false) { j.info = pickInfo(r); j.latin = r.name_latin || ''; j.family = r.family_cn || ''; }
+        } catch (e) { toast(`笔记没写成：${esc(e.message)}`); }
+      }
+    }
+    save(); closeSheet(); closeArticle(el); rerender(); openEntry(j);
+  };
+  $('#xDel', sh).onclick = () => {
+    if (!confirm('删除这一页？照片和笔记会一起删掉，不能恢复。')) return;
+    S.journal = S.journal.filter(x => x !== j); if (j.pic) PHOTOS.del(j.jid);
+    save(); closeSheet(); closeArticle(el); rerender(); toast('已删除这一页');
+  };
+}
+
+// ───────────────────────── 存为图片：1080×1440 的杂志页
+function wrapLines(ctx, text, width, max) {
+  const lines = []; let cur = '';
+  for (const ch of text) {
+    if (ctx.measureText(cur + ch).width > width) { lines.push(cur); cur = ch; if (lines.length === max) break; } else cur += ch;
+  }
+  if (lines.length < max && cur) lines.push(cur);
+  else if (lines.length === max && lines.join('').length < text.length) { let l = lines[max - 1]; while (l && ctx.measureText(l + '…').width > width) l = l.slice(0, -1); lines[max - 1] = l.replace(/[，。、；：,.]$/, '') + '…'; }
+  return lines;
+}
+function spaced(ctx, text, x, y, sp, align = 'left') {
+  const w = [...text].reduce((s, ch) => s + ctx.measureText(ch).width + sp, -sp);
+  let cx = align === 'right' ? x - w : align === 'center' ? x - w / 2 : x;
+  for (const ch of text) { ctx.fillText(ch, cx, y); cx += ctx.measureText(ch).width + sp; }
+}
+const loadImg = src => new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = rej; im.src = src; });
+async function shareCard(j) {
+  const p = plantOf(j.plantId), no = pad3(entryNo(j)), d = parse(j.date), term = j.term || solar(d).cur;
+  toast('正在排版…');
+  const src = jPhoto(j) || (j.pic ? await PHOTOS.url(j.jid).catch(() => '') : '') || (p && p.photo && p.photo.src);
+  try { await Promise.all([document.fonts.load('50px "Zhiyu Logo"', '植遇'), document.fonts.ready]); } catch {}
+  let im = null; try { im = src ? await loadImg(src) : null; } catch {}
+  const W = 1080, H = 1440, M = 72, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const x = cv.getContext('2d');
+  const SERIF = '"Songti SC", "STSong", "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", serif', SANS = '"PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif';
+  const LAT = '"Hoefler Text", "Baskerville", Georgia, serif';
+  x.fillStyle = '#F4F5F1'; x.fillRect(0, 0, W, H);
+  x.fillStyle = '#111311'; x.textBaseline = 'alphabetic';
+  x.font = `400 52px "Zhiyu Logo", ${SERIF}`; x.fillText('植遇', M, 122);
+  x.font = `600 19px ${SANS}`; x.fillStyle = '#4A4D49'; spaced(x, `FIELD NOTES  —  No. ${no}`, W - M, 112, 5, 'right');
+  x.fillStyle = '#111311'; x.fillRect(M, 150, W - 2 * M, 2);
+  const ph = { x: M, y: 186, w: W - 2 * M, h: 770 };
+  x.fillStyle = '#20261f'; x.fillRect(ph.x, ph.y, ph.w, ph.h);
+  if (im) { const k = Math.max(ph.w / im.width, ph.h / im.height), sw = ph.w / k, sh = ph.h / k;
+    x.drawImage(im, (im.width - sw) / 2, (im.height - sh) / 2, sw, sh, ph.x, ph.y, ph.w, ph.h); }
+  x.font = `500 22px ${SANS}`; x.fillStyle = '#1F4D3A';
+  spaced(x, [ymd(d), term, j.place].filter(Boolean).join('   ·   '), M, 1012, 3);
+  const name = j.name || '还不知道名字的植物'; let fs = 78;
+  do { x.font = `300 ${fs}px ${SERIF}`; fs -= 4; } while (x.measureText(name).width > W - 2 * M && fs > 40);
+  x.fillStyle = '#111311'; x.fillText(name, M - 4, 1102);
+  const latin = j.latin || (p && p.latin) || '';
+  if (latin) { x.font = `italic 400 31px ${LAT}`; x.fillStyle = '#4A4D49'; x.fillText(latin, M, 1152); }
+  const story = j.story || j.note || (p && p.persona) || '';
+  x.font = `400 28px ${SERIF}`; x.fillStyle = '#2A2D29';
+  wrapLines(x, story, W - 2 * M, 3).forEach((l, i) => x.fillText(l, M, (latin ? 1220 : 1190) + i * 48));
+  x.fillStyle = 'rgba(17,19,17,.25)'; x.fillRect(M, 1368, W - 2 * M, 1);
+  x.font = `500 16px ${SANS}`; x.fillStyle = '#8E918C';
+  spaced(x, 'ZHIYU — A FIELD GUIDE TO EVERYDAY PLANTS', M, 1404, 3.5);
+  spaced(x, 'jonilin0210.github.io/zhiyu', W - M, 1404, 1.5, 'right');
+  const blob = await toBlob(cv, .92), url = URL.createObjectURL(blob);
+  const file = new File([blob], `植遇-遇见手记-No${no}.jpg`, { type: 'image/jpeg' });
+  const canShare = navigator.canShare && navigator.canShare({ files: [file] });
+  const sh = openSheet(`<h2>存为图片</h2><p>${'ontouchstart' in window ? '长按图片可以存到相册，也可以直接分享。' : '下载下来，发给朋友或者贴进你的手账。'}</p>
+    <img class="share-img" src="${url}" alt="遇见手记 No. ${no}">
+    <div class="share-acts">${canShare ? `<button class="btn ink" id="shGo">${ic('arrow')}分享</button>` : ''}<a class="btn ${canShare ? 'out' : 'ink'}" href="${url}" download="${file.name}">下载图片</a></div>`);
+  const go = $('#shGo', sh); if (go) go.onclick = () => navigator.share({ files: [file], title: `遇见手记 No. ${no}` }).catch(() => {});
 }
 
 // ───────────────────────── 文章：识别报告
@@ -797,7 +1059,7 @@ function showResult(r, photo, saved) {
       </div>
     </div>
     <div class="a-actions">
-      ${r.lookup ? (lib ? `<button class="btn ink" data-lib>读图鉴全文</button>` : `<button class="btn ink" data-cam>${ic('cam')}遇见了就拍下来</button>`)
+      ${r.lookup ? (lib ? `<button class="btn ink" data-lib>读图鉴全文</button>` : `<button class="btn ink" data-cam>${ic('cam')}遇见了就记一页</button>`)
         : saved ? (lib ? `<button class="btn out" data-lib>读图鉴全文</button>` : '') : `<button class="btn ink" data-keep>${ic('pin')}${lib ? '收进图鉴' : '记进足迹'}</button>`}
       ${lib && lib.home && lib.care && !S.garden.some(g => g.plantId === lib.id) ? `<button class="btn out" data-own>${ic('pot')}我也养了</button>` : ''}
     </div>`);
@@ -869,11 +1131,10 @@ function openSearch(q = '') {
             srow(p, `${catOf(p.cat).name} · ${esc(p.family)}`, `<span class="snip">${markQ(around(snip, v), v)}</span>`)).join('')}</section>` : '')
         + (!hits.length && text.length ? `<p class="srch-more">没有名叫「${esc(v)}」的植物。${SVC.configured ? `<button id="srchAi">用 AI 查一查这个名字</button>` : ''}<span id="srchAiMsg"></span></p>` : '')
         + (!hits.length && !text.length ? `<div class="srch-none"><div><h4>图鉴里还没有「${esc(v)}」</h4>
-            <p>${SVC.configured ? '可以请 DeepSeek 按名字查一查这种植物，结果会标明是 AI 生成的内容。' : SVC.down ? '识别服务暂时维护中，AI 查询稍后再试。' : '配置 DeepSeek API Key 后，可以按名字请 AI 查一查。'}${SVC.down ? '' : '遇见实物的话，拍张照识别会更准。'}</p>
-            <div class="acts">${SVC.configured ? `<button class="btn ink" id="srchAi">${ic('spark')}用 AI 查一查「${esc(v)}」</button>` : ''}${SVC.down ? '' : `<button class="btn out" id="srchCam">${ic('cam')}拍照识别</button>`}</div>
+            <p>${SVC.configured ? '可以请 DeepSeek 按名字查一查这种植物，结果会标明是 AI 生成的内容。' : SVC.down ? 'AI 小助手暂时在休息，AI 查询稍后再试。' : '配置 DeepSeek API Key 后，可以按名字请 AI 查一查。'}</p>
+            <div class="acts">${SVC.configured ? `<button class="btn ink" id="srchAi">${ic('spark')}用 AI 查一查「${esc(v)}」</button>` : ''}</div>
             <p id="srchAiMsg"></p></div></div>` : '');
       const ai = $('#srchAi', L); if (ai) ai.onclick = () => aiLookup(v);
-      const cm = $('#srchCam', L); if (cm) cm.onclick = () => { closeSearch(); openCamSheet(); };
     }
     rows().forEach(r => r.onclick = () => { closeSearch(); openDetail(r.dataset.pid); });
     sel = 0; mark();
