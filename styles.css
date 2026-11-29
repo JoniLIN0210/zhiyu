@@ -572,7 +572,6 @@ html { overflow-x: clip; }
 .ticker:hover .track { animation-play-state: paused; }
 .ticker button { font-family: var(--latin); font-style: italic; font-size: 28px; padding: 0 30px; color: var(--ink2); position: relative; transition: color .3s; }
 .ticker button:hover { color: var(--spot); }
-.ticker button::after { content: "✳"; position: absolute; right: -8px; top: 50%; transform: translateY(-50%); font-size: 12px; color: var(--mute); font-style: normal; }
 .ticker button small { font-family: var(--serif); font-style: normal; font-size: 14px; color: var(--mute); margin-left: 10px; }
 @keyframes tick { to { transform: translateX(-50%); } }
 
@@ -1029,4 +1028,39 @@ h1.nameless, h3.nameless, h4.nameless { color: var(--ink2); }
   .jr-grid { grid-template-columns: 1fr 1fr; gap: 36px 14px; margin-top: 48px; padding-top: 28px; }
   .jr-card .no { font-size: 26px; }
   .mine-sec { margin-top: 64px; }
+}
+
+/* ───────── v10 封底：深绿色，全站共用；不放装饰图案 ───────── */
+.foot { position: relative; margin-top: 140px; background: #1A3B2E; color: rgba(255,255,255,.88); overflow: hidden; }
+.foot.grain::after { mix-blend-mode: overlay; opacity: .35; }
+.foot > .page { position: relative; z-index: 1; padding-top: 104px; padding-bottom: 36px; }
+.foot-top { display: grid; grid-template-columns: 7fr 5fr; gap: 64px; align-items: end; padding-bottom: 60px; border-bottom: 1px solid rgba(255,255,255,.2); }
+.foot-logo b { display: block; font-family: "Zhiyu Logo", "Hiragino Mincho ProN", var(--serif); font-weight: 400; font-size: clamp(110px, 13vw, 200px); line-height: .88; letter-spacing: .08em; color: #fff; }
+.foot-logo span { display: block; margin-top: 22px; font-family: var(--latin); font-style: italic; font-size: 19px; color: rgba(255,255,255,.55); }
+.foot-say { font-family: var(--serif); font-weight: 300; font-size: 22px; line-height: 1.95; color: rgba(255,255,255,.9); }
+.foot-cols { display: grid; grid-template-columns: 2fr 3fr 3fr 3fr; gap: 56px; padding: 48px 0 72px; }
+.foot-cols h6 { font-size: 10.5px; font-weight: 600; letter-spacing: .24em; color: rgba(255,255,255,.5); margin-bottom: 18px; }
+.foot-cols p { font-size: 13.5px; line-height: 2; color: rgba(255,255,255,.78); }
+.foot-nav button { display: block; font-family: var(--serif); font-size: 18px; line-height: 2.05; color: rgba(255,255,255,.9); transition: color .2s, transform .3s var(--ease); }
+.foot-nav button:hover { color: #fff; transform: translateX(4px); }
+.foot .u { margin-top: 12px; font-size: 13px; color: rgba(255,255,255,.85); border-bottom: 1px solid rgba(255,255,255,.35); padding-bottom: 2px; }
+.foot-mail { text-decoration: none; display: inline-block; margin-top: 12px; font-family: var(--latin); font-size: 20px; color: #fff; border-bottom: 1px solid rgba(255,255,255,.35); padding-bottom: 3px; transition: border-color .2s; word-break: break-all; }
+.foot .u:hover, .foot-mail:hover { border-color: #fff; color: #fff; }
+.foot-bot { display: flex; justify-content: space-between; align-items: center; gap: 12px 24px; flex-wrap: wrap; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.2); font-size: 11px; letter-spacing: .16em; color: rgba(255,255,255,.5); }
+.foot-bot button { font-size: 11px; letter-spacing: .16em; color: rgba(255,255,255,.7); }
+.foot-bot button:hover { color: #fff; }
+@media (max-width: 1180px) { .foot-cols { grid-template-columns: 1fr 1fr; gap: 44px 40px; } }
+@media (max-width: 760px) {
+  .main { padding-bottom: 0; }
+  .foot { margin-top: 96px; }
+  .foot > .page { padding-top: 64px; padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+  .foot-top { grid-template-columns: 1fr; gap: 26px; padding-bottom: 40px; }
+  .foot-logo b { font-size: 96px; }
+  .foot-logo span { font-size: 15px; margin-top: 16px; }
+  .foot-say { font-size: 17.5px; }
+  .foot-cols { grid-template-columns: 1fr 1fr; gap: 36px 20px; padding: 36px 0 48px; }
+  .foot-cols > div:nth-child(n+3) { grid-column: 1 / -1; }
+  .foot-nav button { font-size: 17px; }
+  .foot-mail { font-size: 18px; }
+  .foot-bot { flex-direction: column; align-items: flex-start; }
 }

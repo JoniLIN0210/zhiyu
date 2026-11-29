@@ -267,13 +267,7 @@ function renderHome() {
       <div class="index" id="catIndex">${CATS.map((c, i) => { const cover = plantOf(CAT_COVER[c.id]) || PLANTS.find(p => p.cat === c.id && p.photo);
         return `<div class="r sr" data-cat="${c.id}" data-img="${cover && cover.photo ? cover.photo.src : ''}"><span class="thumb">${img(cover)}</span><span class="n">0${i + 1}</span><h3>${c.name}</h3><span class="en">${c.en}</span><span class="c">${PLANTS.filter(p => p.cat === c.id).length} 种 →</span></div>`; }).join('')}
         <div class="float" id="catFloat"><img alt=""></div></div>
-    </section>
-
-    <footer class="colophon band grain">
-      <div><div class="word"><b>植遇</b><span>Zhiyu</span></div><p style="margin-top:10px">一本关于身边植物的图鉴。拍下遇见的植物，认识它，记住它。</p></div>
-      <div><h5>图片</h5>植物照片来自 Wikimedia Commons，按各自的知识共享协议使用，作者署名见每张图下方。<br><button id="credits">全部图片来源</button></div>
-      <div><h5>内容</h5>冷知识与问答整理自维基百科、中国植物志等公开资料，每篇文章末尾列有来源；遇见笔记和看图猜名由 DeepSeek 提供。</div>
-    </footer>`;
+    </section>`;
 
   const v = $('#v-home'); bind(v);
   $$('[data-flip]', v).forEach(f => f.onclick = e => { if (!e.target.closest('[data-open]')) f.classList.toggle('on'); });
@@ -288,7 +282,6 @@ function renderHome() {
     r.onmouseenter = () => { if (!r.dataset.img) return; fl.firstElementChild.src = r.dataset.img; fl.style.top = (r.offsetTop - 120) + 'px'; fl.classList.add('show'); };
     r.onmouseleave = () => fl.classList.remove('show');
   });
-  $('#credits').onclick = openCredits;
 }
 
 // ───────────────────────── 问答游戏
@@ -1169,8 +1162,32 @@ async function aiLookup(name) {
   } catch (e) { msg.innerHTML = `<span style="color:#B23A24">${esc(e.message)}</span>`; if (btn) btn.disabled = false; }
 }
 
+
+// ───────────────────────── 封底（全站底部）
+const CONTACT = 'linjunru0210@gmail.com';
+function renderFoot() {
+  const d = today(), so = solar(d);
+  $('#foot').innerHTML = `<div class="page">
+    <div class="foot-top">
+      <div class="foot-logo"><b>植遇</b><span>Zhiyu — A field guide to everyday plants</span></div>
+      <p class="foot-say">一本关于身边植物的图鉴。<br>认识它，记住它，在四季里与它重逢。</p>
+    </div>
+    <div class="foot-cols">
+      <div><h6>栏目 · Sections</h6><nav class="foot-nav">${TABS.map(([id, name]) => `<button data-ft="${id}">${name}</button>`).join('')}</nav></div>
+      <div><h6>本刊 · About</h6><p>收录 ${PLANTS.length} 种植物，分为 ${CATS.length} 类；花历按二十四节气编排，遇见手记只保存在你自己的浏览器里。</p></div>
+      <div><h6>出处 · Sources</h6><p>照片来自 Wikimedia Commons，按知识共享许可使用。资料整理自维基百科、中国植物志等公开资料。遇见笔记与看图猜名由 DeepSeek 提供。</p><button class="u" id="credits">全部图片来源</button></div>
+      <div><h6>来信 · Contact</h6><p>植遇由 Joni 设计与编辑。<br>疑问、建议或合作，欢迎来信：</p><a class="foot-mail" href="mailto:${CONTACT}">${CONTACT}</a></div>
+    </div>
+    <div class="foot-bot"><span>© ${d.getFullYear()} 植遇 Zhiyu · Designed by Joni</span><span>Vol. ${String(d.getFullYear()).slice(2)} — No. ${weekNo(d)} · ${so.cur}</span><button id="ftTop">回到封面 ↑</button></div>
+  </div>`;
+  $$('[data-ft]').forEach(b => b.onclick = () => go(b.dataset.ft));
+  $('#credits').onclick = openCredits;
+  $('#ftTop').onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
 // ───────────────────────── 启动
 masthead();
+renderFoot();
 refreshSvc();
 go('home');
 })();
