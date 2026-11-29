@@ -3,11 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#F3F4F1">
+<meta name="theme-color" content="#F5F6F3">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>植遇 · 遇见身边的植物</title>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="theme.css">
 <script src="botany.js"></script>
+<script src="motion.js"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -32,30 +34,25 @@
   <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 14-14 0 9-6 14-14 14z"/><path d="M5 19l8-8"/></symbol>
 </svg>
 
-<!-- 刊头：上方是大字标（随页面滚走），下方导航条吸顶；滚动后导航条左侧出现小字标 -->
-<header class="mast">
-  <div class="page">
-    <div class="mast-top"><span id="issue"></span><span class="orn">植物 <i>❧</i> 时令 <i>❧</i> 日常</span><span id="mdate"></span></div>
-    <div class="mast-hero">
-      <button class="mh-side" data-msearch><svg class="ic" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-search"/></svg><span>搜索植物</span><kbd>/</kbd></button>
-      <div class="mast-logo" data-home><b>植遇</b><span>ZHIYU &nbsp;—&nbsp; A FIELD GUIDE TO EVERYDAY PLANTS</span></div>
-      <div class="mh-side r">
-        <button class="iconbtn" data-settings aria-label="设置"><svg class="ic" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-gear"/></svg><span class="dotst" id="svcDot"></span></button>
-        <button class="camlink" data-cam><svg class="ic" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-cam"/></svg>记一次遇见</button>
-      </div>
-    </div>
+<!-- 首次打开的开场：字标逐字升起，计数到 100 后幕布上收 -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="it-mark"><span><b>植</b></span><span><b>遇</b></span></div>
+  <div class="it-sub">A field guide to everyday plants</div>
+  <div class="it-n">000</div>
+</div>
+<!-- 栏目转场幕布 -->
+<div class="veil" id="veil" aria-hidden="true"><div class="vl-in"><div class="vl-t"></div><div class="vl-s"></div></div></div>
+
+<!-- 页眉：固定在顶部，向下滚时收起、向上滚时出现；压在深色章节上自动反白 -->
+<header class="hdr" id="hdr">
+  <button class="hdr-logo" data-home aria-label="植遇 首页"><b>植遇</b><span>Zhiyu</span></button>
+  <nav class="nav" id="nav"></nav>
+  <div class="hdr-act">
+    <button class="hdr-s" data-msearch><svg class="ic" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><use href="#i-search"/></svg><span>搜索</span><kbd>/</kbd></button>
+    <button class="iconbtn" data-settings aria-label="设置"><svg class="ic" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-gear"/></svg><span class="dotst" id="svcDot"></span></button>
+    <button class="camlink" data-cam data-magnet><span>记一次遇见</span></button>
   </div>
 </header>
-<div class="mast-bar" id="mastBar">
-  <div class="page">
-    <div class="mb-word" data-home><b>植遇</b><span>Zhiyu</span></div>
-    <nav class="nav" id="nav"></nav>
-    <div class="mb-act">
-      <button class="iconbtn" data-msearch aria-label="搜索"><svg class="ic" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><use href="#i-search"/></svg></button>
-      <button class="camlink sm" data-cam><svg class="ic" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-cam"/></svg>记录</button>
-    </div>
-  </div>
-</div>
 <div class="srch" id="srch" aria-hidden="true"></div>
 
 <main class="main">

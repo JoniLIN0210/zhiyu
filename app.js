@@ -25,12 +25,8 @@ const img = (p, cls = '') => p && p.photo
   : `<div class="noimg">${esc(((p && p.cn) || '?')[0])}</div>`;
 const raw = (src, alt = '') => `<span class="lz" style="background:#20261f"><img src="${src}" alt="${esc(alt)}" onload="this.classList.add('ok')"></span>`;
 
-// 滚动揭幕：进入视口时淡入，照片从下往上展开
-const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' }) : null;
-function reveal(root = document) {
-  if (!io) { document.documentElement.classList.add('no-motion'); return; }
-  $$('.sr:not(.in)', root).forEach((el, i) => { el.style.transitionDelay = `${(i % 4) * 90}ms`; io.observe(el); });
-}
+// 入场动效交给 motion.js（按行切分标题、照片幕布揭开、淡入）
+function reveal(root = document) { if (window.M) M.scan(root); else $$('.sr', root).forEach(el => el.classList.add('in')); }
 
 // 许可名称 → 知识共享许可原文链接（公有领域没有许可原文，不加链接）
 function licUrl(lic) {
@@ -46,6 +42,8 @@ const NO = p => 'No. ' + String(PLANTS.indexOf(p) + 1).padStart(3, '0');
 const monthsLabel = ms => { if (!ms || !ms.length) return '全年'; const a = ms[0], b = ms[ms.length - 1]; return a === b ? `${a}月` : `${a}–${b}月`; };
 const inSeason = (p, m) => p.season && p.season.months && p.season.months.includes(m);
 const hash = s => [...String(s)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+// 按种子打乱用：先各自取哈希再充分搅匀，种子差 1 也会得到完全不同的顺序
+const rnd = (id, seed) => { let n = hash(id) ^ Math.imul(hash(seed), 0x9E3779B1); n ^= n >>> 16; n = Math.imul(n, 0x45D9F3B); n ^= n >>> 16; n = Math.imul(n, 0x45D9F3B); return (n ^ n >>> 16) >>> 0; };
 const TYPE_COLOR = { '花期': '#C8496B', '叶色': '#C98E1A', '果期': '#9C4A2B', '其他': '#2E6B52' };
 const typeKey = t => ['花期', '叶色', '果期'].includes(t) ? t : '其他';
 
@@ -78,13 +76,33 @@ function openSheet(html) {
 function closeSheet() { $('#mask').classList.remove('open'); $('#sheet').classList.remove('open'); }
 $('#mask').onclick = closeSheet;
 
+// ───────────────────────── 浏览记录
+// 栏目切换、打开文章、打开搜索都记进浏览器历史：返回键（或页面上的「返回」）回到原来的栏目和滚动位置
+history.scrollRestoration = 'manual';
+const hst = () => history.state || { tab: 'home', layer: 0 };
+const srchOpen = () => $('#srch').classList.contains('open');
+// 当前这条记录对应的东西已经被代码关掉了（比如关掉文章紧接着打开另一篇），下一次就覆盖它而不是再叠一条
+const stale = s => (s.layer || 0) > stack.length || (s.srch && !srchOpen());
+function pushLayer(replace, extra) {
+  const s = { tab: current, layer: stack.length, y: scrollY, ...extra };
+  replace ? history.replaceState(s, '') : history.pushState(s, '');
+}
+// 用户主动关闭：如果它是历史里最上面那一层，走一次「后退」，让后退键和关闭按钮保持一致
+function back(el = stack[stack.length - 1]) {
+  if (!el) return;
+  if (el === stack[stack.length - 1] && el._h && hst().layer === stack.length) history.back();
+  else closeArticle(el);
+}
+
 const stack = [];
 function openArticle(html) {
   const el = document.createElement('div');
   el.className = 'article'; el.innerHTML = html;
+  const rep = stale(hst());
   document.body.appendChild(el); stack.push(el); document.body.classList.add('lock');
+  pushLayer(rep); el._h = true;
   requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('open')));
-  $$('[data-close]', el).forEach(b => b.onclick = () => closeArticle(el));
+  $$('[data-close]', el).forEach(b => b.onclick = () => back(el));
   const prog = $('.a-bar .prog', el);
   if (prog) el.addEventListener('scroll', () => { prog.style.width = Math.min(100, el.scrollTop / Math.max(1, el.scrollHeight - el.clientHeight) * 100) + '%'; }, { passive: true });
   setTimeout(() => reveal(el), 50);
@@ -97,7 +115,7 @@ function closeArticle(el = stack[stack.length - 1]) {
   if (!stack.length) document.body.classList.remove('lock');
 }
 const closeAll = () => [...stack].forEach(a => closeArticle(a));
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { if ($('#sheet').classList.contains('open')) closeSheet(); else if ($('#srch').classList.contains('open')) closeSearch(); else closeArticle(); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { if ($('#sheet').classList.contains('open')) closeSheet(); else if (srchOpen()) searchBack(); else back(); } });
 
 // ───────────────────────── 时令
 function termList(y) { return SOLAR_TERMS.map(([m, d, n]) => ({ n, m, d, date: new Date(y, m - 1, d) })); }
@@ -121,32 +139,96 @@ function renderNav() {
   $$('#tabbar [data-cam]').forEach(b => b.onclick = openCamSheet);
 }
 function masthead() {
-  const d = today(), so = solar(d);
-  $('#issue').textContent = `Vol. ${String(d.getFullYear()).slice(2)} — No. ${weekNo(d)}`;
-  $('#mdate').textContent = `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')} ${WEEK_EN[d.getDay()]} · ${so.cur}`;
+  const hdr = $('#hdr'), root = document.documentElement;
   $$('[data-settings]').forEach(b => b.onclick = openSettings);
-  $$('.mast [data-cam], .mast-bar [data-cam]').forEach(b => b.onclick = openCamSheet);
-  $$('.mast [data-home], .mast-bar [data-home]').forEach(b => b.onclick = () => go('home'));
-  $$('.mast [data-msearch], .mast-bar [data-msearch]').forEach(b => b.onclick = () => openSearch());
-  // 大字标滚出视口后，导航条变成带小字标的吸顶样式
-  const bar = $('#mastBar'), hero = $('.mast');
-  const onScroll = () => bar.classList.toggle('stuck', scrollY > hero.offsetHeight - 4);
-  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  $$('[data-cam]', hdr).forEach(b => b.onclick = openCamSheet);
+  $$('[data-home]', hdr).forEach(b => b.onclick = () => go('home'));
+  $$('[data-msearch]', hdr).forEach(b => b.onclick = () => openSearch());
+  // 页眉：向下滚收起、向上滚出现。背景色场：视口中线落在哪个带 data-bg 的章节上，整页就过渡成那个颜色
+  let lastY = scrollY, ticking = false, curBg = '';
+  const update = () => {
+    ticking = false;
+    const y = scrollY, vh = innerHeight;
+    hdr.classList.toggle('hide', y > lastY + 2 && y > 240 && !document.body.classList.contains('lock'));
+    if (y < lastY - 2 || y < 240) hdr.classList.remove('hide');
+    hdr.classList.toggle('solid', y > 24);
+    root.classList.toggle('hh', hdr.classList.contains('hide'));
+    lastY = y;
+    let bg = '', dark = false;
+    const view = $('#v-' + current);
+    for (const s of [...$$('[data-bg]', view), ...$$('#foot[data-bg]')]) {
+      const r = s.getBoundingClientRect();
+      if (r.top <= vh * .55 && r.bottom > vh * .55) { bg = s.dataset.bg; dark = s.hasAttribute('data-dark'); break; }
+    }
+    if (bg !== curBg) {
+      curBg = bg;
+      bg ? root.style.setProperty('--bg', bg) : root.style.removeProperty('--bg');
+      root.classList.toggle('dk', dark);
+    }
+  };
+  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+  addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll);
+  masthead.sync = () => { curBg = null; update(); };
   // 按 / 或 ⌘K 打开全站搜索
   addEventListener('keydown', e => {
     const typing = /INPUT|TEXTAREA/.test(document.activeElement && document.activeElement.tagName);
     if ((e.key === '/' && !typing) || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k')) { e.preventDefault(); openSearch(); }
   });
 }
+const TAB_EN = { home: 'Field notes', atlas: 'The index', calendar: 'The almanac', mine: 'My plants' };
+let booted = false;
 function go(tab, opts = {}) {
-  current = tab;
-  $$('.view').forEach(v => v.hidden = v.id !== 'v-' + tab);
-  RENDER[tab](opts);
-  renderNav();
-  window.scrollTo({ top: 0 });
-  const v = $('#v-' + tab); v.classList.remove('rv'); void v.offsetWidth; v.classList.add('rv');
-  reveal(v);
+  // 记下当前栏目滚到了哪里，再为新栏目新开一条记录；后退时 popstate 带着 y 回来
+  if (!opts.pop) {
+    if (!booted) history.replaceState({ tab, layer: 0 }, '');
+    else if (tab !== current) {
+      history.replaceState({ ...hst(), y: scrollY }, '');
+      history.pushState({ tab, layer: 0, from: current }, '');
+    }
+  }
+  const swap = () => {
+    current = tab;
+    $$('.view').forEach(v => v.hidden = v.id !== 'v-' + tab);
+    RENDER[tab](opts);
+    renderNav();
+    const view = $('#v-' + tab), from = hst().from;
+    // 从别的栏目跳过来的，页头给一个回去的入口
+    const head = $('.ph-head > div', view);
+    if (head && from && from !== tab) {
+      head.insertAdjacentHTML('afterbegin', `<button class="backto" data-back><span>←</span>回到「${(TABS.find(t => t[0] === from) || [])[1] || '发现'}」</button>`);
+      $('[data-back]', head).onclick = () => history.back();
+    }
+    window.scrollTo(0, opts.y || 0);
+    reveal(view);
+    if (opts.y) restoreAt(view, opts.y);
+    // 幕布后面直接换成新页面的底色，不做渐变
+    const root = document.documentElement;
+    root.classList.add('no-tr');
+    if (masthead.sync) masthead.sync();
+    requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove('no-tr')));
+  };
+  // 切换栏目时整屏幕布转场；首次打开、或停留在同一栏目时直接渲染
+  if (!booted || tab === current || !window.M) { booted = true; swap(); return; }
+  M.transition((TABS.find(t => t[0] === tab) || [])[1] || '', TAB_EN[tab], swap);
 }
+// 回到原位置后：视口上方的入场元素直接显示（不然往回滚时会重新播一遍）；画廊高度要等图片定下来，稍后再校准一次
+function restoreAt(view, y) {
+  const fix = () => {
+    if (Math.abs(scrollY - y) > 2) window.scrollTo(0, y);
+    $$('[data-r], .sr', view).forEach(el => { if (el.getBoundingClientRect().bottom < 0) el.classList.add('in'); });
+  };
+  requestAnimationFrame(fix); setTimeout(fix, 450);
+}
+addEventListener('popstate', e => {
+  const s = e.state || { tab: 'home', layer: 0 };
+  if ($('#sheet').classList.contains('open')) closeSheet();
+  if (!s.srch && srchOpen()) closeSearch();
+  while (stack.length > (s.layer || 0)) closeArticle(stack[stack.length - 1]);
+  const moved = s.tab !== current;
+  if (moved) go(s.tab, { pop: true, y: s.y || 0 });
+  // 落到一条已经失效的记录上（它对应的文章早被代码关了），这一下后退看不出变化，就再退一步
+  if (stale(s)) moved ? history.replaceState({ ...s, layer: stack.length, srch: 0 }, '') : history.back();
+});
 const rerender = () => { const y = scrollY; RENDER[current]({ keep: true }); renderNav(); reveal($('#v-' + current)); window.scrollTo({ top: y }); };
 function bind(root) {
   $$('[data-open]', root).forEach(el => el.addEventListener('click', e => { e.stopPropagation(); openDetail(el.dataset.open); }));
@@ -168,7 +250,7 @@ function flipCards(n, seed) {
   const a = KIN_CARDS.map(k => ({ id: 'k_' + k.id, t: k.rel === 'same' ? '是亲戚吗' : '是一家吗', q: k.q, a: k.a, plant: k.id }));
   const b = QUIZ.map(q => ({ id: q.id, t: TYPE_NAME[q.type] || '冷知识', q: q.q,
     a: (q.format === 'tf' ? (q.answer ? '对。' : '不对。') : `答案是「${q.options[q.answer]}」。`) + q.explain, plant: q.plant }));
-  return [...a, ...b].sort((x, y) => hash(x.id + seed) - hash(y.id + seed)).slice(0, n);
+  return [...a, ...b].sort((x, y) => rnd(x.id, seed) - rnd(y.id, seed)).slice(0, n);
 }
 const flipHTML = (k, i) => { const p = plantOf(k.plant); return `
   <div class="flip sr" data-flip><div class="flip-in">
@@ -176,112 +258,211 @@ const flipHTML = (k, i) => { const p = plantOf(k.plant); return `
     <div class="flip-b">${p && p.photo ? `<img src="${p.photo.src}" alt="" loading="lazy">` : ''}<div class="A">A.</div><p>${esc(k.a)}</p>${p ? `<button data-open="${p.id}">读「${esc(p.cn)}」</button>` : ''}</div>
   </div></div>`; };
 
-let browseSeed = 0;
+let browseSeed = 0, flipSeed = 0;
+const CHAPTERS = [['一', '今日'], ['二', '当季'], ['三', '闲读'], ['四', '图鉴']];
+// 封面底色：取照片主色，压暗、降饱和，每天随封面植物变化
+function tone(hex, l = .16, smax = .3) {
+  const n = parseInt(String(hex || '#26332b').slice(1), 16), r = (n >> 16 & 255) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255;
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn;
+  let h = 0; if (d) h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  h = Math.round(h * 60 + 360) % 360;
+  const s = d ? d / (1 - Math.abs(mx + mn - 1)) : 0;
+  return `hsl(${h} ${Math.round(Math.min(s, smax) * 100)}% ${Math.round(l * 100)}%)`;
+}
+const eager = h => h.replace(' loading="lazy"', '');
+let hsResize = null;
+addEventListener('resize', () => hsResize && hsResize());
+
 function renderHome() {
   const d = today(), m = d.getMonth() + 1, so = solar(d), wk = weekNo(d);
   const doy = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / DAY);
   const seasonal = PLANTS.filter(p => inSeason(p, m));
   const pool = seasonal.filter(p => p.photo && ['花期', '叶色', '果期'].includes(p.season.type));
-  const pick = (pool.length ? pool : PLANTS.filter(p => p.photo))[doy % Math.max(1, (pool.length || PLANTS.filter(p => p.photo).length))];
-  const rest = seasonal.filter(p => p !== pick).sort((a, b) => hash(a.id + doy) - hash(b.id + doy));
+  const withPhoto = PLANTS.filter(p => p.photo);
+  const pick = (pool.length ? pool : withPhoto)[doy % Math.max(1, (pool.length || withPhoto.length))];
+  const rest = seasonal.filter(p => p !== pick && p.photo).sort((a, b) => hash(a.id + doy) - hash(b.id + doy));
   const poems = PLANTS.filter(p => p.poem && p.photo);
   const poemPick = poems.find(p => inSeason(p, m) && p !== pick) || poems[doy % Math.max(1, poems.length)];
-  const perMonth = Array.from({ length: 12 }, (_, i) => { const ps = PLANTS.filter(p => inSeason(p, i + 1)); return { n: ps.length, t: ['花期', '叶色', '果期'].map(t => ps.filter(p => typeKey(p.season.type) === t).length) }; });
-  const maxT = Math.max(1, ...perMonth.flatMap(x => x.t));
-  const feat = rest[0], side = rest.slice(1, 3), row = rest.slice(3, 7);
-  const tick = [...PLANTS].sort((a, b) => hash(a.id + doy) - hash(b.id + doy)).slice(0, 40);
-  const browse = [...PLANTS].filter(p => p.photo).sort((a, b) => hash(a.id + browseSeed + doy) - hash(b.id + browseSeed + doy)).slice(0, 4);
+  const perMonth = Array.from({ length: 12 }, (_, i) => PLANTS.filter(p => inSeason(p, i + 1)).length);
+  const maxM = Math.max(1, ...perMonth);
+  const gallery = rest.slice(0, 9);
+  const browse = withPhoto.filter(p => p !== pick).sort((a, b) => rnd(a.id, browseSeed + '/' + doy) - rnd(b.id, browseSeed + '/' + doy)).slice(0, 5);
+  const chars = [...pick.cn];
+  const heroBg = tone(pick.photo && pick.photo.c);
+  const names = seasonal.filter(p => p !== pick).slice(0, 3).map(p => p.cn);
 
   $('#v-home').innerHTML = `
-    <section class="cover">
-      <div class="cover-txt sr">
-        <span class="kicker spot">Cover story · 本期封面</span>
-        <span class="no">№ ${wk} — ${pick.season ? esc(pick.season.type) + '正当时' : catOf(pick.cat).name}</span>
-        <h1>${esc(pick.cn)}</h1>
-        <div class="latin">${esc(pick.latin)}</div>
-        <p class="lead">${esc(pick.persona)}</p>
-        <div class="specs">
-          <div><span>科</span><span>${esc(pick.family)}</span></div>
-          ${pick.origin ? `<div><span>原产</span><span>${esc(pick.origin)}</span></div>` : ''}
-          <div><span>${pick.season ? esc(pick.season.type) : '观赏期'}</span><span>${pick.season ? monthsLabel(pick.season.months) : '全年'}</span></div>
-          ${pick.alias && pick.alias.length ? `<div><span>别名</span><span>${pick.alias.map(esc).join('、')}</span></div>` : ''}
+    <nav class="rail" id="rail" aria-label="首页章节">${CHAPTERS.map(([n, t], i) => `<button data-ch-go="${i}"><i>${n}</i><span>${t}</span></button>`).join('')}</nav>
+    <section class="hero" id="ch0" data-ch="0" data-bg="${heroBg}" data-dark style="--n:${chars.length}">
+      <div class="hero-pin">
+        <div class="hero-top"><span>${MONTH_CN[m - 1]}${cnNum(d.getDate())}日 · ${so.cur}</span><span>第 ${wk} 期 · 封面植物</span></div>
+        <h1 class="hero-name" aria-label="${esc(pick.cn)}">${chars.map((c, i) => `<span class="hc"><span style="--i:${i}">${esc(c)}</span></span>`).join('')}</h1>
+        <figure class="hero-frame" data-open="${pick.id}"><div class="ph">${eager(img(pick))}</div></figure>
+        <div class="hero-latin"><span>${esc(pick.latin)}</span></div>
+        <div class="hero-foot">
+          <p class="hero-lead">${esc(pick.persona)}</p>
+          <button class="hero-read" data-open="${pick.id}" data-magnet>读「${esc(pick.cn)}」</button>
         </div>
-        <button class="link" data-open="${pick.id}"><span>阅读全文</span>${ic('arrow')}</button>
-      </div>
-      <div class="cover-img bleed-r sr">
-        <div class="vert">${so.cur} · 第${cnNum(so.day)}天 · 距${so.next}${cnNum(so.left)}天</div>
-        <figure><div class="ph" data-open="${pick.id}">${img(pick)}</div>${credit(pick)}</figure>
+        <div class="hero-meta"><span>${esc(pick.family)}</span><span>${pick.season ? esc(pick.season.type) + ' ' + monthsLabel(pick.season.months) : '全年'}</span>${pick.origin ? `<span>原产 ${esc(pick.origin)}</span>` : ''}</div>
       </div>
     </section>
 
-    <nav class="toc sr">
-      <button data-jump="c1"><div class="n">01</div><h3>此刻正当时</h3><p>${seasonal.length} 种植物在这个月最好看</p></button>
-      <button data-jump="c2"><div class="n">02</div><h3>花历</h3><p>一年十二个月的花事与时令</p></button>
-      <button data-jump="c3"><div class="n">03</div><h3>植物冷知识问答</h3><p>${QUIZ.length + KIN_CARDS.length} 道题，看看你认识多少</p></button>
-      <button data-jump="c4"><div class="n">04</div><h3>图鉴索引</h3><p>${PLANTS.length} 种植物，${CATS.length} 个分类</p></button>
-    </nav>
-
-    <div class="ticker" aria-hidden="true"><div class="track">${[...tick, ...tick].map(p => `<button data-open="${p.id}">${esc(p.latin)}<small>${esc(p.cn)}</small></button>`).join('')}</div></div>
-
-    ${feat ? `<section class="chap" id="c1">
-      <div class="chap-h sr"><div><span class="n">01 — In season</span><h2>此刻正当时</h2></div>
-        <div class="deck">${so.cur}前后，城市里值得停下来看一眼的有：${seasonal.slice(0, 6).map(p => esc(p.cn)).join('、')}${seasonal.length > 6 ? `等 ${seasonal.length} 种` : ''}。<br><button class="link" data-goto="calendar">打开${m}月花历 ${ic('arrow')}</button></div></div>
-      <div class="ed">
-        ${item(feat, seasonSub(feat), 'feat')}
-        ${side.length ? `<div class="side">${side.map(p => item(p, seasonSub(p))).join('')}</div>` : ''}
-        ${row.map(p => item(p, seasonSub(p), 'row')).join('')}
-      </div></section>` : ''}
-
-    ${poemPick ? `<section class="spread grain" data-open="${poemPick.id}">${img(poemPick)}
-      <div class="q"><span class="kicker">一句诗 · ${esc(poemPick.cn)}</span><blockquote>${esc(poemPick.poem.line)}</blockquote><cite>—— ${esc(poemPick.poem.src)}</cite></div>
-      ${credit(poemPick)}</section>` : ''}
-
-    <section class="chap" id="c2">
-      <div class="chap-h sr"><div><span class="n">02 — Almanac</span><h2>花历</h2></div>
-        <div class="deck">每个月有多少种植物正当时，柱子表示花期、叶色、果期的数量。点任意一个月份，看那个月的花事。</div></div>
-      <div class="months12 sr">${perMonth.map((x, i) => `<button data-month="${i + 1}" class="${i + 1 === m ? 'now' : ''}"><div class="m">${i + 1}</div><div class="cn">${MONTH_CN[i]}</div>
-        <div class="bars">${x.t.map((v, k) => `<i style="height:${Math.max(2, v / maxT * 18)}px;opacity:${[.9, .6, .35][k]}"></i>`).join('')}</div><div class="c">${x.n} 种</div></button>`).join('')}</div>
-    </section>
-
-    <section class="chap band grain" id="c3">
-      <div class="chap-h sr"><div><span class="n">03 — Quiz</span><h2>植物冷知识问答</h2></div>
-        <div class="deck">名字像的不一定是一家，天天见的也未必真认识。先翻几张卡热热身，再来一局 10 道题。</div></div>
-      <div class="quiz-intro">
-        <div class="sr"><div class="big">${QUIZ.length + KIN_CARDS.length}<small>道题 · 每局随机 10 道</small></div>
-          <div class="types">${Object.values(TYPE_NAME).join(' · ')}</div>
-          <button class="btn ink" data-quiz>开始答题 ${ic('arrow')}</button></div>
-        <div class="qa qa2">${flipCards(4, doy).map(flipHTML).join('')}</div>
+    <section class="state" data-ch="0" data-bg="#F5F6F3">
+      <div class="state-side"><span class="vt">${so.cur} · 第${cnNum(so.day)}天</span></div>
+      <p class="state-t" data-r="lines">${MONTH_CN[m - 1]}，${so.cur}第${cnNum(so.day)}天。图鉴里有 ${seasonal.length} 种植物这个月正好看${names.length ? `，${names.join('、')}都在其中` : ''}。</p>
+      <div class="state-foot" data-r="up">
+        <button class="ul" data-goto="calendar">打开${MONTH_CN[m - 1]}花历</button>
+        <span>距${so.next}还有${cnNum(so.left)}天</span>
       </div>
     </section>
 
-    <section class="chap" id="cb">
-      <div class="chap-h sr"><div><span class="n">Browse</span><h2>随手翻一页</h2></div>
-        <div class="deck">从 ${PLANTS.length} 种里随便抽四种，也许会遇到一个你天天路过却叫不出名字的。<br><button class="link" id="reshuffle">换一批 ${ic('turn')}</button></div></div>
-      <div class="strip">${browse.map(p => `<div class="item hov sr" data-open="${p.id}"><div class="ph">${img(p)}</div>
-        <span class="cat-l">${catOf(p.cat).name} · ${NO(p)}</span><h4>${esc(p.cn)}</h4><p>${esc(p.persona)}</p></div>`).join('')}</div>
+    ${gallery.length ? `<section class="hs" id="c1" data-ch="1">
+      <div class="hs-pin">
+        <div class="hs-track">
+          <div class="hs-head">
+            <span class="vt">${MONTH_CN[m - 1]} · In season</span>
+            <h2 data-r="lines">此刻<br>正当时</h2>
+            <p data-r="lines">${so.cur}前后，城市里值得停下来看一眼的植物。往下滚，一种一种看过去。</p>
+          </div>${gallery.map((p, i) => `
+          <article class="hs-card s${i % 4}" data-open="${p.id}" data-r="blur">
+            <div class="ph">${eager(img(p))}</div>
+            <div class="hs-cap"><span class="no">${NO(p)}</span><h3>${esc(p.cn)}</h3><i>${esc(p.latin)}</i><span class="sub">${seasonSub(p)}</span></div>
+          </article>`).join('')}
+          <button class="hs-end" data-goto="calendar"><span>还有 ${Math.max(0, seasonal.length - gallery.length - 1)} 种</span><b>${m}月花历</b></button>
+        </div>
+        <div class="hs-bar"><span class="hs-c"><b id="hsNow">01</b> / ${String(gallery.length).padStart(2, '0')}</span><span class="hs-l"><i></i></span></div>
+      </div>
+    </section>` : ''}
+
+    <section class="alm" id="c2" data-ch="1" data-bg="#F5F6F3">
+      <div class="sec-h">
+        <h2 data-r="lines">花历</h2>
+        <p data-r="lines">每个月有多少种植物正当时。柱子越高，那个月能看的越多。点任意一个月份，看那个月的花事。</p>
+      </div>
+      <div class="alm-row" data-r="up">${perMonth.map((n, i) => `<button data-month="${i + 1}" class="${i + 1 === m ? 'now' : ''}" style="--h:${(n / maxM).toFixed(3)};--k:${i}">
+        <span class="bar"><i></i></span><b>${i + 1}</b><span class="cn">${MONTH_CN[i]}</span><em>${n}</em></button>`).join('')}</div>
     </section>
 
-    <section class="chap" id="c4">
-      <div class="chap-h sr"><div><span class="n">04 — Index</span><h2>图鉴索引</h2></div>
-        <div class="deck">从窗台上的龟背竹到路边的蒲公英，再到只在热带雨林里开的大王花。<br><button class="link" data-goto="atlas">翻开全部 ${PLANTS.length} 种 ${ic('arrow')}</button></div></div>
+    ${poemPick ? `<section class="verse" id="ch2" data-ch="2" data-bg="#0F1512" data-dark data-open="${poemPick.id}">
+      <div class="verse-img"><div class="ph" data-speed=".12">${img(poemPick)}</div></div>
+      <div class="verse-txt">
+        <blockquote data-r="ink">${(poemPick.poem.line.match(/[^，。！？；、]+[，。！？；、]?/g) || [poemPick.poem.line]).map((t, i) => `<span class="vl" style="--i:${i}">${esc(t)}</span>`).join('')}</blockquote>
+        <cite data-r="up">${esc(poemPick.poem.src)} · ${esc(poemPick.cn)}</cite>
+      </div>
+      ${credit(poemPick)}
+    </section>` : ''}
+
+
+    <section class="qzs" id="c3" data-ch="2" data-bg="#0F1512" data-dark>
+      <div class="qzs-l">
+        <h2 data-r="lines">植物<br>冷知识</h2>
+        <p data-r="lines">名字像的不一定是一家，天天见的也未必真认识。点卡片翻面看答案，看完可以换一组。</p>
+        <div class="qzs-n" data-r="up"><b>${QUIZ.length + KIN_CARDS.length}</b><span>道题 · ${Object.values(TYPE_NAME).join(' / ')}</span></div>
+        <div class="qzs-act" data-r="up"><button class="btn light" data-quiz data-magnet>来一局 10 道题</button><button class="ul" id="flipMore">换一组卡片</button></div>
+      </div>
+      <div class="qa" id="qa">${flipCards(4, doy + '/' + flipSeed).map(flipHTML).join('')}</div>
+    </section>
+
+    <section class="browse" id="cb" data-ch="3" data-bg="#F5F6F3">
+      <div class="sec-h">
+        <h2 data-r="lines">随手翻一页</h2>
+        <p data-r="lines">从 ${PLANTS.length} 种里随便抽几种，也许会遇到一个天天路过、却叫不出名字的。</p>
+        <button class="ul" id="reshuffle" data-r="up">换一批</button>
+      </div>
+      <div class="bw">${browse.map((p, i) => `<div class="bw-i b${i}" data-open="${p.id}" data-r="blur">
+        <div class="ph">${img(p)}</div><div class="bw-c"><span class="no">${catOf(p.cat).name} · ${NO(p)}</span><h4>${esc(p.cn)}</h4><i class="latin">${esc(p.latin)}</i></div></div>`).join('')}</div>
+    </section>
+
+    <section class="idx" id="c4" data-ch="3" data-bg="#F5F6F3">
+      <div class="sec-h">
+        <h2 data-r="lines">图鉴</h2>
+        <p data-r="lines">从窗台上的龟背竹到路边的蒲公英，再到只在热带雨林里开的大王花，一共 ${PLANTS.length} 种，分成八个部分。</p>
+      </div>
       <div class="index" id="catIndex">${CATS.map((c, i) => { const cover = plantOf(CAT_COVER[c.id]) || PLANTS.find(p => p.cat === c.id && p.photo);
-        return `<div class="r sr" data-cat="${c.id}" data-img="${cover && cover.photo ? cover.photo.src : ''}"><span class="thumb">${img(cover)}</span><span class="n">0${i + 1}</span><h3>${c.name}</h3><span class="en">${c.en}</span><span class="c">${PLANTS.filter(p => p.cat === c.id).length} 种 →</span></div>`; }).join('')}
-        <div class="float" id="catFloat"><img alt=""></div></div>
+        return `<div class="r" data-cat="${c.id}" data-img="${cover && cover.photo ? cover.photo.src : ''}" data-r="up"><span class="thumb">${img(cover)}</span><span class="n">${String(i + 1).padStart(2, '0')}</span><h3>${c.name}</h3><span class="en">${c.en}</span><span class="c">${PLANTS.filter(p => p.cat === c.id).length}</span></div>`; }).join('')}
+        <div class="float" id="catFloat"><img alt=""><img alt=""></div></div>
     </section>`;
 
   const v = $('#v-home'); bind(v);
   $$('[data-flip]', v).forEach(f => f.onclick = e => { if (!e.target.closest('[data-open]')) f.classList.toggle('on'); });
-  $$('[data-jump]', v).forEach(b => b.onclick = () => { const t = $('#' + b.dataset.jump); if (t) window.scrollTo({ top: t.getBoundingClientRect().top + scrollY - 110, behavior: 'smooth' }); });
-  $$('[data-goto]', v).forEach(b => b.onclick = () => go(b.dataset.goto));
+  $$('[data-goto]', v).forEach(b => b.onclick = e => { e.stopPropagation(); go(b.dataset.goto); });
   $$('[data-month]', v).forEach(b => b.onclick = () => { cal.m = +b.dataset.month; go('calendar'); });
   $$('[data-cat]', v).forEach(el => el.onclick = () => { atlas.cat = el.dataset.cat; atlas.q = ''; go('atlas'); });
   $$('[data-quiz]', v).forEach(b => b.onclick = startQuiz);
-  $('#reshuffle').onclick = () => { browseSeed++; const y = scrollY; renderHome(); reveal(v); window.scrollTo({ top: y }); };
-  const fl = $('#catFloat'), idx = $('#catIndex');
-  $$('.r', idx).forEach(r => {
-    r.onmouseenter = () => { if (!r.dataset.img) return; fl.firstElementChild.src = r.dataset.img; fl.style.top = (r.offsetTop - 120) + 'px'; fl.classList.add('show'); };
-    r.onmouseleave = () => fl.classList.remove('show');
+  $('#flipMore').onclick = () => {
+    const qa = $('#qa', v); flipSeed++;
+    qa.classList.add('swap');
+    setTimeout(() => {
+      qa.innerHTML = flipCards(4, doy + '/' + flipSeed).map(flipHTML).join('');
+      $$('[data-flip]', qa).forEach(f => { f.classList.add('in'); f.onclick = e => { if (!e.target.closest('[data-open]')) f.classList.toggle('on'); }; });
+      bind(qa); qa.classList.remove('swap');
+    }, 420);
+  };
+  const rail = $('#rail', v), secs = $$('[data-ch]', v);
+  $$('[data-ch-go]', rail).forEach(b => b.onclick = () => {
+    const t = $(`[data-ch="${b.dataset.chGo}"]`, v);
+    if (t) M.scrollTo(window, t.getBoundingClientRect().top + scrollY - (b.dataset.chGo === '0' ? 0 : 40));
   });
+  if (window.M) M.track(rail, () => {
+    const mid = innerHeight * .5; let k = -1;
+    secs.forEach(sec => { const r = sec.getBoundingClientRect(); if (r.top <= mid && r.bottom > mid) k = +sec.dataset.ch; });
+    const foot = $('#foot').getBoundingClientRect().top < innerHeight * .7;
+    rail.classList.toggle('show', scrollY > innerHeight * .7 && !foot && k >= 0);
+    $$('button', rail).forEach((b, i) => b.classList.toggle('on', i === k));
+  });
+  $('#reshuffle').onclick = () => { browseSeed++; const y = scrollY; renderHome(); reveal(v); window.scrollTo(0, y); };
+
+  // 封面：往下滚时照片从画框放大到整屏，名字和学名向两侧退开
+  const hero = $('.hero', v);
+  if (window.M && !M.reduce) M.track(hero, (_, r) => {
+    const q = innerWidth > 760 ? M.clamp(-r.top / Math.max(1, r.height - innerHeight), 0, 1) : 0;
+    const e = q < .5 ? 4 * q * q * q : 1 - Math.pow(-2 * q + 2, 3) / 2;
+    hero.style.setProperty('--q', e.toFixed(4));
+  });
+
+  // 此刻正当时：竖向滚动驱动横向画廊
+  const hs = $('.hs', v);
+  if (hs) {
+    const track = $('.hs-track', hs), bar = $('.hs-bar i', hs), nowEl = $('#hsNow', hs);
+    hsResize = () => {
+      if (!hs.isConnected) return;
+      if (innerWidth <= 760 || M.reduce) { hs.style.height = ''; track.style.transform = ''; return; }
+      hs._dist = Math.max(0, track.scrollWidth - innerWidth);
+      hs.style.height = (hs._dist + innerHeight) + 'px';
+    };
+    hsResize(); setTimeout(hsResize, 400);
+    $$('img', track).forEach(im => im.addEventListener('load', hsResize, { once: true }));
+    M.track(hs, (_, r) => {
+      if (innerWidth <= 760) return;
+      const q = M.clamp(-r.top / Math.max(1, r.height - innerHeight), 0, 1);
+      track.style.transform = `translate3d(${(-q * (hs._dist || 0)).toFixed(1)}px,0,0)`;
+      const k = String(Math.min(gallery.length, 1 + Math.floor(q * gallery.length * .999))).padStart(2, '0');
+      if (nowEl.textContent !== k) nowEl.textContent = k;
+      bar.style.transform = `scaleX(${q.toFixed(4)})`;
+    });
+  }
+
+  // 图鉴索引：悬停时照片跟着光标走，带一点惯性和随速度的倾斜
+  const fl = $('#catFloat'), idx = $('#catIndex'), ims = $$('img', fl);
+  let tx = 0, ty = 0, cx = 0, cy = 0, raf = 0, front = 0;
+  const step = () => {
+    cx += (tx - cx) * .12; cy += (ty - cy) * .12;
+    const rot = Math.max(-10, Math.min(10, (tx - cx) * .06));
+    fl.style.transform = `translate3d(${cx.toFixed(1)}px,${cy.toFixed(1)}px,0) translate(-50%,-50%) rotate(${rot.toFixed(2)}deg)`;
+    raf = Math.abs(tx - cx) + Math.abs(ty - cy) > .3 ? requestAnimationFrame(step) : 0;
+  };
+  idx.addEventListener('pointermove', e => {
+    const r = idx.getBoundingClientRect(); tx = e.clientX - r.left; ty = e.clientY - r.top;
+    if (!fl.classList.contains('show')) { cx = tx; cy = ty; }
+    if (!raf) raf = requestAnimationFrame(step);
+  });
+  idx.addEventListener('pointerleave', () => fl.classList.remove('show'));
+  $$('.r', idx).forEach(r => r.addEventListener('pointerenter', () => {
+    if (!r.dataset.img) return;
+    const next = ims[1 - front];
+    next.src = r.dataset.img; next.classList.add('on'); ims[front].classList.remove('on'); front = 1 - front;
+    fl.classList.add('show');
+  }));
 }
 
 // ───────────────────────── 问答游戏
@@ -335,7 +516,7 @@ function startQuiz() {
       <div class="qz-nav"><button class="btn ink" id="qzAgain">再来一局 ${ic('turn')}</button><button class="btn out" data-close2>回到首页</button></div>
       <div class="qz-list">${qs.map((q, k) => `<div class="${res[k] ? 'r' : 'w'}"><b>${res[k] ? '✓' : '✗'}</b><span>${esc(q.q)}</span></div>`).join('')}</div></div></div>`;
     $('#qzAgain').onclick = () => { closeArticle(el); startQuiz(); };
-    $('[data-close2]', box).onclick = () => closeArticle(el);
+    $('[data-close2]', box).onclick = () => back(el);
   };
   show(0);
 }
@@ -353,7 +534,7 @@ function atlasList() {
 function renderAtlas() {
   const got = Object.keys(S.collected).length;
   $('#v-atlas').innerHTML = `
-    <div class="ph-head rv"><div><span class="kicker spot">The index</span><h1>图鉴</h1></div>
+    <div class="ph-head rv"><div><span class="kicker spot">The index</span><h1 data-r="chars">图鉴</h1></div>
       <div><p class="deck">收录 ${PLANTS.length} 种植物，分为${CATS.map(c => c.name).join('、')}八个部分。你已遇见其中 ${got} 种。</p>
         <label class="uline">${ic('search')}<input id="atlasQ" placeholder="搜索中文名、别名、学名或科名" value="${esc(atlas.q)}" autocomplete="off"></label></div></div>
     <div class="bar-f">
@@ -384,7 +565,7 @@ function renderAtlasBody() {
       ${list.map(p => `<tr class="rw" data-open="${p.id}"><td class="t-no">${String(PLANTS.indexOf(p) + 1).padStart(3, '0')}</td><td><div class="ph t-img">${img(p)}</div></td>
         <td class="t-cn">${esc(p.cn)}</td><td class="latin">${esc(p.latin)}</td><td class="hide-m">${esc(p.family)}</td><td class="hide-m">${catOf(p.cat).name}</td>
         <td class="hide-m">${p.season ? `${esc(p.season.type)} ${monthsLabel(p.season.months)}` : '—'}</td><td class="hide-m" style="color:var(--spot)">${S.collected[p.id] ? dot(S.collected[p.id].date) + ' 遇见' : ''}</td></tr>`).join('')}</tbody></table>`;
-  bind(body);
+  bind(body); reveal(body);
 }
 
 // ───────────────────────── 花历
@@ -401,7 +582,7 @@ function renderCalendar() {
   const hxDates = Object.fromEntries(termList(y).map(t => [t.n, `${t.m}.${String(t.d).padStart(2, '0')}`]));
 
   $('#v-calendar').innerHTML = `
-    <div class="ph-head rv"><div><span class="kicker spot">The almanac</span><h1>花历</h1></div>
+    <div class="ph-head rv"><div><span class="kicker spot">The almanac</span><h1 data-r="chars">花历</h1></div>
       <p class="deck">一年十二个月，城市里什么时候看什么。观赏期按长江中下游的物候整理，其他地区会提前或推后几周。</p></div>
     <div class="cal-sel"><div class="months12">${counts.map((n, i) => `<button data-m="${i + 1}" class="${i + 1 === nm ? 'now' : ''} ${i + 1 === m ? 'sel' : ''}"><div class="m">${i + 1}</div><div class="cn">${MONTH_CN[i]}</div><div class="c">${n} 种</div></button>`).join('')}</div></div>
 
@@ -437,7 +618,7 @@ function renderCalendar() {
       <div class="hx-table">${Object.entries(HUAXIN).map(([t, fs]) => `<div class="col ${t === curTerm ? 'cur' : ''}"><div class="term">${t}</div><div class="dt">${hxDates[t] || ''}</div>
         <ol>${fs.map(([f, id], k) => `<li><small>${['一候', '二候', '三候'][k]}</small>${id && plantOf(id) ? `<button data-open="${id}">${f}</button>` : f}</li>`).join('')}</ol></div>`).join('')}</div>
     </section>`;
-  const v = $('#v-calendar'); bind(v);
+  const v = $('#v-calendar'); bind(v); reveal(v);
   $$('[data-m]', v).forEach(b => b.onclick = () => { cal.m = +b.dataset.m; const y0 = scrollY; renderCalendar(); window.scrollTo({ top: y0 }); });
   $$('[data-t]', v).forEach(b => b.onclick = () => { cal.type = b.dataset.t; const y0 = scrollY; renderCalendar(); window.scrollTo({ top: y0 }); });
 }
@@ -469,7 +650,7 @@ function openDetail(id) {
         <figure class="o-img bleed-l sr"><div class="ph">${img(p)}</div>${credit(p)}</figure>
         <div class="txt">
           <span class="kicker spot">${c.name} · ${esc(p.family)}</span>
-          <h1>${esc(p.cn)}</h1>
+          <h1 data-r="chars">${esc(p.cn)}</h1>
           <div class="latin">${esc(p.latin)}</div>
           ${p.alias && p.alias.length ? `<div class="alias">也叫 ${p.alias.map(esc).join('、')}</div>` : ''}
           <div class="byline"><span>${NO(p)}</span><span>${RARITY[p.rarity] ? RARITY[p.rarity].name : ''}</span><span>${p.season ? esc(p.season.type) + ' ' + monthsLabel(p.season.months) : '全年可见'}</span></div>
@@ -618,7 +799,7 @@ function renderMine() {
   const gridSec = (title, en, list) => `<section class="mine-sec"><div class="grp-h"><h3>${title}</h3><span>${list.length} ${en}</span></div><div class="grid4">${list.map(mineCard).join('')}</div></section>`;
 
   $('#v-mine').innerHTML = `
-    <div class="ph-head rv"><div><span class="kicker spot">My plants</span><h1>我的植物</h1></div>
+    <div class="ph-head rv"><div><span class="kicker spot">My plants</span><h1 data-r="chars">我的植物</h1></div>
       <div><p class="deck">${deck}</p>
         <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap"><button class="btn ink" data-cam>${ic('cam')}记一次遇见</button><button class="btn out" id="mAdd">${ic('pot')}我在养…</button></div></div></div>
     <div class="statline"><div><b>${counts.met}</b><span>页遇见手记</span></div><div><b>${counts.growing}</b><span>盆正在养</span></div><div><b>${counts.past}</b><span>种养过</span></div><div><b>${Math.round(got / PLANTS.length * 100)}%</b><span>图鉴完成 · ${got}/${PLANTS.length}</span></div></div>
@@ -1106,6 +1287,7 @@ function openSearch(q = '') {
     <div class="srch-in"><input id="srchQ" placeholder="想认识哪种植物？" autocomplete="off" value="${esc(q)}"></div>
     <div class="srch-hint">试试${SEARCH_HINTS.map(h => `<button data-h="${h}">${h}</button>`).join('')}</div>
     <div id="srchR"></div></div>`;
+  if (!srchOpen()) { const s = { ...hst(), y: scrollY, srch: 1 }; stale(hst()) ? history.replaceState(s, '') : history.pushState(s, ''); }
   L.classList.add('open'); L.setAttribute('aria-hidden', 'false'); document.body.classList.add('lock'); L.scrollTop = 0;
   const inp = $('#srchQ', L); setTimeout(() => inp.focus(), 80);
   let sel = 0;
@@ -1140,10 +1322,11 @@ function openSearch(q = '') {
     else if (e.key === 'Enter') { e.preventDefault(); if (rs[sel]) rs[sel].click(); else if ($('#srchAi', L)) $('#srchAi', L).click(); }
   };
   $$('[data-h]', L).forEach(b => b.onclick = () => { inp.value = b.dataset.h; draw(); inp.focus(); });
-  $('#srchX', L).onclick = closeSearch;
+  $('#srchX', L).onclick = searchBack;
   refreshSvc().then(() => { if (inp.value.trim()) draw(); });
   draw();
 }
+function searchBack() { hst().srch ? history.back() : closeSearch(); }
 function closeSearch() {
   const L = $('#srch'); L.classList.remove('open'); L.setAttribute('aria-hidden', 'true');
   if (!stack.length) document.body.classList.remove('lock');
@@ -1167,16 +1350,23 @@ async function aiLookup(name) {
 const CONTACT = 'linjunru0210@gmail.com';
 function renderFoot() {
   const d = today(), so = solar(d);
-  $('#foot').innerHTML = `<div class="page">
+  const f = $('#foot');
+  f.dataset.bg = '#0F1512'; f.setAttribute('data-dark', '');
+  f.innerHTML = `<div class="page">
     <div class="foot-row">
-      <div class="foot-id"><b>植遇</b><span>一本关于身边植物的图鉴</span></div>
+      <nav class="foot-nav">${TABS.map(([id, name]) => `<button data-ft="${id}">${name}</button>`).join('')}<button data-ftcam>记一次遇见</button></nav>
       <p class="foot-src">照片来自 Wikimedia Commons，资料整理自维基百科、中国植物志等公开资料，遇见笔记由 DeepSeek 提供。<button class="u" id="credits">图片来源</button></p>
       <p class="foot-me">由 Joni 设计与编辑。疑问与合作，欢迎来信<br><a href="mailto:${CONTACT}">${CONTACT}</a></p>
     </div>
-    <div class="foot-bot"><span>© ${d.getFullYear()} 植遇 Zhiyu</span><span>Vol. ${String(d.getFullYear()).slice(2)} — No. ${weekNo(d)} · ${so.cur}</span><button id="ftTop">回到顶部 ↑</button></div>
+    <div class="foot-mark" aria-hidden="true"><span>植</span><span>遇</span></div>
+    <div class="foot-bot"><span>© ${d.getFullYear()} 植遇 Zhiyu · A field guide to everyday plants</span><span>${d.getFullYear()} 年第 ${weekNo(d)} 期 · ${so.cur}</span><button id="ftTop">回到顶部</button></div>
   </div>`;
   $('#credits').onclick = openCredits;
-  $('#ftTop').onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+  $('#ftTop').onclick = () => M.scrollTo(window, 0);
+  $$('[data-ft]', f).forEach(b => b.onclick = () => go(b.dataset.ft));
+  $('[data-ftcam]', f).onclick = openCamSheet;
+  // 封底大字标：滚到底部时从下方升起
+  if (window.M && !M.reduce) M.track(f, (_, r) => f.style.setProperty('--fp', M.clamp(1 - (r.bottom - innerHeight) / (innerHeight * .55), 0, 1).toFixed(3)));
 }
 
 // ───────────────────────── 启动
@@ -1184,4 +1374,6 @@ masthead();
 renderFoot();
 refreshSvc();
 go('home');
+// 开场结束后才放封面的入场动画
+(window.M ? M.intro : f => f())(() => { document.documentElement.classList.add('ready'); });
 })();
