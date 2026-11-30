@@ -119,12 +119,15 @@
 
   // ───────── 3. 视差 / 滚动进度
   const tracks = new Set();
-  function track(el, fn) { const t = { el, fn }; tracks.add(t); return () => tracks.delete(t); }
-  let vel = 0, lastY = scrollY, lastT = performance.now();
-  function frame(now) {
-    const y = scrollY, dt = Math.max(1, now - lastT);
-    vel += ((y - lastY) / dt * 16 - vel) * .12; lastY = y; lastT = now;
-    root.style.setProperty('--vel', vel.toFixed(2));
+  // 只在页面真的滚动或尺寸变化时计算；静止时每帧只比较一次 scrollY，避免手机上白白耗电掉帧
+  let dirty = 3, lastY = -1;
+  function track(el, fn) { const t = { el, fn }; tracks.add(t); dirty = 3; return () => tracks.delete(t); }
+  addEventListener('resize', () => { dirty = 3; });
+  function frame() {
+    const y = scrollY;
+    if (y === lastY && dirty <= 0) { requestAnimationFrame(frame); return; }
+    if (y === lastY) dirty--; else dirty = 2;
+    lastY = y;
     const vh = innerHeight;
     document.querySelectorAll('[data-speed]').forEach(el => {
       const r = el.parentElement.getBoundingClientRect();
@@ -186,5 +189,5 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => { veil = document.getElementById('veil'); });
-  window.M = { scan, track, transition, intro, scrollTo, reduce, fine, clamp };
+  window.M = { scan, track, transition, intro, scrollTo, reduce, fine, clamp, poke: () => { dirty = 3; } };
 })();

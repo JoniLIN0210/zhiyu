@@ -269,6 +269,9 @@ function tone(hex, l = .16, smax = .3) {
   const s = d ? d / (1 - Math.abs(mx + mn - 1)) : 0;
   return `hsl(${h} ${Math.round(Math.min(s, smax) * 100)}% ${Math.round(l * 100)}%)`;
 }
+// 把一句诗按标点切成分句；竖排时去掉句末标点（竖排的逗号句号很难看，古籍本来也不点）
+const clauses = s => (String(s).match(/[^，。！？；、,.!?;]+[，。！？；、,.!?;]?/g) || [s]).map(t => t.trim()).filter(Boolean);
+const bare = t => t.replace(/[，。！？；、,.!?;]$/, '');
 const eager = h => h.replace(' loading="lazy"', '');
 let hsResize = null;
 addEventListener('resize', () => hsResize && hsResize());
@@ -317,6 +320,7 @@ function renderHome() {
     </section>
 
     ${gallery.length ? `<section class="hs" id="c1" data-ch="1">
+      <div class="hs-mh"><h2 data-r="lines">此刻正当时</h2><p data-r="up">${so.cur}前后，城市里值得停下来看一眼的 ${gallery.length} 种植物。</p></div>
       <div class="hs-pin">
         <div class="hs-track">
           <div class="hs-head">
@@ -330,7 +334,7 @@ function renderHome() {
           </article>`).join('')}
           <button class="hs-end" data-goto="calendar"><span>还有 ${Math.max(0, seasonal.length - gallery.length - 1)} 种</span><b>${m}月花历</b></button>
         </div>
-        <div class="hs-bar"><span class="hs-c"><b id="hsNow">01</b> / ${String(gallery.length).padStart(2, '0')}</span><span class="hs-l"><i></i></span></div>
+        <div class="hs-bar"><span class="hs-hint">左右滑动<i></i></span><span class="hs-c"><b id="hsNow">01</b> / ${String(gallery.length).padStart(2, '0')}</span><span class="hs-l"><i></i></span></div>
       </div>
     </section>` : ''}
 
@@ -343,17 +347,17 @@ function renderHome() {
         <span class="bar"><i></i></span><b>${i + 1}</b><span class="cn">${MONTH_CN[i]}</span><em>${n}</em></button>`).join('')}</div>
     </section>
 
-    ${poemPick ? `<section class="verse" id="ch2" data-ch="2" data-bg="#0F1512" data-dark data-open="${poemPick.id}">
+    ${poemPick ? `<section class="verse" id="ch2" data-ch="2" data-bg="#1B2B22" data-dark data-open="${poemPick.id}">
       <div class="verse-img"><div class="ph" data-speed=".12">${img(poemPick)}</div></div>
       <div class="verse-txt">
-        <blockquote data-r="ink">${(poemPick.poem.line.match(/[^，。！？；、]+[，。！？；、]?/g) || [poemPick.poem.line]).map((t, i) => `<span class="vl" style="--i:${i}">${esc(t)}</span>`).join('')}</blockquote>
+        <blockquote data-r="ink" style="--n:${Math.max(...clauses(poemPick.poem.line).map(t => bare(t).length))}">${clauses(poemPick.poem.line).map((t, i) => `<span class="vl" style="--i:${i}">${esc(bare(t))}</span>`).join('')}</blockquote>
         <cite data-r="up">${esc(poemPick.poem.src)} · ${esc(poemPick.cn)}</cite>
       </div>
       ${credit(poemPick)}
     </section>` : ''}
 
 
-    <section class="qzs" id="c3" data-ch="2" data-bg="#0F1512" data-dark>
+    <section class="qzs" id="c3" data-ch="2" data-bg="#1B2B22" data-dark>
       <div class="qzs-l">
         <h2 data-r="lines">植物<br>冷知识</h2>
         <p data-r="lines">名字像的不一定是一家，天天见的也未必真认识。点卡片翻面看答案，看完可以换一组。</p>
@@ -428,10 +432,26 @@ function renderHome() {
       if (!hs.isConnected) return;
       if (innerWidth <= 760 || M.reduce) { hs.style.height = ''; track.style.transform = ''; return; }
       hs._dist = Math.max(0, track.scrollWidth - innerWidth);
-      hs.style.height = (hs._dist + innerHeight) + 'px';
+      hs.style.height = (hs._dist + innerHeight) + 'px'; M.poke();
     };
     hsResize(); setTimeout(hsResize, 400);
     $$('img', track).forEach(im => im.addEventListener('load', hsResize, { once: true }));
+    const mobileBar = () => {
+      const max = track.scrollWidth - track.clientWidth, q = max > 0 ? track.scrollLeft / max : 0;
+      bar.style.transform = `scaleX(${q.toFixed(4)})`;
+      const k = String(Math.min(gallery.length, 1 + Math.round(q * (gallery.length - 1)))).padStart(2, '0');
+      if (nowEl.textContent !== k) nowEl.textContent = k;
+      if (track.scrollLeft > 24) hs.classList.add('swiped');
+    };
+    track.addEventListener('scroll', () => { if (innerWidth <= 760) requestAnimationFrame(mobileBar); }, { passive: true });
+    if ('IntersectionObserver' in window) {
+      const nio = new IntersectionObserver(es => es.forEach(e => {
+        if (!e.isIntersecting || innerWidth > 760 || M.reduce) return;
+        nio.disconnect();
+        setTimeout(() => { if (!hs.classList.contains('swiped')) { track.classList.add('nudge'); setTimeout(() => track.classList.remove('nudge'), 1600); } }, 700);
+      }), { threshold: .6 });
+      nio.observe(track);
+    }
     M.track(hs, (_, r) => {
       if (innerWidth <= 760) return;
       const q = M.clamp(-r.top / Math.max(1, r.height - innerHeight), 0, 1);
@@ -670,7 +690,7 @@ function openDetail(id) {
         </div></aside>
         <div class="a-main">
           ${factsHTML(p.facts)}
-          ${p.poem ? `<div class="pull"><p>${esc(p.poem.line)}</p><cite>—— ${esc(p.poem.src)}</cite></div>` : ''}
+          ${p.poem ? `<div class="pull"><p>${clauses(p.poem.line).map(t => `<span class="cl">${esc(t)}</span>`).join('')}</p><cite>—— ${esc(p.poem.src)}</cite></div>` : ''}
           ${p.season ? `<section class="a-sec" style="margin-top:72px"><span class="kicker">${esc(p.season.type)} · ${monthsLabel(p.season.months)}</span>
             <div class="yr">${Array.from({ length: 12 }, (_, i) => `<span class="${p.season.months.includes(i + 1) ? 'on' : ''} ${i + 1 === m ? 'now' : ''}">${i + 1}<i></i></span>`).join('')}</div></section>` : ''}
           ${p.home && p.care ? careHTML(p) : ''}
@@ -1351,7 +1371,7 @@ const CONTACT = 'linjunru0210@gmail.com';
 function renderFoot() {
   const d = today(), so = solar(d);
   const f = $('#foot');
-  f.dataset.bg = '#0F1512'; f.setAttribute('data-dark', '');
+  f.dataset.bg = '#1B2B22'; f.setAttribute('data-dark', '');
   f.innerHTML = `<div class="page">
     <div class="foot-row">
       <nav class="foot-nav">${TABS.map(([id, name]) => `<button data-ft="${id}">${name}</button>`).join('')}<button data-ftcam>记一次遇见</button></nav>
