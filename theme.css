@@ -16,14 +16,14 @@
   --fg3: #8B928D;
   --line: rgba(18, 22, 19, .13);
   --seal: #A5402A;
-  --moss: #1B2B22;
+  --moss: #1F3B2D;
   --light: #ECEAE3;
 
   --paper: var(--bg); --ink: var(--fg); --ink2: var(--fg2); --mute: var(--fg3); --rule: var(--line);
   --tint: color-mix(in srgb, var(--fg) 5%, var(--bg));
   --spot: #1E3A2C; --spot2: #2B5140; --sage: #E4E8E2;
-  --serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "Source Han Serif", serif;
-  --latin: "Bodoni 72", "Bodoni Moda", "Didot", "Hoefler Text", Georgia, serif;
+  --serif: "ZY Serif", "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "Source Han Serif", serif;
+  --latin: "ZY Latin", "Bodoni 72", "Bodoni Moda", "Didot", "Hoefler Text", Georgia, serif;
   --didot: var(--latin);
   --mono: "SF Mono", ui-monospace, "JetBrains Mono", Menlo, Consolas, monospace;
   --logo: "Zhiyu Logo", "Hiragino Mincho ProN", var(--serif);
@@ -255,7 +255,7 @@ html.ready .hero-foot > *:nth-child(2) { transition-delay: 1.35s; }
 .verse-img .ph { position: absolute; left: 0; right: 0; top: -14%; bottom: -14%; background: transparent; will-change: transform; }
 .verse-img .lz { background: transparent !important; }
 .verse-img img { filter: brightness(.62) saturate(.8) !important; }
-.verse-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(27, 43, 34, .35), rgba(27, 43, 34, .82) 72%); pointer-events: none; }
+.verse-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(31, 59, 45, .38), rgba(31, 59, 45, .84) 72%); pointer-events: none; }
 .verse-txt { position: absolute; right: 16vw; top: 50%; transform: translateY(-50%); display: flex; flex-direction: row-reverse; align-items: flex-start; gap: 3.4vw; }
 .verse blockquote { writing-mode: horizontal-tb; display: flex; flex-direction: row-reverse; align-items: flex-start; gap: 2.2vw; font-family: var(--serif); font-weight: 300; font-size: min(clamp(30px, 3.5vw, 58px), calc(68vh / (var(--n, 7) * 1.36))); line-height: 1.2; letter-spacing: .36em; }
 .verse blockquote .vl { writing-mode: vertical-rl; white-space: nowrap; }
@@ -271,15 +271,22 @@ html.ready .hero-foot > *:nth-child(2) { transition-delay: 1.35s; }
 
 /* ═════════ 首页 · 花历柱 */
 .alm { padding: 26vh 0 10vh; }
-.alm-row { display: grid; grid-template-columns: repeat(12, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.alm-row button { position: relative; height: 52vh; min-height: 360px; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; padding: 0 0 20px 12px; border-left: 1px solid var(--line); text-align: left; transition: background-color .5s; }
-.alm-row button:first-child { border-left: 0; padding-left: 0; }
-.alm-row .bar { position: absolute; left: 12px; right: 42%; top: 28px; bottom: 132px; display: flex; align-items: flex-end; }
-.alm-row button:first-child .bar { left: 0; }
-.alm-row .bar i { display: block; width: 100%; height: calc(var(--h) * 100%); background: var(--fg); opacity: .13; transform-origin: bottom; transform: scaleY(0); transition: transform 1.5s var(--e-out) calc(var(--k) * 55ms), opacity .5s; }
-.alm-row.in .bar i { transform: none; }
-.alm-row button:hover .bar i { opacity: .7; }
-.alm-row button.now .bar i { background: var(--seal); opacity: 1; }
+.alm-row { --H: max(54vh, 380px); --area: calc(var(--H) - 214px); --pitch: calc(var(--area) / var(--max, 50)); display: grid; grid-template-columns: repeat(12, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+/* 线距取整像素，每条线都一样清楚 */
+@supports (width: round(down, 10.5px, 1px)) { .alm-row { --pitch: max(3px, round(down, calc(var(--area) / var(--max, 50)), 1px)); } }
+.alm-row button { position: relative; height: var(--H); display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding: 0 0 22px; border-left: 1px solid var(--line); text-align: center; transition: background-color .5s; }
+.alm-row button:first-child { border-left: 0; }
+.alm-row .tm { position: absolute; left: 0; right: 0; top: 0; height: 40px; }
+.alm-row .tm s { position: absolute; top: 0; left: calc(var(--x) * 100%); padding: 13px 0 0 0; text-decoration: none; font-family: var(--serif); font-size: 10.5px; letter-spacing: .08em; line-height: 1; color: var(--fg3); white-space: nowrap; transition: color .4s; }
+.alm-row .tm s::before { content: ""; position: absolute; left: 0; top: 0; width: 1px; height: 7px; background: currentColor; }
+.alm-row .tm s.on { color: var(--seal); }
+.alm-row .bar { position: absolute; left: 32%; right: 32%; bottom: 158px; height: calc((var(--n) - 1) * var(--pitch) + 1px); }
+.alm-row .bar i { position: absolute; inset: 0; color: var(--fg); background: repeating-linear-gradient(to top, currentColor 0 1px, transparent 1px var(--pitch)); opacity: .34; clip-path: inset(100% 0 0 0); transition: clip-path 1.8s var(--e-out) calc(var(--k) * 60ms), opacity .5s, color .5s; }
+.alm-row.in .bar i { clip-path: inset(0); }
+.alm-row button:hover .bar i { opacity: .9; }
+.alm-row button.now .bar i { color: var(--seal); opacity: 1; }
+.alm-row .nm { position: absolute; left: calc(68% + 7px); bottom: 158px; writing-mode: vertical-rl; font-family: var(--serif); font-size: 12px; letter-spacing: .28em; line-height: 1; color: var(--fg2); white-space: nowrap; opacity: 0; transform: translateY(8px); transition: opacity .5s, transform .7s var(--e-out); pointer-events: none; }
+.alm-row button.now .nm, .alm-row button:hover .nm { opacity: 1; transform: none; }
 .alm-row b { font-family: var(--latin); font-weight: 400; font-size: clamp(36px, 3.8vw, 66px); line-height: 1; transition: color .4s; }
 .alm-row .cn { font-family: var(--serif); font-size: 13px; color: var(--fg2); margin-top: 10px; }
 .alm-row em { font-style: normal; font-family: var(--mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg3); margin-top: 3px; }
@@ -305,7 +312,7 @@ html.ready .hero-foot > *:nth-child(2) { transition-delay: 1.35s; }
 .qzs .flip-f .t { color: var(--fg3); font-family: var(--mono); font-size: 10.5px; }
 .qzs .flip-f .q { font-weight: 300; font-size: 25px; color: var(--fg); }
 .qzs .flip-f .hint { color: var(--fg3); }
-.qzs .flip-b { background: #0F1A14; }
+.qzs .flip-b { background: #172E22; }
 .qzs .flip-b img { opacity: .38; }
 .flip-in { transition: transform 1.1s var(--e-out); }
 
@@ -533,13 +540,17 @@ html.ready .hero-foot > *:nth-child(2) { transition-delay: 1.35s; }
   .sec-h { grid-template-columns: 1fr; margin-bottom: 6vh; }
   .sec-h .ul { grid-column: 1; }
   .alm { padding-top: 14vh; }
-  .alm-row { grid-template-columns: repeat(6, 1fr); }
-  .alm-row button { height: 220px; min-height: 0; padding-left: 8px; }
-  .alm-row button:nth-child(7) { border-left: 0; padding-left: 0; }
-  .alm-row button:nth-child(7) .bar { left: 0; }
-  .alm-row button:nth-child(n + 7) { border-top: 1px solid var(--line); }
-  .alm-row .bar { bottom: 100px; left: 8px; }
-  .alm-row b { font-size: 30px; }
+  /* 手机：十二行，每行横着排细线，像一页历书 */
+  .alm-row { --area: calc(100vw - 2 * var(--pad) - 150px); grid-template-columns: 1fr; }
+  .alm-row button { height: auto; display: grid; grid-template-columns: 34px 48px 1fr 34px; align-items: center; column-gap: 10px; padding: 13px 0; border-left: 0; border-top: 1px solid var(--line); text-align: left; }
+  .alm-row button:first-child { border-top: 0; }
+  .alm-row button > * { grid-row: 1; }
+  .alm-row b { grid-column: 1; font-size: 26px; }
+  .alm-row .cn { grid-column: 2; margin: 0; font-size: 12.5px; }
+  .alm-row .bar { grid-column: 3; position: relative; left: auto; right: auto; bottom: auto; height: 16px; width: calc((var(--n) - 1) * var(--pitch) + 1px); }
+  .alm-row .bar i { background: repeating-linear-gradient(to right, currentColor 0 1px, transparent 1px var(--pitch)); clip-path: inset(0 100% 0 0); }
+  .alm-row em { grid-column: 4; margin: 0; text-align: right; }
+  .alm-row .tm, .alm-row .nm { display: none; }
 
   .qzs { padding: 14vh 0; gap: 40px; }
   .qzs .qa { grid-template-columns: 1fr; }
@@ -581,7 +592,7 @@ html.no-tr { transition: none !important; }
 .rail button.on { color: var(--fg); }
 .rail button.on i { background: var(--seal); opacity: 1; }
 .rail button:hover { color: var(--fg); }
-@media (max-width: 1180px) { .rail { display: none; } }
+@media (max-width: 1180px) { .rail { display: none; } .alm-row .tm s:not(.on) { font-size: 0; } }
 
 /* 从别的栏目跳过来时，页头上方的「回到…」 */
 .backto { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; letter-spacing: .14em; color: var(--fg2); margin-bottom: 28px; transition: color .3s; }

@@ -11,6 +11,8 @@ case "$1" in
     s deploy -y
     ;;
   web)
+    # 给 index.html 里的 css/js 换上新版本号，手机浏览器就不会继续用旧缓存
+    sed -i '' -E "s/\?v=[0-9a-z]+\"/?v=$(date +%y%m%d%H%M)\"/g" index.html
     git add -A && git commit -m "${2:-更新网页}" || true
     git push origin main
     ;;

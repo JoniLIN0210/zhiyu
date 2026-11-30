@@ -163,6 +163,7 @@ function masthead() {
     if (bg !== curBg) {
       curBg = bg;
       bg ? root.style.setProperty('--bg', bg) : root.style.removeProperty('--bg');
+      const tc = document.querySelector('meta[name="theme-color"]'); if (tc) tc.content = bg || '#F5F6F3';
       root.classList.toggle('dk', dark);
     }
   };
@@ -288,6 +289,10 @@ function renderHome() {
   const poemPick = poems.find(p => inSeason(p, m) && p !== pick) || poems[doy % Math.max(1, poems.length)];
   const perMonth = Array.from({ length: 12 }, (_, i) => PLANTS.filter(p => inSeason(p, i + 1)).length);
   const maxM = Math.max(1, ...perMonth);
+  // 每个月挑三种最「应月」的：花期/叶色/果期里季节最短的那几种
+  const monthNames = Array.from({ length: 12 }, (_, i) => PLANTS.filter(p => inSeason(p, i + 1) && ['花期', '叶色', '果期'].includes(p.season.type))
+    .sort((a, b) => a.season.months.length - b.season.months.length || hash(a.id) - hash(b.id)).slice(0, 3).map(p => p.cn));
+  const monthTerms = i => SOLAR_TERMS.filter(t => t[0] === i + 1).map(([mm, dd, n]) => `<s style="--x:${((dd - 1) / new Date(d.getFullYear(), mm, 0).getDate()).toFixed(3)}" class="${n === so.cur ? 'on' : ''}">${n}</s>`).join('');
   const gallery = rest.slice(0, 9);
   const browse = withPhoto.filter(p => p !== pick).sort((a, b) => rnd(a.id, browseSeed + '/' + doy) - rnd(b.id, browseSeed + '/' + doy)).slice(0, 5);
   const chars = [...pick.cn];
@@ -341,13 +346,13 @@ function renderHome() {
     <section class="alm" id="c2" data-ch="1" data-bg="#F5F6F3">
       <div class="sec-h">
         <h2 data-r="lines">花历</h2>
-        <p data-r="lines">每个月有多少种植物正当时。柱子越高，那个月能看的越多。点任意一个月份，看那个月的花事。</p>
+        <p data-r="lines">一条细线是一种正当时的植物，线叠得越高，那个月能看的越多；顶边的刻度是二十四节气。点任意一个月份，看那个月的花事。</p>
       </div>
-      <div class="alm-row" data-r="up">${perMonth.map((n, i) => `<button data-month="${i + 1}" class="${i + 1 === m ? 'now' : ''}" style="--h:${(n / maxM).toFixed(3)};--k:${i}">
-        <span class="bar"><i></i></span><b>${i + 1}</b><span class="cn">${MONTH_CN[i]}</span><em>${n}</em></button>`).join('')}</div>
+      <div class="alm-row" data-r="up" style="--max:${maxM}">${perMonth.map((n, i) => `<button data-month="${i + 1}" class="${i + 1 === m ? 'now' : ''}" style="--n:${n};--k:${i}" aria-label="${MONTH_CN[i]}，${n} 种">
+        <span class="tm">${monthTerms(i)}</span><span class="bar"><i></i></span><span class="nm">${monthNames[i].map(esc).join('・')}</span><b>${i + 1}</b><span class="cn">${MONTH_CN[i]}</span><em>${n}</em></button>`).join('')}</div>
     </section>
 
-    ${poemPick ? `<section class="verse" id="ch2" data-ch="2" data-bg="#1B2B22" data-dark data-open="${poemPick.id}">
+    ${poemPick ? `<section class="verse" id="ch2" data-ch="2" data-bg="#1F3B2D" data-dark data-open="${poemPick.id}">
       <div class="verse-img"><div class="ph" data-speed=".12">${img(poemPick)}</div></div>
       <div class="verse-txt">
         <blockquote data-r="ink" style="--n:${Math.max(...clauses(poemPick.poem.line).map(t => bare(t).length))}">${clauses(poemPick.poem.line).map((t, i) => `<span class="vl" style="--i:${i}">${esc(bare(t))}</span>`).join('')}</blockquote>
@@ -357,7 +362,7 @@ function renderHome() {
     </section>` : ''}
 
 
-    <section class="qzs" id="c3" data-ch="2" data-bg="#1B2B22" data-dark>
+    <section class="qzs" id="c3" data-ch="2" data-bg="#1F3B2D" data-dark>
       <div class="qzs-l">
         <h2 data-r="lines">植物<br>冷知识</h2>
         <p data-r="lines">名字像的不一定是一家，天天见的也未必真认识。点卡片翻面看答案，看完可以换一组。</p>
@@ -1371,7 +1376,7 @@ const CONTACT = 'linjunru0210@gmail.com';
 function renderFoot() {
   const d = today(), so = solar(d);
   const f = $('#foot');
-  f.dataset.bg = '#1B2B22'; f.setAttribute('data-dark', '');
+  f.dataset.bg = '#1F3B2D'; f.setAttribute('data-dark', '');
   f.innerHTML = `<div class="page">
     <div class="foot-row">
       <nav class="foot-nav">${TABS.map(([id, name]) => `<button data-ft="${id}">${name}</button>`).join('')}<button data-ftcam>记一次遇见</button></nav>
