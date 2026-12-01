@@ -617,3 +617,62 @@ h1, h2, h3, h4, .pull p, .state-t { text-wrap: balance; }
 @keyframes hs-nudge { 0%, 100% { transform: none; } 45% { transform: translateX(-56px); } }
 @keyframes hs-arrow { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
 .pull + .a-sec { margin-top: 80px; }
+
+/* ───────── 我的植物 */
+body { overflow-x: clip; }
+.grid4 > *, .jr-grid > *, .g-list > *, .gl > *, .statline > *, .jr-card .cap { min-width: 0; }
+.jr-card .cap p { max-width: 100%; }
+.mc .cap p, .mc .cap h4 { overflow-wrap: anywhere; }
+/* 一览：所有植物的小图 */
+.cs { margin-top: 64px; }
+.cs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 28px 18px; margin-top: 28px; }
+.cs-i { display: block; text-align: left; min-width: 0; }
+.cs-i .ph { display: block; aspect-ratio: 1; }
+.cs-i .noimg { font-size: 34px; }
+.cs-n { display: block; margin-top: 8px; font-family: var(--serif); font-size: 14px; letter-spacing: .04em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: color .3s; }
+.cs-k { display: block; font-family: var(--sans); font-size: 10.5px; letter-spacing: .14em; color: var(--fg3); margin-top: 2px; }
+.cs-growing .cs-k { color: var(--seal); }
+.cs-growing .ph::after { content: ""; position: absolute; left: 8px; top: 8px; width: 6px; height: 6px; background: var(--seal); z-index: 2; }
+.cs-past .lz img.ok { filter: saturate(.4) contrast(1.02); }
+.cs-i:hover .cs-n { color: var(--seal); }
+.cs-i:hover .lz img { transform: scale(1.05); }
+.cs-i .lz img { transition: opacity 1s, transform 1.4s var(--e-out); }
+/* 选植物：图鉴里没有时，直接用写的名字 */
+.pk-n { margin-top: 14px; font-size: 12.5px; color: var(--fg2); }
+.pk-own { display: flex; align-items: center; gap: 12px; width: 100%; padding: 14px 0; margin-bottom: 10px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: left; font-size: 14.5px; color: var(--fg); }
+.pk-own svg { width: 18px; height: 18px; flex: 0 0 18px; color: var(--seal); }
+.pk-own b { font-family: var(--serif); font-weight: 400; color: var(--seal); }
+/* 配照片 */
+.g-pic { display: flex; align-items: center; gap: 14px; margin-top: 22px; cursor: pointer; }
+.g-pic-ph { width: 56px; height: 56px; flex: 0 0 56px; display: grid; place-items: center; border: 1px dashed var(--line); color: var(--fg3); overflow: hidden; }
+.g-pic-ph svg { width: 20px; height: 20px; }
+.g-pic-ph img { width: 100%; height: 100%; object-fit: cover; }
+.g-pic b, .cmp-own b { display: block; font-weight: 400; font-size: 14.5px; }
+.g-pic small, .cmp-own small { display: block; font-size: 12px; color: var(--fg3); margin-top: 2px; }
+#sheet .g-pic + .btn { margin-top: 26px; }
+/* 记遇见：我在养 */
+.cmp-own { display: flex; align-items: center; gap: 14px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); cursor: pointer; }
+.cmp-own input { position: absolute; opacity: 0; pointer-events: none; }
+.cmp-own .sw { position: relative; width: 40px; height: 22px; flex: 0 0 40px; border: 1px solid var(--fg); border-radius: 11px; transition: background-color .3s, border-color .3s; }
+.cmp-own .sw i { position: absolute; left: 3px; top: 3px; width: 14px; height: 14px; border-radius: 50%; background: var(--fg); transition: transform .35s var(--e-out), background-color .3s; }
+.cmp-own input:checked + .sw { background: var(--seal); border-color: var(--seal); }
+.cmp-own input:checked + .sw i { transform: translateX(18px); background: #fff; }
+.cmp-own input:focus-visible + .sw { outline: 2px solid var(--seal); outline-offset: 3px; }
+@media (max-width: 760px) {
+  .cs { margin-top: 48px; }
+  .cs-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 10px; margin-top: 20px; }
+  .cs-n { font-size: 12.5px; margin-top: 6px; }
+  .cs-k { font-size: 10px; letter-spacing: .08em; }
+  .cs-i .noimg { font-size: 26px; }
+}
+
+/* ───────── 多设备同步 */
+.sy-box { display: grid; grid-template-columns: 148px 1fr; gap: 22px; align-items: start; margin-top: 14px; }
+.sy-qr { background: #fff; padding: 6px; border: 1px solid var(--line); }
+.sy-qr svg { display: block; width: 100%; height: auto; }
+.sy-r .p { margin-top: 0; }
+.sy-code { display: block; margin-top: 12px; font-family: var(--mono); font-size: 13.5px; letter-spacing: .12em; line-height: 1.7; word-spacing: .2em; user-select: all; }
+.sy-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; margin-top: 16px; }
+.sy-acts .ul { font-size: 13px; }
+#sheet #syStat { margin-top: 12px; font-size: 12px; }
+@media (max-width: 760px) { .sy-box { grid-template-columns: 1fr; } .sy-qr { width: 200px; } }

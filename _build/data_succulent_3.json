@@ -1,0 +1,507 @@
+[
+ {
+  "id": "zwartkop",
+  "cn": "黑法师",
+  "latin": "Aeonium arboreum 'Zwartkop'",
+  "family": "景天科",
+  "cat": "succulent",
+  "rarity": "common",
+  "alias": [],
+  "wiki_en": "Aeonium arboreum",
+  "origin": "园艺品种；原种莲花掌产于加那利群岛西部（特内里费、拉帕尔马、耶罗、戈梅拉和大加那利岛）",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 2,
+   "every": 10,
+   "tip": "它在凉爽的季节生长，夏季高温时休眠。盛夏要遮阴、通风、少浇水，等天凉了再恢复正常浇水。日照越足叶色越黑，光线不足会返绿、徒长。能扛 −2℃ 左右的短暂轻霜，但长江流域的冬天最好搬进室内向阳处。ASPCA 的名录里没有收录莲花掌属。"
+  },
+  "persona": "太阳晒得越足，我的叶子就越黑，黑得发亮。可一到盛夏我就犯困，等秋风来了再醒。",
+  "facts": [
+   "'Zwartkop' 是莲花掌（Aeonium arboreum）的紫黑叶品种，获得了英国皇家园艺学会的花园优异奖。莲花掌本种原产加那利群岛西部，春天开出亮黄色的金字塔形大花序。",
+   "它在一年中凉爽的月份生长、夏季休眠，最适生长温度约 10 到 24℃，长时间的夏季高温会让它进入休眠。",
+   "属名 Aeonium 来自古希腊语 aiōnios，意思是“永生的”。可除了 A. simsii，这个属的每个莲座一生只开一次花，开完就枯死，靠分枝或侧芽长出新的莲座。"
+  ],
+  "kin": {
+   "text": "景天科，和观音莲所在的长生草属亲缘相近，花和花序都很像",
+   "ids": [
+    "houseleek",
+    "jade",
+    "echeveria"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aeonium_arboreum",
+   "https://en.wikipedia.org/wiki/Aeonium",
+   "https://www.iplant.cn/info/Aeonium%20arboreum"
+  ]
+ },
+ {
+  "id": "pandaplant",
+  "cn": "月兔耳",
+  "latin": "Kalanchoe tomentosa",
+  "family": "景天科",
+  "cat": "succulent",
+  "rarity": "common",
+  "alias": [
+   "褐斑伽蓝",
+   "兔耳草"
+  ],
+  "wiki_en": "Kalanchoe tomentosa",
+  "origin": "马达加斯加中东部",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 1,
+   "every": 12,
+   "tip": "喜欢明亮的光，能晒一些直射光，但夏季午后的强光可能灼伤叶子；光线不足会徒长。用排水好的多肉土，土干透再浇透，浇多了容易烂根、叶子发软。适宜 15–23℃，不耐霜冻，冬天放室内并少浇水。ASPCA 把伽蓝菜属列为对猫狗有毒，含蟾毒内酯，误食可能呕吐、腹泻，少数会心律异常。"
+  },
+  "persona": "我浑身长着细细的白绒毛，摸起来像兔子耳朵。叶尖那一圈褐色斑点，是我天生的描边。",
+  "facts": [
+   "它的正式中文名叫褐斑伽蓝，因为叶子像兔耳，多肉爱好者普遍叫它月兔耳。种加词 tomentosa 来自拉丁语，意思是“覆盖着浓密毡毛的”，指叶面那层银白色的毛。",
+   "1882 年，英国植物学家约翰·吉尔伯特·贝克根据采自马达加斯加中东部的标本描述了它。野外的它长在花岗岩露头等排水良好的岩石地上。",
+   "叶缘的深褐色斑点让它得了个英文名 chocolate soldier（巧克力士兵）。它的叶形、毛量和边缘颜色变化很大，已培育出 'Chocolate Soldier'、'Golden Girl'、'Teddy Bear' 等许多品种。室内栽培的植株很少开花。"
+  ],
+  "kin": {
+   "text": "伽蓝菜属，和长寿花、大叶落地生根同属",
+   "ids": [
+    "flamingkaty",
+    "kalanchoe"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kalanchoe_tomentosa",
+   "https://zh.wikipedia.org/zh-cn/褐斑伽蓝",
+   "https://www.iplant.cn/info/Kalanchoe%20tomentosa",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kalanchoe"
+  ]
+ },
+ {
+  "id": "stringhearts",
+  "cn": "爱之蔓",
+  "latin": "Ceropegia linearis subsp. woodii",
+  "family": "夹竹桃科",
+  "cat": "succulent",
+  "rarity": "common",
+  "alias": [
+   "吊金钱"
+  ],
+  "wiki_en": "Ceropegia woodii",
+  "origin": "南非、埃斯瓦蒂尼（斯威士兰）和津巴布韦",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 1,
+   "diff": 1,
+   "every": 10,
+   "tip": "最适合吊盆，让藤垂下来。要明亮的散射光，每天几小时就够，光线足时叶子是深绿色，太暗会变浅、变稀疏。排水要好，土干透再浇，绝不能泡在水里，浇完记得倒掉托盘里的积水。最低温度约 15℃，冬天放在室内。ASPCA 的名录里没有收录它。"
+  },
+  "persona": "我的叶子一对对挂在细藤上，每片都是一颗小小的心。藤上鼓起的小圆球是我的块茎，像一串念珠。",
+  "facts": [
+   "1881 年，德班植物园园长约翰·梅德利·伍德在南非山间的岩石上发现了它，1894 年把活株寄到英国邱园。它在邱园开花后，于 1900 年登上《柯蒂斯植物学杂志》第 7704 号图版，种加词 woodii 就是纪念伍德。",
+   "藤的节上会长出小块茎，一颗颗像念珠，所以英文也叫 rosary vine（念珠藤）。年头久了，茎基部还会长出木质的块根。",
+   "它所在的吊灯花属，花呈管状，顶端的花瓣合生成笼子或小伞的样子。这些花靠蝇类传粉：苍蝇钻进花里会被暂时困住，在里面爬动时就完成了授粉。"
+  ],
+  "kin": {
+   "text": "夹竹桃科萝藦亚科，和球兰是近亲，沙漠玫瑰、夹竹桃也在这个科",
+   "ids": [
+    "hoya",
+    "adenium",
+    "oleander"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ceropegia_woodii",
+   "https://en.wikipedia.org/wiki/Ceropegia",
+   "https://www.iplant.cn/info/Ceropegia%20woodii",
+   "https://www.worldfloraonline.org/taxon/wfo-0000598288"
+  ]
+ },
+ {
+  "id": "sedumdasy",
+  "cn": "姬星美人",
+  "latin": "Sedum dasyphyllum",
+  "family": "景天科",
+  "cat": "succulent",
+  "rarity": "common",
+  "alias": [
+   "铃珠草"
+  ],
+  "wiki_en": "Sedum dasyphyllum",
+  "origin": "南欧（西班牙到希腊），向北到法国中部和德国南部，另见于土耳其西南部和非洲西北部",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 2,
+   "every": 10,
+   "tip": "要充足的阳光和通风，光照足时叶子紧凑、带蓝灰色，光线弱就徒长散开。它在野外长在贫瘠的石缝里，用颗粒多、少腐殖质的土，干透再浇。长江流域的梅雨和闷热盛夏最难熬，要避雨、通风、控水。ASPCA 的名录里没有收录它。"
+  },
+  "persona": "我的叶子只有米粒大，挤成一团蓝灰色的小垫子。在老家，我住在阿尔卑斯山的石头缝和老墙上。",
+  "facts": [
+   "它是南欧和阿尔卑斯山的岩生植物，在瑞士瓦莱州能长到海拔 2500 米。它特别喜欢在废墟和老墙的缝隙里安家，英文俗名叫科西嘉景天（Corsican stonecrop）。",
+   "下部叶腋长出的小枝很容易脱落，落地后能就地生根，这是它在野外扩散的一种办法。",
+   "在德国，它被列入红色名录，属于“受威胁”等级，中欧的种群也在减少。它在中国植物名录里的正式中文名是铃珠草，花白色或粉色，花瓣有一条深色中脉，花期 5 到 8 月。"
+  ],
+  "kin": {
+   "text": "景天属，和佛甲草、乙女心、玉缀、黄丽同属",
+   "ids": [
+    "sedumlineare",
+    "jellybean",
+    "burrotail",
+    "adolphi"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sedum_dasyphyllum",
+   "https://de.wikipedia.org/wiki/Buckel-Fetthenne",
+   "https://www.iplant.cn/info/Sedum%20dasyphyllum"
+  ]
+ },
+ {
+  "id": "moonstones",
+  "cn": "星美人",
+  "latin": "Pachyphytum oviferum",
+  "family": "景天科",
+  "cat": "succulent",
+  "rarity": "common",
+  "alias": [],
+  "wiki_en": "Pachyphytum oviferum",
+  "origin": "墨西哥圣路易斯波托西州，海拔约 1200 米的岩石悬崖",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 1,
+   "every": 14,
+   "tip": "要充足的阳光，光照足时叶子泛出淡紫粉色。叶面的白粉一碰就留下指印，搬动时捏盆别捏叶。土干透再浇，别把水浇进叶心。掉下的叶子放在干燥的土面上就能生根。ASPCA 的名录里没有收录厚叶草属。"
+  },
+  "persona": "我的叶子圆鼓鼓的，像一颗颗蛋，表面裹着一层白霜，看着像糖衣杏仁。手指一碰，我身上就留下指纹。",
+  "facts": [
+   "学名的意思是“长蛋的厚植物”：属名 Pachyphytum 来自希腊语 pachys（厚）和 phyton（植物），种加词 oviferum 指它蛋形的叶子。英文叫 sugaralmond plant（糖衣杏仁）或 moonstone（月光石）。",
+   "它原产墨西哥圣路易斯波托西州海拔约 1200 米的岩石悬崖。1919 年由德国园艺家、植物采集者约瑟夫·安东·普尔普斯发表，两年后，他又发表了静夜。",
+   "开花时抽出约 30 厘米长的花葶，挂着猩红色的钟形小花。厚叶草属的花一般认为由蜂鸟传粉。"
+  ],
+  "kin": {
+   "text": "厚叶草属，和拟石莲属（静夜、吉娃莲）、风车草属（胧月）亲缘很近",
+   "ids": [
+    "derenbergii",
+    "echeveria",
+    "ghostplant"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pachyphytum_oviferum",
+   "https://en.wikipedia.org/wiki/Pachyphytum",
+   "https://www.ipni.org/n/179911-2",
+   "https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=538"
+  ]
+ },
+ {
+  "id": "elephantbush",
+  "cn": "金枝玉叶",
+  "latin": "Portulacaria afra",
+  "family": "刺戟木科",
+  "cat": "succulent",
+  "rarity": "common",
+  "alias": [
+   "马齿苋树"
+  ],
+  "wiki_en": "Portulacaria afra",
+  "origin": "南非东部和南部（西开普的小卡鲁到东开普的灌丛地带）及埃斯瓦蒂尼",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 1,
+   "every": 10,
+   "tip": "要充足阳光，非常耐旱，土干透再浇。耐修剪，常被做成盆景；剪下的枝条在多数基质里都很容易生根。不耐冻，长江流域冬天搬到室内向阳处。ASPCA 的名录里没有收录它；在南部非洲，它本来就是一种能吃的野菜。"
+  },
+  "persona": "大象爱吃我，人也拿我拌沙拉。我长得像玉树，可我们根本不是一家。",
+  "facts": [
+   "南非人叫它 spekboom。在阿尔巴尼灌丛里，它是黑犀牛和非洲象的食物之一，也是那里的关键种，能扛住干旱、洪水和火烧。",
+   "它能在两种光合作用途径之间切换：旱季靠节水的 CAM 途径，一旦有了水，很快切回 C3 途径。不过幼叶的气孔关不严，只能用 C3。",
+   "在南部非洲，人们把它的叶子放进沙拉或汤里吃，旱季还拿它喂牛和山羊。它和长得很像的玉树并不是亲戚，玉树还有轻微毒性，两者别弄混。"
+  ],
+  "kin": {
+   "text": "按 APG IV 归入刺戟木科，属于石竹目，和马齿苋、仙人掌是同目亲戚",
+   "ids": [
+    "purslane",
+    "barrel",
+    "pricklypear"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Portulacaria_afra",
+   "https://www.iplant.cn/info/Portulacaria%20afra",
+   "https://www.worldfloraonline.org/taxon/wfo-0000799101"
+  ]
+ },
+ {
+  "id": "maughanii",
+  "cn": "万象",
+  "latin": "Haworthia truncata var. maughanii",
+  "family": "阿福花科",
+  "cat": "succulent",
+  "rarity": "rare",
+  "alias": [],
+  "wiki_en": "Haworthia truncata",
+  "origin": "南非西开普省卡利茨多普（Calitzdorp）以南的一小片地区",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 1,
+   "diff": 2,
+   "every": 14,
+   "tip": "要明亮的光和非常透气的颗粒土，光线太柔和时叶子会往上伸长，窗面变小。土干透再浇，夏季高温时减少浇水、加强通风。不耐冰冻，冬天放在室内。ASPCA 把十二卷属列为对猫狗无毒。"
+  },
+  "persona": "我的每片叶子都像被齐齐切平，切口是一扇半透明的窗。天旱时，我的根会把自己往土里拽，只留窗口晒太阳。",
+  "facts": [
+   "它长着收缩根：干旱时根会收缩，把整株往土里拉，只露出叶顶半透明的“窗”，阳光从窗口照进叶子内部做光合作用。",
+   "1932 年，von Poellnitz 把它作为独立物种 Haworthia maughanii 发表，名字纪念采集者 H. Maughan-Brown；1966 年 Fearn 把它降为玉扇的变种。它和玉扇的区别只在于叶子螺旋排成莲座，而不是排成两列；两者杂交能得到各种中间类型。",
+   "野生植株只分布在卡利茨多普以南的一小片地方。研究十二卷属的 Bruce Bayer 写道，那里有鸵鸟出没，倒是挡住了不少想进去的人；尽管人工繁育的品种已经很多，野外挖来的植株仍有人倒卖。"
+  ],
+  "kin": {
+   "text": "玉扇的变种，和玉露、条纹十二卷、芦荟同属阿福花科",
+   "ids": [
+    "truncata",
+    "haworthia",
+    "zebrahaw",
+    "aloe"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haworthia_truncata",
+   "https://haworthiaupdates.org/1999/02/06/haworthia-revisited-36-haworthia-truncata/",
+   "https://sun.gardenexplorer.org/taxon-823.aspx",
+   "https://www.ipni.org/n/60468368-2",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/haworthia"
+  ]
+ },
+ {
+  "id": "perle",
+  "cn": "紫珍珠",
+  "latin": "Echeveria 'Perle von Nürnberg'",
+  "family": "景天科",
+  "cat": "succulent",
+  "rarity": "common",
+  "alias": [
+   "纽伦堡珍珠"
+  ],
+  "wiki_en": "Echeveria",
+  "origin": "杂交品种，1930 年代由德国佩勒贝格（Perleberg）的 Richard Graessner 育成，亲本原产墨西哥",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 1,
+   "every": 12,
+   "tip": "光照越足，叶子的粉紫色越明显。它适应面很广，能忍受一定的遮阴、较多的浇水和轻霜，但在充足阳光下最好看。土干透再浇，别浇进叶心。株龄大了茎会拉长，可以把顶部砍下重新扦插，每 3 到 4 年更新一次。ASPCA 把同属的 Echeveria elegans 列为对猫狗无毒。"
+  },
+  "persona": "我的叶子灰褐里透着粉紫，蒙着一层白粉，像一颗哑光的珍珠。老了长出长脖子也别嫌弃，把头剪下来，我又是新的一棵。",
+  "facts": [
+   "它是杂交品种，亲本是 Echeveria gibbiflora 'Metallica' 和 E. potosina（现归入 E. elegans），1930 年代由德国佩勒贝格的著名多肉种植者 Richard Graessner 培育。",
+   "国际多肉植物协会（ISI）1979 年以 ISI 1138 的编号发行过它，当时名字被英语化成 'Pearl of Nurenberg'，并称它是能种出的最美的植物之一。2007 年，它还作为季节性盆栽出现在美国 Trader Joe's 超市里。",
+   "夏天它会抽出约 30 厘米长的红色花茎，钟形小花外面是珊瑚粉色，里面是黄色。这个杂交种相当皮实，能耐约 −4℃ 的霜冻。"
+  ],
+  "kin": {
+   "text": "拟石莲属，和静夜、吉娃莲同属；星美人所在的厚叶草属也是近亲",
+   "ids": [
+    "derenbergii",
+    "echeveria",
+    "moonstones"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=3348",
+   "https://en.wikipedia.org/wiki/Echeveria",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hens-and-chickens"
+  ]
+ },
+ {
+  "id": "adolphi",
+  "cn": "黄丽",
+  "latin": "Sedum adolphi",
+  "family": "景天科",
+  "cat": "succulent",
+  "rarity": "common",
+  "alias": [],
+  "wiki_en": "Sedum adolphi",
+  "origin": "墨西哥，长在岩石地和崖壁上；在意大利西西里岛和西班牙加那利群岛已归化",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 1,
+   "every": 12,
+   "tip": "喜欢直射的阳光，晒够了叶缘才会泛出橙红，光弱时只是黄绿色。土干透再浇；气温超过 20℃ 时要多通风，长江流域的盛夏要遮阴、控水。叶片、枝条和种子都能繁殖。ASPCA 的名录里没有把它列为有毒植物。"
+  },
+  "persona": "我的叶子是黄绿色的，太阳晒足了，边上会染一圈铜红。掉一片叶子在土上，过阵子又是一棵我。",
+  "facts": [
+   "它在 1912 年由 Raymond-Hamet 发表。学名的拼法有分歧：IPNI 和英文维基百科用原始拼法 Sedum adolphi，并说 adolphii 是常见的误拼；World Flora Online 采用的却是 adolphii。",
+   "英文名叫 coppertone stonecrop（古铜景天）或 golden sedum：日照充足时，黄绿色叶子的边缘会变成红色或橙铜色。它春天开白色的星形小花。",
+   "原产墨西哥，长在岩石地和崖壁上，后来在意大利西西里岛和西班牙加那利群岛归化。资料记载它 11 月到次年 3 月处于休眠期，这段时间需水很少。"
+  ],
+  "kin": {
+   "text": "景天属，和玉缀、乙女心、虹之玉、佛甲草同属",
+   "ids": [
+    "burrotail",
+    "jellybean",
+    "jellybeans",
+    "sedumlineare"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sedum_adolphi",
+   "https://www.ipni.org/n/231637-2",
+   "https://www.worldfloraonline.org/taxon/wfo-0001299402",
+   "https://www.iplant.cn/info/Sedum%20adolphii"
+  ]
+ },
+ {
+  "id": "burrotail",
+  "cn": "玉缀",
+  "latin": "Sedum morganianum",
+  "family": "景天科",
+  "cat": "succulent",
+  "rarity": "common",
+  "alias": [
+   "翡翠景天",
+   "驴尾景天"
+  ],
+  "wiki_en": "Sedum morganianum",
+  "origin": "墨西哥韦拉克鲁斯州中部，野生植株只见于 Tenampa 附近两条峡谷的崖壁上",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 1,
+   "diff": 2,
+   "every": 10,
+   "tip": "适合吊盆，让枝条垂下。放在光线充足的窗边，但避开一天里最烈的阳光。生长季适量浇水，冬天少浇；排水不好、浇水过多会很快烂掉。叶子一碰就掉，挂好后尽量别挪；掉下的叶子放在土上，几天就会生根。最低温度约 5–7℃。ASPCA 把它列为对猫狗和马无毒。"
+  },
+  "persona": "我的叶子一节节垂下来，像驴尾巴，也像一串串翡翠。碰我一下就掉一地叶子，不过每片都能再长出一棵。",
+  "facts": [
+   "1935 年，美国植物学家 Eric Walther 在墨西哥韦拉克鲁斯州科阿特佩克的一家小苗圃里，看到它一篮篮挂在那里，却没人说得清它来自哪里，连属于哪个属都不确定。",
+   "直到他在加州的朋友 Meredith Morgan 让它开了花，Walther 才确认它是景天属植物。1938 年发表时，他用 Morgan 的名字命名；因为没找到野生植株，模式产地只能写“未知”。",
+   "2008 年，墨西哥植物学家才在 Tenampa 附近两条峡谷的垂直崖壁上找到它的野生种群，这时它已在世界各地栽培了 73 年。因为分布极窄，它被视为微域特有种。"
+  ],
+  "kin": {
+   "text": "景天属厚叶景天组（Pachysedum）成员，这一组和拟石莲属、风车草属更亲近；黄丽、乙女心也在景天属",
+   "ids": [
+    "adolphi",
+    "jellybean",
+    "echeveria",
+    "ghostplant"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sedum_morganianum",
+   "https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=4919",
+   "https://www.iplant.cn/info/Sedum%20morganianum",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/burros-tail"
+  ]
+ },
+ {
+  "id": "watchchain",
+  "cn": "青锁龙",
+  "latin": "Crassula muscosa",
+  "family": "景天科",
+  "cat": "succulent",
+  "rarity": "common",
+  "alias": [],
+  "wiki_en": "Crassula muscosa",
+  "origin": "南非（开普各省、自由州和北部各省）和纳米比亚",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 2,
+   "diff": 1,
+   "every": 7,
+   "tip": "夏天比多数多肉需要更多水，但别放在烈日下暴晒；冬天能耐 6–8℃ 的低温，这时要少浇水。缺水或晒得太狠时，枝条会从基部开始干枯变硬。剪一段枝条插进土里，在 20℃ 左右、湿度合适时很快生根。ASPCA 没有单独收录它，同属的玉树被列为对猫狗有毒。"
+  },
+  "persona": "我的小叶子一片压一片，把细茎裹成了四棱的绳子，像表链，也像拉链。别看我一身绿鳞，我不是苔藓，也不是石松。",
+  "facts": [
+   "种加词 muscosa 是拉丁语“像苔藓的”，它的异名 lycopodioides 则是说它像石松（Lycopodium）。其实它是景天科的多肉植物。",
+   "细小的叶子紧紧排列在细茎四周，让每根枝条的截面呈四方形，英文因此叫它 watch chain（表链）、zipper plant（拉链草）或 rattail crassula（鼠尾青锁龙）。",
+   "林奈在 1760 年发表了这个名字。它原产南非和纳米比亚，最高只长到 15 到 20 厘米，开的是很小的黄绿色花。"
+  ],
+  "kin": {
+   "text": "青锁龙属，和玉树、火祭同属；名字说它像石松，但两者毫无亲缘",
+   "ids": [
+    "jade",
+    "campfire"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Crassula_muscosa",
+   "https://www.ipni.org/n/273320-1",
+   "https://www.iplant.cn/info/Crassula%20muscosa",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jade-plant"
+  ]
+ },
+ {
+  "id": "derenbergii",
+  "cn": "静夜",
+  "latin": "Echeveria derenbergii",
+  "family": "景天科",
+  "cat": "succulent",
+  "rarity": "common",
+  "alias": [],
+  "wiki_en": "Echeveria derenbergii",
+  "origin": "墨西哥瓦哈卡州东部，米斯特克山区西南部靠近普埃布拉州边界的一带",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 2,
+   "every": 12,
+   "tip": "要充足的阳光，光线不足时开花会变少、株形松散。土干透再浇，别浇进叶心。它会从基部不断长出侧芽，长成一丛，可以掰下来单独种。能耐短时 −7℃ 左右的低温，但怕长期湿冷。ASPCA 把同属的 Echeveria elegans 列为对猫狗无毒。"
+  },
+  "persona": "我只有掌心大，叶尖点着一点红，像涂了指甲油。开花时黄色的小钟挂在短梗上，花尖也是红的。",
+  "facts": [
+   "德国园艺家、植物采集者约瑟夫·安东·普尔普斯 1908 年采到它，1921 年才发表，种加词纪念他在汉堡的朋友 Julius Derenberg 医生。",
+   "英文名 painted lady（彩绘女郎）来自它的花：钟形黄花的尖端像被涂上了红色。它在 1993 年获得英国皇家园艺学会的花园优异奖。",
+   "单个莲座最大约 7.5 厘米宽，但会不断长出侧芽，最终堆成几英尺宽的密丛。San Marcos Growers 称它是拟石莲属里最适合露地种植的种类之一，可以当小块地被。"
+  ],
+  "kin": {
+   "text": "拟石莲属，和吉娃莲、紫珍珠同属；星美人所在的厚叶草属是近亲",
+   "ids": [
+    "echeveria",
+    "perle",
+    "moonstones"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Echeveria_derenbergii",
+   "https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=538",
+   "https://www.ipni.org/n/86926-2",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hens-and-chickens"
+  ]
+ }
+]

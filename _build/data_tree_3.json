@@ -1,0 +1,590 @@
+[
+ {
+  "id": "ficusvirens",
+  "cn": "黄葛树",
+  "latin": "Ficus virens",
+  "family": "桑科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [
+   "黄桷树",
+   "大叶榕",
+   "马尾榕"
+  ],
+  "wiki_en": "Ficus virens",
+  "origin": "中国南部和西南部，经印度、东南亚至澳大利亚北部和西太平洋岛屿",
+  "season": {
+   "months": [
+    3,
+    4
+   ],
+   "type": "叶色"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我小时候常从别的树上或石缝里冒出来，根一路往下爬，扎进土里就站稳了。",
+  "facts": [
+   "1986 年，黄葛树正式成为重庆市市树。重庆至今有黄桷垭、黄葛坪等地名，北魏《水经注》里已有“江水又东经黄葛峡”的记载。",
+   "它属于“绞杀榕”：种子能在别的树上发芽，根沿着宿主往下长，最后可能把宿主勒死。《中国植物志》记载它的板根能延伸到几十米外，支柱根合成的树干胸径可达 3 到 5 米。",
+   "它和菩提树长得像，所以在中亚热带地区的寺庙里，常种黄葛树来代替菩提树。"
+  ],
+  "kin": {
+   "text": "桑科榕属，和榕树、琴叶榕、无花果同属",
+   "ids": [
+    "banyan",
+    "fiddle",
+    "fig"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ficus_virens",
+   "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%91%9B%E6%A0%91",
+   "https://www.iplant.cn/info/Ficus%20virens%20var.%20sublanceolata"
+  ]
+ },
+ {
+  "id": "terminalia",
+  "cn": "小叶榄仁",
+  "latin": "Terminalia mantaly",
+  "family": "使君子科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [
+   "细叶榄仁",
+   "锦叶榄仁",
+   "雨伞树"
+  ],
+  "wiki_en": "Terminalia mantaly",
+  "origin": "马达加斯加",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "我的枝条一层层水平伸出去，像好几把撑开的伞叠在一根树干上。",
+  "facts": [
+   "原产马达加斯加，1953 年才由法国植物学家佩里耶·德拉巴蒂正式描述。如今被引种到华南、台湾和东南亚，用作行道树和园景树。",
+   "它的侧枝一轮一轮从主干上水平伸出，层次分明，所以又叫“雨伞树”。",
+   "榄仁属的属名 Terminalia 来自拉丁语 terminus（末端），因为这一属的叶子都簇生在枝条顶端。"
+  ],
+  "kin": {
+   "text": "使君子科榄仁属，海边常见的榄仁树和它同属",
+   "ids": []
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Terminalia_mantaly",
+   "https://en.wikipedia.org/wiki/Terminalia_%28plant%29",
+   "https://zh.wikipedia.org/wiki/%E5%B0%8F%E5%8F%B6%E6%A6%84%E4%BB%81"
+  ]
+ },
+ {
+  "id": "alstonia",
+  "cn": "糖胶树",
+  "latin": "Alstonia scholaris",
+  "family": "夹竹桃科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [
+   "黑板树",
+   "灯架树",
+   "面条树"
+  ],
+  "wiki_en": "Alstonia scholaris",
+  "origin": "中国广西、云南南部，经南亚、东南亚至澳大利亚北部",
+  "season": {
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "秋天我一开花，整条街都是我的味道。有人闻了就想起秋天，也有人觉得太冲。",
+  "facts": [
+   "“糖胶树”这个名字，是因为它的乳汁可以提制口香糖原料。种名 scholaris 和“学者”有关：在缅甸它的木材被拿来做学校的黑板，所以又叫黑板树。",
+   "它开花时香气浓烈。在越南河内，它的花叫 hoa sữa（奶花），被当作秋天的信号写进诗歌和流行歌曲；也有居民嫌气味太重，为此打过官司。",
+   "它长得极快，台湾曾大量种作行道树。但木材脆、遇台风容易折断，浅根还会顶坏人行道，屏东等地后来逐步改种别的树。"
+  ],
+  "kin": {
+   "text": "夹竹桃科，和鸡蛋花、长春花、夹竹桃同科",
+   "ids": [
+    "frangipani",
+    "periwinkle",
+    "oleander"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alstonia_scholaris",
+   "https://zh.wikipedia.org/wiki/%E7%B3%96%E8%83%B6%E6%A0%91",
+   "https://www.iplant.cn/info/Alstonia%20scholaris"
+  ]
+ },
+ {
+  "id": "jacaranda",
+  "cn": "蓝花楹",
+  "latin": "Jacaranda mimosifolia",
+  "family": "紫葳科",
+  "cat": "tree",
+  "rarity": "uncommon",
+  "alias": [],
+  "wiki_en": "Jacaranda mimosifolia",
+  "origin": "南美洲中南部：阿根廷北部、玻利维亚南部、巴西南部、巴拉圭、乌拉圭",
+  "season": {
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我开花时满树蓝紫；花落下来，树下也铺成一片紫色。",
+  "facts": [
+   "南非行政首都比勒陀利亚及周边种了 6.5 万多棵蓝花楹，春天全城一片蓝紫，有“蓝花楹之城”的称号。",
+   "在澳大利亚昆士兰大学，蓝花楹开花正赶上期末考试，学生把这段焦虑期叫“紫色恐慌”（purple panic），它也被叫作“考试树”。比勒陀利亚则相反，传说花落在头上就能考过。",
+   "在原产地南美，它因乱砍滥伐和开荒被 IUCN 列为易危；而在南非、昆士兰等地，它又成了要防范的入侵物种。"
+  ],
+  "kin": {
+   "text": "紫葳科，和凌霄、菜豆树同科",
+   "ids": [
+    "trumpetcreeper",
+    "chinadoll"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jacaranda_mimosifolia",
+   "https://zh.wikipedia.org/wiki/%E8%93%9D%E8%8A%B1%E6%A5%B9",
+   "https://www.iplant.cn/info/Jacaranda%20mimosifolia"
+  ]
+ },
+ {
+  "id": "bauhinia",
+  "cn": "红花羊蹄甲",
+  "latin": "Bauhinia × blakeana",
+  "family": "豆科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [
+   "洋紫荆",
+   "紫荆花",
+   "香港兰花树"
+  ],
+  "wiki_en": "Bauhinia × blakeana",
+  "origin": "中国香港，1880 年前后发现的杂交种",
+  "season": {
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我几乎不结种子。世界各地的我，据说都是从香港同一棵树上嫁接出来的。",
+  "facts": [
+   "约 1880 年，一位法国传教士在香港岛薄扶林海边的废屋旁发现了它。1908 年邓恩（S. T. Dunn）正式命名，种名纪念时任港督卜力（Henry Blake）夫妇。",
+   "它是羊蹄甲和洋紫荆的杂交种，研究确认母本是羊蹄甲。它通常不结种子，只能靠嫁接繁殖，现存植株被认为几乎都是最初那棵树的克隆。",
+   "1997 年起，它出现在香港特区的区旗、区徽和硬币上，不过真花是紫红色，区旗上画成了白色。它的叶子先端二裂，在香港被叫作“聪明叶”，有人拿来夹在书里当书签。"
+  ],
+  "kin": {
+   "text": "豆科羊蹄甲属，和凤凰木、合欢、国槐同科",
+   "ids": [
+    "flamboyant",
+    "silktree",
+    "pagoda"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bauhinia_%C3%97_blakeana",
+   "https://www.iplant.cn/info/Bauhinia%20blakeana"
+  ]
+ },
+ {
+  "id": "frangipani",
+  "cn": "鸡蛋花",
+  "latin": "Plumeria rubra 'Acutifolia'",
+  "family": "夹竹桃科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [
+   "缅栀子",
+   "缅栀",
+   "蛋黄花",
+   "印度素馨"
+  ],
+  "wiki_en": "Plumeria rubra",
+  "origin": "墨西哥、中美洲至哥伦比亚、委内瑞拉",
+  "season": {
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的花外圈白、中间黄，像剥开的煮鸡蛋。傍晚以后我最香。",
+  "facts": [
+   "英文名 frangipani 来自意大利的弗兰吉帕尼家族：16 世纪这个家族的一位侯爵调出了带这种花香的香水。属名 Plumeria 纪念法国植物学家、方济各会修士夏尔·普吕米耶。",
+   "它的花很香，却几乎不产花蜜。夜里活动的天蛾被香味引来，把长喙伸进花冠找蜜，什么也没吃到，却顺带完成了授粉，这叫“欺骗性传粉”。",
+   "16 世纪 60 年代，它随马尼拉大帆船从墨西哥来到菲律宾，再传遍东南亚。它是老挝和尼加拉瓜的国花，晒干的花也是广东凉茶“五花茶”的材料之一。"
+  ],
+  "kin": {
+   "text": "夹竹桃科，和糖胶树、长春花、沙漠玫瑰同科",
+   "ids": [
+    "alstonia",
+    "periwinkle",
+    "adenium"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Plumeria_rubra",
+   "https://zh.wikipedia.org/wiki/%E9%B8%A1%E8%9B%8B%E8%8A%B1",
+   "https://www.iplant.cn/info/Plumeria%20rubra"
+  ]
+ },
+ {
+  "id": "cherryplum",
+  "cn": "紫叶李",
+  "latin": "Prunus cerasifera 'Pissardii'",
+  "family": "蔷薇科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [
+   "红叶李"
+  ],
+  "wiki_en": "Prunus cerasifera",
+  "origin": "原种樱桃李产巴尔干半岛至中亚和中国新疆；紫叶类型约 1880 年从伊朗传入欧洲",
+  "season": {
+   "months": [
+    3,
+    4
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的叶子从春到秋都是紫红色，种在一排绿树里，老远就能认出来。",
+  "facts": [
+   "紫叶李是樱桃李的紫叶类型。它最早由波斯国王的园丁皮萨尔（Pissard）在波斯发现，1880 年送到法国，很快传遍各地，品种名 'Pissardii' 就是纪念他。",
+   "原种樱桃李在中国新疆有野生，《中国植物志》记载它长在海拔 800 到 2000 米的山坡林中和峡谷水边。它还被认为是欧洲李（P. domestica）的亲本之一。",
+   "樱桃李的果子能吃，在格鲁吉亚是酸李酱 tkemali 的主料；在罗马尼亚，人们用它没熟的果子给汤调酸，熟过头的拿来酿私酒。"
+  ],
+  "kin": {
+   "text": "蔷薇科李属，和梅、杏、桃、樱花同属",
+   "ids": [
+    "mume",
+    "apricot",
+    "peach",
+    "sakura"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prunus_cerasifera",
+   "https://zh.wikipedia.org/wiki/%E7%B4%AB%E5%8F%B6%E6%9D%8E",
+   "https://www.treesandshrubsonline.org/articles/prunus/prunus-cerasifera/",
+   "https://www.iplant.cn/info/Prunus%20cerasifera"
+  ]
+ },
+ {
+  "id": "satozakura",
+  "cn": "日本晚樱",
+  "latin": "Prunus Sato-zakura Group",
+  "family": "蔷薇科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [
+   "晚樱",
+   "里樱",
+   "八重樱"
+  ],
+  "wiki_en": "Prunus serrulata",
+  "origin": "日本，以大岛樱为基础杂交选育的栽培品种群",
+  "season": {
+   "months": [
+    4
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "东京樱花谢了我才登场。我的花瓣一层叠一层，开起来像一团团粉色绒球。",
+  "facts": [
+   "日本晚樱不是一个野生种，而是一大群园艺品种。2014 年日本森林综合研究所的 DNA 研究发现，它们大多以日本特有的大岛樱为基础，和多个野生樱复杂杂交而成，所以现在常称作“里樱群”（Sato-zakura Group）。",
+   "品种‘普贤象’有两枚雌蕊变得像叶子，日本人觉得像普贤菩萨坐骑白象的象牙，于是得名。这类雌蕊叶化的品种不能结实，只能靠嫁接或扦插繁殖。",
+   "品种‘太白’花径可达 8 厘米，20 世纪初在日本已经失传。英国人科林伍德·英格拉姆早年从日本引种过它，1932 年又把它送回了日本。"
+  ],
+  "kin": {
+   "text": "蔷薇科李属，和东京樱花、樱桃、桃同属",
+   "ids": [
+    "sakura",
+    "cherry",
+    "peach"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prunus_serrulata",
+   "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%99%9A%E6%A8%B1",
+   "https://www.iplant.cn/info/Cerasus%20serrulata%20var.%20lannesiana"
+  ]
+ },
+ {
+  "id": "pittosporum",
+  "cn": "海桐",
+  "latin": "Pittosporum tobira",
+  "family": "海桐科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [
+   "海桐花"
+  ],
+  "wiki_en": "Pittosporum tobira",
+  "origin": "中国长江以南沿海、台湾，日本和朝鲜半岛",
+  "season": {
+   "months": [
+    4,
+    5
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我开的小白花闻着像橘子花。可要是你折断我的枝叶，会闻到一股不太好闻的味道。",
+  "facts": [
+   "日文名 tobera 来自“门之树”：它的枝叶折断后有股臭味，过去日本人在节分时把它和沙丁鱼头一起挂在门口驱邪。种名 tobira 就来自这个日文名。",
+   "属名 Pittosporum 由希腊语“沥青”和“种子”组成，因为它的种子裹着一层黏糊糊的树脂。蒴果裂开后露出鲜红的种子，黏液能让种子粘在鸟喙上被带去远处。",
+   "花刚开时白色，后来变黄，香味像橘子花，所以英语也叫它 mock orange（假橘）。经过长期栽培，它的雄蕊常常退化，结果率也变低了。"
+  ],
+  "kin": {
+   "text": "海桐科海桐属，图鉴里暂时没有同科的植物",
+   "ids": []
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pittosporum_tobira",
+   "https://www.iplant.cn/info/Pittosporum%20tobira",
+   "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=285126"
+  ]
+ },
+ {
+  "id": "lacebark",
+  "cn": "白皮松",
+  "latin": "Pinus bungeana",
+  "family": "松科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [
+   "白骨松",
+   "三针松",
+   "虎皮松",
+   "蟠龙松"
+  ],
+  "wiki_en": "Pinus bungeana",
+  "origin": "中国特有，产山西、河南西部、陕西、甘肃南部、四川北部和湖北西部",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "我的树皮一块块剥落，露出黄白色的新皮，年纪越大，身上越白。",
+  "facts": [
+   "它的树皮会成片剥落，露出浅黄色的新皮，见光后慢慢变成黄褐、红、紫等颜色，老树斑驳发白。许多人认为它是所有松树里最好看的一种。",
+   "北京北海团城上有两棵金代种下的白皮松，据说被乾隆封为“白袍将军”；戒台寺山门前的“九龙松”有九条银白色的枝干，据记载种于唐代。",
+   "它的针叶三针一束，所以也叫三针松；球果要到第二年的 10 到 11 月才成熟。1831 年，植物学家本格在北京附近记录了它，种名 bungeana 就是纪念他。"
+  ],
+  "kin": {
+   "text": "松科松属，和雪松同科",
+   "ids": [
+    "deodar"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pinus_bungeana",
+   "https://zh.wikipedia.org/wiki/%E7%99%BD%E7%9A%AE%E6%9D%BE",
+   "https://www.iplant.cn/info/Pinus%20bungeana"
+  ]
+ },
+ {
+  "id": "elaeocarpus",
+  "cn": "杜英",
+  "latin": "Elaeocarpus decipiens",
+  "family": "杜英科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [],
+  "wiki_en": "Elaeocarpus decipiens",
+  "origin": "中国长江以南至台湾、云南，日本、越南",
+  "season": {
+   "months": [
+    6,
+    7
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我一年四季都是绿的，但身上总挂着几片红叶子，那是快要退休的老叶。",
+  "facts": [
+   "它是常绿树，绿叶间却常有少量鲜红的老叶，霜降后变红的叶子更多，红绿相间，很适合种在庭前和路口观赏。",
+   "它的花白色，花瓣上半部撕裂成 14 到 16 条细丝，像一圈小流苏。",
+   "属名 Elaeocarpus 来自希腊语，意思是“橄榄果”，它的核果也确实像小橄榄，熟时深蓝到黑色。英语叫它 Japanese blueberry tree，但果子并不能吃。"
+  ],
+  "kin": {
+   "text": "杜英科杜英属，山杜英和它同属",
+   "ids": []
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elaeocarpus_decipiens",
+   "https://en.wikipedia.org/wiki/Elaeocarpus",
+   "https://www.iplant.cn/info/Elaeocarpus%20decipiens",
+   "http://plants.njfu.edu.cn/zwml/bzzwAngiosperm/dykElaeocarpaceae/dysElaeocarpus/20161119/i338.html"
+  ]
+ },
+ {
+  "id": "jujube",
+  "cn": "枣",
+  "latin": "Ziziphus jujuba",
+  "family": "鼠李科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [
+   "枣树",
+   "红枣",
+   "大枣"
+  ],
+  "wiki_en": "Jujube",
+  "origin": "中国",
+  "season": {
+   "months": [
+    8,
+    9
+   ],
+   "type": "果期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的枝条一节一节拐着弯长，节上还长着两根刺，摘枣的时候当心手。",
+  "facts": [
+   "枣叶里含有枣叶素（ziziphin）等成分，能抑制人对甜味的感觉。",
+   "枣木坚硬细密，从 8 世纪起就和梨木一起被用来刻版印书，一块枣木书版能印两千份之多。",
+   "《中国植物志》描述它的小枝呈之字形曲折，托叶变成两根刺：长刺粗直，短刺向下弯。酸枣是它的一个变种，种子就是中药里的酸枣仁。"
+  ],
+  "kin": {
+   "text": "鼠李科枣属，酸枣是它的变种",
+   "ids": []
+  },
+  "poem": {
+   "line": "八月剥枣，十月获稻。",
+   "src": "《诗经·豳风·七月》"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jujube",
+   "https://zh.wikipedia.org/wiki/%E6%9E%A3",
+   "https://www.iplant.cn/info/Ziziphus%20jujuba",
+   "https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E4%B8%83%E6%9C%88"
+  ]
+ },
+ {
+  "id": "shantungmaple",
+  "cn": "元宝槭",
+  "latin": "Acer truncatum",
+  "family": "无患子科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [
+   "元宝枫",
+   "平基槭",
+   "元宝树"
+  ],
+  "wiki_en": "Acer truncatum",
+  "origin": "中国北方（吉林、辽宁至甘肃、江苏北部）及朝鲜半岛",
+  "season": {
+   "months": [
+    10,
+    11
+   ],
+   "type": "叶色"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的叶子基部平平的，像被一刀切齐了；秋天一到，满树黄里透红。",
+  "facts": [
+   "《中国植物志》的作者认为，中国古代所说的“槭”，用途很广的就是这种树。它的模式标本采自北京郊区。",
+   "它的种子含油丰富。2011 年，原卫生部批准元宝枫籽油作为新资源食品，标准要求其中神经酸含量不低于 3%。",
+   "折断它的叶柄会流出乳白色汁液。它的种子萌发时子叶留在土里不出土，这在槭属里很少见。"
+  ],
+  "kin": {
+   "text": "按现在的分类，槭属并入了无患子科；和鸡爪槭同属，栾树、无患子也在这个科",
+   "ids": [
+    "maple",
+    "goldenrain",
+    "soapberry"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acer_truncatum",
+   "https://www.iplant.cn/info/Acer%20truncatum",
+   "http://www.oci.net.cn/zcfg/spfg/2011-03-29/1524.html"
+  ]
+ },
+ {
+  "id": "pistacia",
+  "cn": "黄连木",
+  "latin": "Pistacia chinensis",
+  "family": "漆树科",
+  "cat": "tree",
+  "rarity": "common",
+  "alias": [
+   "楷木",
+   "楷树",
+   "黄连茶"
+  ],
+  "wiki_en": "Pistacia chinensis",
+  "origin": "中国长江以南及华北、西北，台湾，菲律宾",
+  "season": {
+   "months": [
+    10,
+    11
+   ],
+   "type": "叶色"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我和开心果是同一个属的。秋天我会把整棵树染成一片绯红。",
+  "facts": [
+   "黄连木古时叫楷树。曲阜孔林有“子贡手植楷”碑，相传孔子墓前的楷树和周公墓前的“模树”合称“楷模”。不过有学者考证，“子贡亲手种植”的说法直到明代才出现。",
+   "它和开心果（阿月浑子）同属，常被用作嫁接开心果的砧木。它也是黄连木属里最耐寒的种，能扛住约 −25℃ 的低温。",
+   "它雌雄异株，雌树结的小核果先红后转紫蓝。《中国植物志》记载它的木材鲜黄色，可以提取黄色染料；嫩叶能当蔬菜，也能代茶。"
+  ],
+  "kin": {
+   "text": "漆树科，和杧果同科；开心果和它同属",
+   "ids": [
+    "mango"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pistacia_chinensis",
+   "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%BF%9E%E6%9C%A8",
+   "https://www.iplant.cn/info/Pistacia%20chinensis",
+   "http://www.dili360.com/nh/article/p63576759e87a381.htm",
+   "http://m.eeo.com.cn/2022/0923/559280.shtml"
+  ]
+ }
+]

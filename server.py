@@ -4,6 +4,7 @@
 - /api/guess     看图猜名字：返回最多 3 个候选（仅供参考，用户自己确认）
 - /api/note      为一次遇见写「遇见笔记」：用户给出名字，照片只用来描写细节
 - /api/lookup    按植物名请 DeepSeek 查询
+- /api/sync/*    多设备同步：按同步码存取记录和照片（get / put / photo/put / photo/get）
 
 本地运行：python3 server.py [--port 8803]
 公开模式（阿里云函数计算 Web 函数）：环境变量 ZHIYU_PUBLIC=1，监听 0.0.0.0:$FC_SERVER_PORT（默认 9000）
@@ -11,6 +12,7 @@
   ALLOWED_ORIGINS    允许调用接口的网页地址，逗号分隔
   PER_IP_DAILY       每个访客每天可用次数（默认 10；猜名字和写笔记各算 1 次）
   GLOBAL_DAILY       全站每天可用次数（默认 200）
+  ZHIYU_OSS_BUCKET / ZHIYU_OSS_ENDPOINT / ZHIYU_OSS_AK_ID / ZHIYU_OSS_AK_SECRET   同步用的 OSS（也可以给函数绑定角色，用临时凭证）
 """
 import datetime, json, os, ssl, sys, threading, time, urllib.error, urllib.request
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -249,6 +251,134 @@ def write_note(name, latin='', in_library=False, image_b64='', date='', term='',
     return call_deepseek(note_prompt(not in_library), content, max_tokens=500 if in_library else 1400)
 
 
+
+# ───────────────────────── 多设备同步（扫码配对）
+# 没有账号：一台设备生成 26 位同步码（130 位随机数），另一台扫码拿到同一个码，就共享同一份记录。
+# 服务器只按同步码的哈希存取，不列目录、不认人；同步码就是钥匙。
+# 存储：公开模式用阿里云 OSS（ZHIYU_OSS_BUCKET / ZHIYU_OSS_ENDPOINT；凭证来自函数角色，或 ZHIYU_OSS_AK_ID / ZHIYU_OSS_AK_SECRET），
+#       本地开发没配 OSS 时存在 ./_sync/ 目录里。
+import base64, hashlib, hmac, re
+from email.utils import formatdate
+
+SID_RE = re.compile(r'^[A-Z2-7]{26}$')
+PKEY_RE = re.compile(r'^(g:)?[a-z0-9]{1,24}$')
+OSS_BUCKET = os.environ.get('ZHIYU_OSS_BUCKET', '')
+OSS_ENDPOINT = os.environ.get('ZHIYU_OSS_ENDPOINT', 'oss-cn-shanghai-internal.aliyuncs.com')
+SYNC_DIR = os.path.join(ROOT, '_sync')
+STATE_MAX = 4 * 1024 * 1024
+PHOTO_MAX = 4 * 1024 * 1024
+SYNC_PER_IP = int(os.environ.get('SYNC_PER_IP_DAILY', '3000'))   # 每个访客每天的同步请求上限（防滥用）
+PHOTO_PER_IP = int(os.environ.get('PHOTO_PER_IP_DAILY', '400'))  # 每个访客每天上传照片上限
+
+
+def oss_creds():
+    """优先用函数计算注入的临时凭证（绑定了角色时），否则用环境变量里的 AccessKey。"""
+    ak = os.environ.get('ALIBABA_CLOUD_ACCESS_KEY_ID') or os.environ.get('ZHIYU_OSS_AK_ID', '')
+    sk = os.environ.get('ALIBABA_CLOUD_ACCESS_KEY_SECRET') or os.environ.get('ZHIYU_OSS_AK_SECRET', '')
+    tok = os.environ.get('ALIBABA_CLOUD_SECURITY_TOKEN', '') if os.environ.get('ALIBABA_CLOUD_ACCESS_KEY_ID') else ''
+    return ak, sk, tok
+
+
+def sync_ready():
+    if OSS_BUCKET:
+        ak, sk, _ = oss_creds()
+        return bool(ak and sk)
+    return not PUBLIC
+
+
+def oss(method, key, data=None, ctype=''):
+    ak, sk, tok = oss_creds()
+    date = formatdate(usegmt=True)
+    hdrs = {'Date': date}
+    oss_h = ''
+    if tok:
+        hdrs['x-oss-security-token'] = tok
+        oss_h = f'x-oss-security-token:{tok}\n'
+    if ctype: hdrs['Content-Type'] = ctype
+    sign = f'{method}\n\n{ctype}\n{date}\n{oss_h}/{OSS_BUCKET}/{key}'
+    sig = base64.b64encode(hmac.new(sk.encode(), sign.encode(), hashlib.sha1).digest()).decode()
+    hdrs['Authorization'] = f'OSS {ak}:{sig}'
+    req = urllib.request.Request(f'https://{OSS_BUCKET}.{OSS_ENDPOINT}/{key}', data=data, method=method, headers=hdrs)
+    try:
+        with urllib.request.urlopen(req, timeout=30, context=CTX) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        if e.code == 404: return None
+        raise
+
+
+def store_get(key):
+    if OSS_BUCKET: return oss('GET', key)
+    f = os.path.join(SYNC_DIR, key)
+    return open(f, 'rb').read() if os.path.exists(f) else None
+
+
+def store_put(key, data, ctype):
+    if OSS_BUCKET: return oss('PUT', key, data, ctype)
+    f = os.path.join(SYNC_DIR, key)
+    os.makedirs(os.path.dirname(f), exist_ok=True)
+    with open(f + '.tmp', 'wb') as fh: fh.write(data)
+    os.replace(f + '.tmp', f)
+
+
+def space(sid):
+    return 'sync/' + hashlib.sha256(('zhiyu/' + sid).encode()).hexdigest()[:40]
+
+
+class Counter:
+    def __init__(self, limit):
+        self.limit, self.day, self.n, self.lock = limit, '', {}, threading.Lock()
+
+    def take(self, ip):
+        with self.lock:
+            d = time.strftime('%Y-%m-%d', time.gmtime(time.time() + 8 * 3600))
+            if d != self.day: self.day, self.n = d, {}
+            if self.n.get(ip, 0) >= self.limit: return False
+            self.n[ip] = self.n.get(ip, 0) + 1
+            return True
+
+
+SYNC_COUNT, PHOTO_COUNT = Counter(SYNC_PER_IP), Counter(PHOTO_PER_IP)
+
+
+def handle_sync(h, path, body):
+    """返回 (状态码, dict) 或 (200, bytes) —— 照片直接回原始字节。"""
+    sid = str(body.get('sid') or '')
+    if not SID_RE.match(sid): return 400, {'message': '同步码不对'}
+    if not sync_ready(): return 503, {'message': '同步服务还没开通'}
+    ip = h.client_ip()
+    up = path == '/api/sync/photo/put'
+    if not (PHOTO_COUNT if up else SYNC_COUNT).take(ip): return 429, {'message': '今天同步次数太多了，明天再试'}
+    base = space(sid)
+    try:
+        if path == '/api/sync/get':
+            raw = store_get(base + '/state.json')
+            return 200, {'state': json.loads(raw) if raw else None}
+        if path == '/api/sync/put':
+            st = body.get('state')
+            if not isinstance(st, dict): return 400, {'message': '没有收到记录'}
+            raw = json.dumps(st, ensure_ascii=False, separators=(',', ':')).encode()
+            if len(raw) > STATE_MAX: return 413, {'message': '记录太大了'}
+            store_put(base + '/state.json', raw, 'application/json')
+            return 200, {'ok': True}
+        key = str(body.get('key') or '')
+        if not PKEY_RE.match(key): return 400, {'message': '照片编号不对'}
+        okey = base + '/p/' + key.replace(':', '_') + '.jpg'
+        if up:
+            try: data = base64.b64decode(str(body.get('image') or '').split(',')[-1], validate=True)
+            except Exception: return 400, {'message': '照片格式不对'}
+            if not data[:3] == b'\xff\xd8\xff' or len(data) > PHOTO_MAX: return 400, {'message': '只收 4MB 以内的 JPEG'}
+            store_put(okey, data, 'image/jpeg')
+            return 200, {'ok': True}
+        if path == '/api/sync/photo/get':
+            data = store_get(okey)
+            return (200, data) if data else (404, {'message': '云端没有这张照片'})
+    except Exception as e:
+        print('sync error', type(e).__name__, str(e)[:200], flush=True)
+        return 502, {'message': '同步服务暂时连不上'}
+    return 404, {'message': 'not found'}
+
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *a, **kw):
         super().__init__(*a, directory=ROOT, **kw)
@@ -290,7 +420,7 @@ class Handler(SimpleHTTPRequestHandler):
         if self.path.startswith('/api/status'):
             return self.send_json(200, {'configured': bool(api_key()), 'model': MODEL, 'public': PUBLIC,
                                         'from_env': bool(os.environ.get('DEEPSEEK_API_KEY')),
-                                        'remaining': QUOTA.remaining(self.client_ip()), 'per_ip': PER_IP})
+                                        'remaining': QUOTA.remaining(self.client_ip()), 'per_ip': PER_IP, 'sync': sync_ready()})
         if PUBLIC or self.path.startswith('/config.local') or self.path.startswith('/_build') or self.path.endswith('.py'):
             return self.send_error(404)
         return super().do_GET()
@@ -303,6 +433,15 @@ class Handler(SimpleHTTPRequestHandler):
             body = json.loads(self.rfile.read(n) or b'{}')
         except Exception:
             return self.send_json(400, {'message': '请求格式不对'})
+        if self.path.startswith('/api/sync/'):
+            code, obj = handle_sync(self, self.path, body)
+            if isinstance(obj, bytes):
+                self.send_response(200)
+                self.send_header('Content-Type', 'image/jpeg')
+                self.send_header('Content-Length', str(len(obj)))
+                self.end_headers()
+                return self.wfile.write(obj)
+            return self.send_json(code, obj)
         if self.path == '/api/config':
             if PUBLIC:
                 return self.send_json(403, {'message': '公开版不能在网页上修改 Key'})

@@ -5,8 +5,8 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(HERE, 'master.tsv')) if l.strip()]
 cats = sys.argv[1:]
-if cats[:1] == ['new']:   # python3 contact.py new → 只看 master_add.tsv 里的新增植物
-    rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(HERE, 'master_add.tsv')) if l.strip()]
+if cats[:1] in (['new'], ['new3']):   # contact.py new / new3 → 只看 master_add.tsv / master_add3.tsv 里的新增植物
+    rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(HERE, 'master_add3.tsv' if cats[0] == 'new3' else 'master_add.tsv')) if l.strip()]
     cats = []
 ids = [r[1] for r in rows if not cats or r[0] in cats]
 W, H, COLS = 220, 260, 8

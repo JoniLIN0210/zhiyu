@@ -1,0 +1,641 @@
+[
+ {
+  "id": "mazus",
+  "cn": "通泉草",
+  "latin": "Mazus pumilus",
+  "family": "通泉草科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [],
+  "wiki_en": "Mazus pumilus",
+  "origin": "南亚、东亚至东南亚",
+  "season": {
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的花只有指甲盖大，下唇上点着几块黄斑。我不挑地方，砖缝里也能开。",
+  "facts": [
+   "\"通泉\"这个名字的来历没有定论。一种说法是：它爱长在潮湿的草地和沟渠边，而潮湿往往意味着附近有泉水。种加词 pumilus 的意思是\"矮小的\"。",
+   "它的科换过好几次：老的分类放在玄参科，后来归入透骨草科，2011 年起和几个近亲独立成了通泉草科（Mazaceae）。",
+   "在北美它是入侵植物，英文叫 Japanese mazus。它不怕打扰，农田、荒地、人行道的砖缝里都能长，整个生长季都在开花。"
+  ],
+  "kin": {
+   "text": "通泉草科，这个科只有几个属；和车前科的阿拉伯婆婆纳、车前同属唇形目",
+   "ids": [
+    "speedwell",
+    "plantain"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mazus_pumilus",
+   "https://en.wikipedia.org/wiki/Mazaceae",
+   "https://zh.wikipedia.org/wiki/通泉草",
+   "https://shflora.ibiodiversity.net/Pages/Mazus_pumilus.html",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:805568-1"
+  ]
+ },
+ {
+  "id": "trigonotis",
+  "cn": "附地菜",
+  "latin": "Trigonotis peduncularis",
+  "family": "紫草科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [
+   "地胡椒"
+  ],
+  "wiki_en": "Trigonotis",
+  "origin": "欧洲东部至亚洲温带",
+  "season": {
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的花只有两毫米宽，淡蓝色，中心一圈小白环。你得蹲下来，才看得清我。",
+  "facts": [
+   "花序刚长出来时，顶端卷成一团，开花后慢慢伸直。最后花序能占全株高度的一半到五分之四，小花沿着花序一路开上去。",
+   "花冠直径只有 1.5 到 2.5 毫米，淡蓝色或粉色，喉部有 5 个白色或带黄色的小附属物，围成中心那一圈。",
+   "它不挑海拔，从海拔 230 米的平原到 4500 米的高原都有分布。它还有个别名叫\"地胡椒\"。"
+  ],
+  "kin": {
+   "text": "紫草科附地菜属，和花园里的勿忘我同科",
+   "ids": []
+  },
+  "poem": null,
+  "sources": [
+   "https://shflora.ibiodiversity.net/Pages/Trigonotis_peduncularis.html",
+   "https://zh.wikipedia.org/wiki/附地菜",
+   "https://en.wikipedia.org/wiki/Trigonotis",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:121356-1"
+  ]
+ },
+ {
+  "id": "hemistepta",
+  "cn": "泥胡菜",
+  "latin": "Saussurea lyrata",
+  "family": "菊科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [
+   "猪兜菜",
+   "Hemisteptia lyrata（旧学名）"
+  ],
+  "wiki_en": "Saussurea",
+  "origin": "喜马拉雅至日本、中南半岛，澳大利亚东部",
+  "season": {
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我开紫花，长得像蓟，但叶子上没有刺。把我的叶子翻过来，背面是白的。",
+  "facts": [
+   "POWO 和 WFO 的最新处理是把泥胡菜属并入风毛菊属，所以它的学名改成了 Saussurea lyrata。高山上那些叫\"雪莲\"的植物也在风毛菊属。国内资料仍多用旧名 Hemisteptia lyrata。",
+   "认它可以看总苞：球形的总苞外有好几层苞片，苞片背面顶端下方长着一个紫红色的鸡冠状附片。",
+   "它的基生叶贴地排成莲座状，呈提琴状羽状分裂，顶端的裂片最大。叶背被白色蛛丝状毛，所以翻过来是白的。"
+  ],
+  "kin": {
+   "text": "菊科，和刺儿菜同属菜蓟族；现在被并入风毛菊属，和雪莲同属",
+   "ids": [
+    "cirsium",
+    "sowthistle",
+    "youngia",
+    "dandelion"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:242423-1",
+   "https://en.wikipedia.org/wiki/Saussurea",
+   "https://shflora.ibiodiversity.net/Pages/Hemisteptia_lyrata.html",
+   "https://zh.wikipedia.org/wiki/泥胡菜"
+  ]
+ },
+ {
+  "id": "sowthistle",
+  "cn": "苦苣菜",
+  "latin": "Sonchus oleraceus",
+  "family": "菊科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [
+   "苦菜",
+   "滇苦荬菜"
+  ],
+  "wiki_en": "Sonchus oleraceus",
+  "origin": "欧洲和西亚",
+  "season": {
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "掐断我的茎，会流出白色的乳汁。我的茎是空心的，能长到一米多高。",
+  "facts": [
+   "中文常说的\"苦菜\"就包括它。嫩叶苦味轻，可以生吃；老叶蒸一下能去掉苦味。路边的植株可能沾了尘土和农药，别随手采。",
+   "英文名 sow thistle 的意思是\"母猪蓟\"，因为猪爱吃它；在新西兰它叫 puha，这个名字来自毛利语。",
+   "这么常见的路边野菜，其实原产欧洲和西亚，《上海数字植物志》把它列为外来种。在澳大利亚，它是农田里很难对付的入侵杂草。"
+  ],
+  "kin": {
+   "text": "菊科菊苣族，和蒲公英、黄鹌菜同族",
+   "ids": [
+    "dandelion",
+    "youngia",
+    "hemistepta"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sonchus_oleraceus",
+   "https://zh.wikipedia.org/wiki/苦菜",
+   "https://shflora.ibiodiversity.net/Pages/Sonchus_oleraceus.html"
+  ]
+ },
+ {
+  "id": "kalimeris",
+  "cn": "马兰",
+  "latin": "Aster indicus",
+  "family": "菊科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [
+   "马兰头",
+   "鸡儿肠",
+   "田边菊",
+   "红梗菜"
+  ],
+  "wiki_en": "Kalimeris indica",
+  "origin": "东亚至喜马拉雅、中南半岛",
+  "season": {
+   "months": [
+    7,
+    8,
+    9
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "春天你们掐我的嫩头去拌香干，到了夏秋我开出淡紫色的小菊花，倒没什么人认得了。",
+  "facts": [
+   "江南人春天吃的\"马兰头\"，就是它的嫩茎叶，常用来清炒或凉拌香干。它和枸杞头、菊花脑一起被称为\"南京三宝\"。",
+   "它以前的学名是 Kalimeris indica，放在马兰属；现在被并回紫菀属，学名是 Aster indicus。",
+   "它除了靠种子繁殖，还会长出地下的匍匐茎，蔓延成一片。它已经被带到了美国加州和夏威夷。"
+  ],
+  "kin": {
+   "text": "菊科紫菀族，和一年蓬、加拿大一枝黄花同族，和野菊同科",
+   "ids": [
+    "fleabane",
+    "goldenrod",
+    "wildchrys"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kalimeris_indica",
+   "https://zh.wikipedia.org/wiki/马兰_(植物)",
+   "https://shflora.ibiodiversity.net/Pages/Aster_indicus.html",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:181477-1"
+  ]
+ },
+ {
+  "id": "fouroclock",
+  "cn": "紫茉莉",
+  "latin": "Mirabilis jalapa",
+  "family": "紫茉莉科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [
+   "地雷花",
+   "胭脂花",
+   "晚饭花",
+   "洗澡花"
+  ],
+  "wiki_en": "Mirabilis jalapa",
+  "origin": "热带美洲（墨西哥至秘鲁）",
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "傍晚你们做饭的时候我才开花，第二天上午就合上了。我的种子又黑又皱，像一颗颗小地雷。",
+  "facts": [
+   "它傍晚才开，英文名 four o'clock 说的就是下午四点到八点前后的开花时间。花开一整夜，香气浓，到早上就合上。各地叫它\"晚饭花\"\"煮饭花\"\"洗澡花\"，也是因为这个。",
+   "同一株上常同时开出黄、红、粉、白等不同颜色的花，有的一朵花上还带着条纹或斑块。看起来像花瓣的部分，其实是有颜色的花萼。",
+   "它原产热带美洲，据信阿兹特克人就种它，1525 年传到欧洲。种加词 jalapa 一般认为指墨西哥的哈拉帕（Xalapa），墨西哥辣椒 jalapeño 的名字也来自这座城市。"
+  ],
+  "kin": {
+   "text": "紫茉莉科，和三角梅同科",
+   "ids": [
+    "bougainvillea"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mirabilis_jalapa",
+   "https://zh.wikipedia.org/wiki/紫茉莉",
+   "https://shflora.ibiodiversity.net/Pages/Mirabilis_jalapa.html"
+  ]
+ },
+ {
+  "id": "wildcarrot",
+  "cn": "野胡萝卜",
+  "latin": "Daucus carota",
+  "family": "伞形科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [
+   "鹤虱草",
+   "安妮女王的蕾丝"
+  ],
+  "wiki_en": "Daucus carota",
+  "origin": "欧亚大陆和北非的温带地区",
+  "season": {
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我开一大盘白色小花，正中间常点着一朵深紫色的。结籽时，花盘会向内卷成一个鸟窝。",
+  "facts": [
+   "白色复伞形花序正中常有一朵深红到紫色的小花。达尔文猜它是退化留下的；葡萄牙的一项研究发现，这朵深色小花像一只小甲虫，能吸引更多小圆皮蠹来访。",
+   "家里种的胡萝卜就是从它驯化来的，两者是同一个种。野生的根是白色的，又细又苦，中间木质化。",
+   "它和剧毒的毒参长得很像。分辨方法：野胡萝卜的茎和叶上有细毛，茎上没有紫斑，根有胡萝卜味；毒参的茎光滑、带紫色斑点，揉碎的叶子有一股鼠尿味。不认识的伞形科植物千万别采来吃。"
+  ],
+  "kin": {
+   "text": "伞形科胡萝卜属，和欧芹、芫荽、水芹同科",
+   "ids": [
+    "parsley",
+    "coriander",
+    "celery"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daucus_carota",
+   "https://shflora.ibiodiversity.net/Pages/Daucus_carota.html",
+   "https://zh.wikipedia.org/wiki/野胡萝卜"
+  ]
+ },
+ {
+  "id": "cirsium",
+  "cn": "刺儿菜",
+  "latin": "Cirsium arvense var. integrifolium",
+  "family": "菊科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [
+   "小蓟"
+  ],
+  "wiki_en": "Cirsium arvense",
+  "origin": "欧亚大陆",
+  "season": {
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的叶子边缘长着刺，粉紫色的花头像一把小刷子。把我地上的部分割掉，过些天根上又冒出新苗来。",
+  "facts": [
+   "和蓟属的大多数种类不同，它是雌雄异株：有的植株主要开雄花，有的只开雌花。雌雄植株离得近，结的种子才多。",
+   "它靠粗壮的水平根扩张，根上会长出不定芽。地上部分被割掉后，根和地下茎上的芽反而会冒出新苗，所以很难除干净。",
+   "这个种（丝路蓟）的英文俗名叫 Canada thistle，其实它原产欧亚大陆，并非来自加拿大。中药里把刺儿菜的地上部分叫\"小蓟\"。"
+  ],
+  "kin": {
+   "text": "菊科蓟属，是丝路蓟的变种；和泥胡菜同属菜蓟族",
+   "ids": [
+    "hemistepta",
+    "sowthistle",
+    "wildchrys"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cirsium_arvense",
+   "https://zh.wikipedia.org/wiki/刺儿菜",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77181736-1",
+   "https://www.iplant.cn/info/Cirsium%20arvense%20var.%20integrifolium"
+  ]
+ },
+ {
+  "id": "youngia",
+  "cn": "黄鹌菜",
+  "latin": "Youngia japonica",
+  "family": "菊科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [],
+  "wiki_en": "Youngia japonica",
+  "origin": "东亚",
+  "season": {
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我在墙角只长十几厘米也照样开花，换到肥地能蹿到一米多。一朵小黄花其实是十几朵舌状小花凑成的。",
+  "facts": [
+   "它原产东亚，现在几乎遍布全世界，是草坪、路边和农田里的常见杂草。在美国东南部扩散很快，还会侵入自然植被。",
+   "它的高矮很看环境，同一个种从 10 厘米到 150 厘米都有。",
+   "它的每个头状花序只有 10 到 20 朵黄色的舌状小花。瘦果顶端带着糙毛状的冠毛，靠风传播。"
+  ],
+  "kin": {
+   "text": "菊科菊苣族，和蒲公英、苦苣菜同族",
+   "ids": [
+    "dandelion",
+    "sowthistle"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Youngia_japonica",
+   "https://shflora.ibiodiversity.net/Pages/Youngia_japonica.html",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1124129-2"
+  ]
+ },
+ {
+  "id": "causonis",
+  "cn": "乌蔹莓",
+  "latin": "Causonis japonica",
+  "family": "葡萄科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [
+   "虎葛",
+   "母猪藤"
+  ],
+  "wiki_en": "Causonis japonica",
+  "origin": "亚洲热带和亚热带至澳大利亚",
+  "season": {
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "type": "果期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的一片叶子分成五片小叶，像一只鸟爪。秋天我结一串串小黑果，样子像迷你葡萄。",
+  "facts": [
+   "它的叶子是鸟足状复叶，5 片小叶里中间那片最大。它和葡萄、爬山虎同科，常被认成五叶地锦。区别是五叶地锦的小叶都没有小叶柄。",
+   "它被带到美国南部各州后，有了个外号叫 bushkiller（灌木杀手）。它会爬满树冠挡住阳光，留在土里的根状茎还能重新长出来，所以连拿去堆肥都不推荐。",
+   "1784 年，通贝里用长崎附近采到的标本把它命名为 Vitis japonica，之后它被挪到过白粉藤属、乌蔹莓属（Cayratia）等。现在通用的是 1838 年拉菲内斯克给的 Causonis japonica。"
+  ],
+  "kin": {
+   "text": "葡萄科，和葡萄、爬山虎同科",
+   "ids": [
+    "grape",
+    "boston"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Causonis_japonica",
+   "https://zh.wikipedia.org/wiki/烏蘞莓",
+   "https://shflora.ibiodiversity.net/Pages/Cayratia_japonica.html",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60470155-2"
+  ]
+ },
+ {
+  "id": "calystegia",
+  "cn": "打碗花",
+  "latin": "Convolvulus wallichianus",
+  "family": "旋花科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [
+   "小旋花",
+   "面根藤",
+   "Calystegia hederacea（旧学名）"
+  ],
+  "wiki_en": "Calystegia",
+  "origin": "埃塞俄比亚、阿富汗至日本",
+  "season": {
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的花像小喇叭，比牵牛小一号，是淡粉色的。花萼外面贴着两片大苞片，像给它戴了个托。",
+  "facts": [
+   "2025 年的一项分类研究把打碗花属并入旋花属，POWO 采用了这一处理，所以它的学名变成了 Convolvulus wallichianus。国内资料仍多用 Calystegia hederacea。",
+   "打碗花属的名字 Calystegia 来自希腊语的\"杯\"和\"覆盖\"，说的是花萼外面紧贴着两枚大苞片。认打碗花，就看花下那两片宽卵形的苞片。",
+   "它有细长的白色根状茎，富含淀粉，过去被用来酿酒、熬饴糖。"
+  ],
+  "kin": {
+   "text": "旋花科，和牵牛、蕹菜、菟丝子同科",
+   "ids": [
+    "morningglory",
+    "waterspinach",
+    "dodder"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:267216-1",
+   "https://en.wikipedia.org/wiki/Calystegia",
+   "https://zh.wikipedia.org/wiki/打碗花",
+   "https://shflora.ibiodiversity.net/Pages/Calystegia_hederacea.html"
+  ]
+ },
+ {
+  "id": "whiteclover",
+  "cn": "白车轴草",
+  "latin": "Trifolium repens",
+  "family": "豆科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [
+   "三叶草",
+   "白三叶",
+   "白花三叶草"
+  ],
+  "wiki_en": "Trifolium repens",
+  "origin": "欧洲、北非和西亚",
+  "season": {
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的茎贴着地面爬，走到哪儿就在哪儿扎根。四片叶子的我也有，只是少见。",
+  "facts": [
+   "一个叫\"全球城市进化项目\"的研究，由 26 个国家的科学家参与，检测了 160 座城市的 11 万多株白车轴草。结果发现，离市中心越远，能产生氰化物的植株往往越多。",
+   "属名 Trifolium 是\"三片叶子\"，种加词 repens 是\"匍匐\"。它的匍匐茎一年能长 18 厘米，节上生根，所以总是连成一片。",
+   "根瘤里的共生菌能固氮，在温带牧场上每公顷每年通常能固定 110 到 170 千克氮，所以常和牧草混播，用来代替化肥。"
+  ],
+  "kin": {
+   "text": "豆科车轴草属，和紫云英、救荒野豌豆同科",
+   "ids": [
+    "milkvetch",
+    "vetch",
+    "mimosa"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trifolium_repens",
+   "https://zh.wikipedia.org/wiki/白三葉草",
+   "https://shflora.ibiodiversity.net/Pages/Trifolium_repens.html"
+  ]
+ },
+ {
+  "id": "milkvetch",
+  "cn": "紫云英",
+  "latin": "Astragalus sinicus",
+  "family": "豆科",
+  "cat": "wild",
+  "rarity": "uncommon",
+  "alias": [
+   "红花草",
+   "草子"
+  ],
+  "wiki_en": "Astragalus sinicus",
+  "origin": "中国",
+  "season": {
+   "months": [
+    4,
+    5
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的花五到十朵围成一圈，像一把小伞。开完花，我就被翻进泥里给庄稼当肥料。",
+  "facts": [
+   "在长江以南，它常被大面积种作绿肥：开花后连同茎叶一起翻进土里，腐烂后就成了肥料。",
+   "它也是重要的蜜源植物，能产出单一花种的紫云英蜜。",
+   "种加词 sinicus 意为\"中国的\"。它和中药黄芪同属黄芪属，但入药的黄芪是另一个种（Astragalus mongholicus），两者不能混为一谈。日本叫它 renge。"
+  ],
+  "kin": {
+   "text": "豆科黄芪属，和白车轴草、救荒野豌豆、紫藤同科",
+   "ids": [
+    "whiteclover",
+    "vetch",
+    "wisteria"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astragalus_sinicus",
+   "https://zh.wikipedia.org/wiki/紫云英",
+   "https://shflora.ibiodiversity.net/Pages/Astragalus_sinicus.html",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:479842-1"
+  ]
+ },
+ {
+  "id": "cudweed",
+  "cn": "鼠曲草",
+  "latin": "Pseudognaphalium affine",
+  "family": "菊科",
+  "cat": "wild",
+  "rarity": "common",
+  "alias": [
+   "鼠麴草",
+   "清明菜",
+   "佛耳草",
+   "拟鼠麴草"
+  ],
+  "wiki_en": "Pseudognaphalium affine",
+  "origin": "高加索至东亚、马来西亚",
+  "season": {
+   "months": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我全身披着一层灰白的绵毛，摸起来软乎乎的。清明前后，常有人蹲下来掐我的嫩苗。",
+  "facts": [
+   "李时珍在《本草纲目》里解释过它的名字：\"麴\"是说它的花黄得像酒麴，又能和进米粉里吃；\"鼠耳\"是说它的叶子形状和白色绒毛像老鼠耳朵。",
+   "在中国大陆和台湾，人们在清明节前后用它和米粉做草仔粿一类的点心，所以江浙、潮汕一带又叫它\"清明菜\"。",
+   "在日本它叫\"母子草\"，旧称\"御形\"，是正月初七吃七草粥时用的\"春七草\"之一。"
+  ],
+  "kin": {
+   "text": "菊科，和艾、蒲公英、野菊同科；艾也常被做成清明的米粉点心",
+   "ids": [
+    "mugwort",
+    "dandelion",
+    "wildchrys"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://zh.wikipedia.org/wiki/鼠麴草",
+   "https://en.wikipedia.org/wiki/Pseudognaphalium_affine",
+   "https://shflora.ibiodiversity.net/Pages/Pseudognaphalium_affine.html",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:962992-1",
+   "https://www.iplant.cn/info/Pseudognaphalium%20affine"
+  ]
+ }
+]

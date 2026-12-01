@@ -1,0 +1,684 @@
+[
+ {
+  "id": "hyacinthus",
+  "cn": "风信子",
+  "latin": "Hyacinthus orientalis",
+  "family": "天门冬科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [],
+  "wiki_en": "Hyacinthus orientalis",
+  "origin": "土耳其南部经叙利亚、黎巴嫩至以色列北部",
+  "season": {
+   "months": [
+    3,
+    4
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 2,
+   "diff": 1,
+   "every": 4,
+   "tip": "水培时球根底部别泡进水里，只让根须碰到水，否则容易烂球。开花后放在凉爽明亮的地方，花期更长。ASPCA 把它列为对猫和狗有毒，鳞茎是毒性最强的部分。"
+  },
+  "persona": "我的一根花茎上能挤满几十朵花，香味很冲，放在屋里一进门就能闻到。",
+  "facts": [
+   "学名来自希腊神话里的美少年雅辛托斯（Hyacinthus）：传说西风神出于嫉妒害死了他，他的血泊里长出了这种花。不过古希腊植物学家泰奥弗拉斯托斯记载的 hyakinthos，一般认为并不是今天的风信子。",
+   "野生风信子一根花茎只开 2 到 50 朵花；园艺品种被选育得更密，常有 40 到 100 朵以上。已命名的品种超过 2000 个。",
+   "它的黑色种子上带着一小块白色的油质体。蚂蚁会把种子搬回巢里吃掉这块“点心”，种子就留在蚁巢里发芽，这叫蚁播。"
+  ],
+  "kin": {
+   "text": "天门冬科，和文竹、吊兰、龙舌兰同科",
+   "ids": [
+    "asparagusfern",
+    "spider",
+    "agave"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hyacinthus_orientalis",
+   "https://zh.wikipedia.org/wiki/%E9%A3%8E%E4%BF%A1%E5%AD%90",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hyacinth"
+  ]
+ },
+ {
+  "id": "clivia",
+  "cn": "君子兰",
+  "latin": "Clivia miniata",
+  "family": "石蒜科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "大花君子兰",
+   "达木兰"
+  ],
+  "wiki_en": "Clivia miniata",
+  "origin": "南非东开普、夸祖鲁-纳塔尔、姆普马兰加及斯威士兰的林地",
+  "season": {
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 2,
+   "diff": 2,
+   "every": 7,
+   "tip": "喜欢半阴，夏天别让太阳直晒；肉质根怕积水，盆土干了一半再浇透。全株含石蒜碱等生物碱，ASPCA 列为对猫狗有毒，地下部分毒性最强。"
+  },
+  "persona": "名字里有个“兰”，可我是石蒜科的，和兰花不沾边，倒是和水仙一家。",
+  "facts": [
+   "属名 Clivia 纪念英国诺森伯兰公爵夫人夏洛特·克莱夫，她最早在英格兰把它种开了花，并提供了定名用的标本。种名 miniata 意为“朱红色的”，指它的花色。",
+   "君子兰是长春市的市花。它 1932 年从日本传入长春，起初只种在伪满宫廷里，1945 年后才流入民间。",
+   "20 世纪 80 年代初，长春掀起君子兰热，名贵品种一盆曾炒到几十万元。后来当地规定公职人员不得参与买卖，泡沫破裂，价格才回落。"
+  ],
+  "kin": {
+   "text": "石蒜科，和水仙、朱顶红、石蒜同科",
+   "ids": [
+    "narcissus",
+    "amaryllis",
+    "lycoris"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clivia_miniata",
+   "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%AD%90%E5%85%B0",
+   "https://www.iplant.cn/info/Clivia%20miniata",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/clivia-lily"
+  ]
+ },
+ {
+  "id": "cyclamen",
+  "cn": "仙客来",
+  "latin": "Cyclamen persicum",
+  "family": "报春花科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "兔耳花",
+   "兔子花",
+   "一品冠"
+  ],
+  "wiki_en": "Cyclamen persicum",
+  "origin": "土耳其中南部至黎凡特，北非也有分布",
+  "season": {
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 2,
+   "diff": 2,
+   "every": 4,
+   "tip": "喜欢凉爽，12 到 20℃ 长得最好，夏天怕热，会进入休眠。浇水沿着盆边浇，别浇到球茎顶上，容易烂。ASPCA 列为对猫狗有毒，块茎毒性最强。"
+  },
+  "persona": "我的花瓣全都往上反卷，像兔子竖起的耳朵，所以有人叫我兔耳花。",
+  "facts": [
+   "“仙客来”是属名 Cyclamen 的音译。种名 persicum 意思是“波斯的”，可它原产地中海东部，并不来自波斯，是命名时的误会。",
+   "英语、法语、意大利语里，它的俗名都和猪有关，英语叫 sowbread（母猪面包）。它的块茎有毒，过去巴勒斯坦地区的贝都因人把块茎磨碎拌上石灰撒进水里，把鱼毒晕再捞起来。",
+   "原产地夏天又热又干，它的地上部分会枯死，只靠浅埋在土里的块茎熬过旱季，天凉了再长叶开花。家里的仙客来入夏后“趴下”，常常就是在休眠。"
+  ],
+  "kin": {
+   "text": "报春花科，和各种报春花同科",
+   "ids": []
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cyclamen_persicum",
+   "https://zh.wikipedia.org/wiki/%E4%BB%99%E5%AE%A2%E6%9D%A5",
+   "https://www.iplant.cn/info/Cyclamen%20persicum",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cyclamen"
+  ]
+ },
+ {
+  "id": "geranium",
+  "cn": "天竺葵",
+  "latin": "Pelargonium × hybridum",
+  "family": "牻牛儿苗科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "石腊红",
+   "洋葵",
+   "入腊红"
+  ],
+  "wiki_en": "Pelargonium × hortorum",
+  "origin": "园艺杂交种，亲本原产南非",
+  "season": {
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 1,
+   "every": 5,
+   "tip": "要多晒太阳，盆土干了再浇透，宁干勿湿；别往叶子上喷水，容易烂根。ASPCA 列为对猫狗有毒，误食可能呕吐、精神差，还可能引起皮炎。"
+  },
+  "persona": "我叶子上有一圈暗红色的马蹄形纹，一碰还有股冲鼻子的怪味，不是人人都喜欢。",
+  "facts": [
+   "家里说的“天竺葵”属于天竺葵属（Pelargonium），并不是老鹳草属（Geranium）。林奈当年把两者都放在 Geranium 里，1789 年才由 L'Héritier 分开，英语至今仍习惯叫它 geranium。",
+   "属名 Pelargonium 来自希腊语的“鹳”，因为它的果实像鹳的长嘴；老鹳草属的 Geranium 则来自希腊语的“鹤”。",
+   "常见的盆栽天竺葵是南非两种野生天竺葵 P. zonale 和 P. inquinans 的杂交后代。P. zonale 1689 年在南非西开普采到后送往欧洲，叶面上那圈深色环纹就来自它。"
+  ],
+  "kin": {
+   "text": "牻牛儿苗科，和野地里的老鹳草同科不同属",
+   "ids": []
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pelargonium_%C3%97_hortorum",
+   "https://en.wikipedia.org/wiki/Pelargonium",
+   "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%AB%BA%E8%91%B5%E5%B1%9E",
+   "https://www.iplant.cn/info/Pelargonium%20hortorum",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium"
+  ]
+ },
+ {
+  "id": "periwinkle",
+  "cn": "长春花",
+  "latin": "Catharanthus roseus",
+  "family": "夹竹桃科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "日日春",
+   "日日草",
+   "日日新",
+   "四时春"
+  ],
+  "wiki_en": "Catharanthus roseus",
+  "origin": "马达加斯加",
+  "season": {
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 1,
+   "every": 4,
+   "tip": "喜阳、耐热、耐旱，怕积水也怕冷，盆土干了再浇。全株有毒，ASPCA 列为对猫狗有毒，含长春花生物碱。"
+  },
+  "persona": "我几乎天天都在开花，所以叫“日日春”。别看我好养，抗癌药就是从我身上提出来的。",
+  "facts": [
+   "化疗药长春碱和长春新碱最早就是从它体内分离出来的。20 世纪 50 年代，研究者本想从它身上找降血糖的药，结果意外发现了抗癌活性。",
+   "它是马达加斯加特有种。当地人很早就知道它有毒，据说曾用作“神判”的毒药，所以马达加斯加语里有个名字叫 vonenina，意思是“悔恨之花”。",
+   "在热带它几乎全年开花，所以中文叫日日春、日日新。它适应力太强，在澳大利亚西澳州等地被列为有害杂草。"
+  ],
+  "kin": {
+   "text": "夹竹桃科，和夹竹桃、鸡蛋花、沙漠玫瑰同科",
+   "ids": [
+    "oleander",
+    "frangipani",
+    "adenium"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Catharanthus_roseus",
+   "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%98%A5%E8%8A%B1",
+   "https://www.iplant.cn/info/Catharanthus%20roseus",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/periwinkle"
+  ]
+ },
+ {
+  "id": "poinsettia",
+  "cn": "一品红",
+  "latin": "Euphorbia pulcherrima",
+  "family": "大戟科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "圣诞红",
+   "圣诞花",
+   "猩猩木",
+   "老来娇"
+  ],
+  "wiki_en": "Poinsettia",
+  "origin": "墨西哥至危地马拉南部",
+  "season": {
+   "months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "type": "观赏期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 2,
+   "diff": 2,
+   "every": 4,
+   "tip": "喜欢明亮和温暖，怕冷风和积水，盆土表面干了再浇。想让苞叶变红，入秋后要保证每天 14 小时以上完全黑暗，连续六到八周。ASPCA 列为对猫狗有毒，但指出毒性被高估，多为口腔和肠胃刺激。"
+  },
+  "persona": "你们以为红的是我的花，其实那是叶子。真正的花在正中间，小小的，黄绿色。",
+  "facts": [
+   "红色部分是苞叶，不是花瓣。苞叶变色靠短日照，需要连续六到八周、每天至少 14 小时的黑暗，所以栽培时夜里哪怕有一点灯光，也可能让它红不起来。",
+   "英文名 poinsettia 来自美国首任驻墨西哥公使波因塞特，他在 19 世纪 20 年代把它送回自己在南卡罗来纳的温室。美国把他的忌日 12 月 12 日定为“一品红日”。",
+   "“一品红剧毒”是个流传很广的误会，源头是 1919 年一个没有根据的传闻。有人给大鼠喂到相当于 500 片叶子的剂量，也没测出致死量；美国毒物控制中心统计的两万多起接触案例里，没有一例死亡。"
+  ],
+  "kin": {
+   "text": "大戟科大戟属，和虎刺梅、光棍树同属；蓖麻、乌桕也在这个科",
+   "ids": [
+    "crownthorns",
+    "firestick",
+    "castor",
+    "tallow"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Poinsettia",
+   "https://zh.wikipedia.org/wiki/%E4%B8%80%E5%93%81%E7%BA%A2",
+   "https://www.iplant.cn/info/Euphorbia%20pulcherrima",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poinsettia"
+  ]
+ },
+ {
+  "id": "easterlily",
+  "cn": "麝香百合",
+  "latin": "Lilium longiflorum",
+  "family": "百合科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "铁炮百合",
+   "复活节百合"
+  ],
+  "wiki_en": "Lilium longiflorum",
+  "origin": "中国台湾、日本琉球群岛",
+  "season": {
+   "months": [
+    6,
+    7
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我是开白色大喇叭花的那种百合，香味很浓。家里有猫的话，最好别把我请进门。",
+  "facts": [
+   "英文叫 Easter lily（复活节百合）。在基督教里它象征耶稣复活，复活节期间许多教堂用它装饰圣坛。",
+   "二战前，美国的麝香百合种球大多从日本进口；珍珠港事件后来源中断，种球一下子变得非常值钱。如今北美几乎所有种球都产自加州西北部和俄勒冈西南部的沿海低地，尤其是加州的史密斯河镇。",
+   "它对猫毒性极强，会损伤肾小管，引起急性肾损伤，连舔掉沾在毛上的花粉都可能中毒。ASPCA 指出猫是已知唯一会受害的动物，对狗无毒。"
+  ],
+  "kin": {
+   "text": "百合科百合属，和郁金香同科",
+   "ids": [
+    "tulip"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lilium_longiflorum",
+   "https://www.iplant.cn/info/Lilium%20longiflorum",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/easter-lily"
+  ]
+ },
+ {
+  "id": "carnation",
+  "cn": "香石竹",
+  "latin": "Dianthus caryophyllus",
+  "family": "石竹科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "康乃馨",
+   "狮头石竹",
+   "麝香石竹",
+   "大花石竹"
+  ],
+  "wiki_en": "Dianthus caryophyllus",
+  "origin": "地中海地区",
+  "season": {
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的花瓣边缘像被剪刀剪过一样，闻起来有点丁香味，所以英语也叫我 clove pink。",
+  "facts": [
+   "1907 年，美国母亲节的发起人安娜·贾维斯选了白色康乃馨作母亲节的象征，因为那是她母亲最喜欢的花。后来演变成：母亲健在戴红色，母亲已故戴白色。",
+   "香石竹天生不能合成飞燕草素，靠传统育种得不到蓝花。1996 年前后，澳大利亚 Florigene 公司把矮牵牛和金鱼草的基因转进去，才培育出蓝紫色的“月之尘”（Moondust）。",
+   "1974 年葡萄牙推翻独裁的“新国家”政权时，人们用红色康乃馨作标志，这场变革因此被称为“康乃馨革命”。"
+  ],
+  "kin": {
+   "text": "石竹科石竹属，和满天星（圆锥石头花）、繁缕同科",
+   "ids": [
+    "babybreath",
+    "chickweed"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dianthus_caryophyllus",
+   "https://zh.wikipedia.org/wiki/%E9%A6%99%E7%9F%B3%E7%AB%B9",
+   "https://www.iplant.cn/info/Dianthus%20caryophyllus",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/carnation"
+  ]
+ },
+ {
+  "id": "babybreath",
+  "cn": "圆锥石头花",
+  "latin": "Gypsophila paniculata",
+  "family": "石竹科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "满天星",
+   "宿根满天星",
+   "锥花丝石竹"
+  ],
+  "wiki_en": "Gypsophila paniculata",
+  "origin": "欧洲中部和东部至西伯利亚、中亚，中国新疆也有野生",
+  "season": {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "花店里我总给别人当配角。一枝上开出一大片白色小花，像捧着一团碎雪。",
+  "facts": [
+   "属名 Gypsophila 意思是“喜欢石膏”，因为有些种类长在富含石膏的土壤上。英文名 baby's breath（婴儿的呼吸）一说形容它云雾般的小白花，也有人说是因为它的气味像婴儿吐奶。",
+   "它在中国也有野生。《中国植物志》记载它产于新疆阿尔泰山区和塔什库尔干，长在河滩、草地、固定沙丘和石质山坡上。",
+   "它在北美逃逸成了入侵植物，五大湖沿岸的沙丘受影响较重，加州把它列为有害杂草。秘鲁则大规模种植它，是当地鲜花出口的主力之一。"
+  ],
+  "kin": {
+   "text": "石竹科，和香石竹（康乃馨）、繁缕同科",
+   "ids": [
+    "carnation",
+    "chickweed"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gypsophila_paniculata",
+   "https://en.wikipedia.org/wiki/Gypsophila",
+   "https://zh.wikipedia.org/wiki/%E5%9C%86%E9%94%A5%E7%9F%B3%E5%A4%B4%E8%8A%B1",
+   "https://www.iplant.cn/info/Gypsophila%20paniculata"
+  ]
+ },
+ {
+  "id": "amaryllis",
+  "cn": "朱顶红",
+  "latin": "Hippeastrum hybrids",
+  "family": "石蒜科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "孤挺花",
+   "百枝莲",
+   "华胄兰",
+   "对红"
+  ],
+  "wiki_en": "Hippeastrum",
+  "origin": "园艺杂交种，原种产中南美洲，以巴西东部和安第斯山南段最多",
+  "season": {
+   "months": [
+    4,
+    5
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 1,
+   "every": 7,
+   "tip": "种球上部露出土面，盆只比种球大一圈；出叶抽箭前少浇水，浇多了容易烂球。花谢后剪掉花茎、留着叶子继续养球。ASPCA 列为对猫狗有毒，含石蒜碱。"
+  },
+  "persona": "我的花茎是空心的，一根能顶着好几朵碗口大的花，开起来像几只喇叭朝四面吹。",
+  "facts": [
+   "属名 Hippeastrum 是英国植物学家赫伯特在 1821 年起的，意思是“骑士之星”。为什么叫这个名字，至今没有定论。",
+   "花市上英文叫 amaryllis 的大花球根，其实都是朱顶红属。真正的 Amaryllis 属原产南非；两个属在学名上纠缠了一百多年，1987 年才最终定案。",
+   "朱顶红的杂交育种始于 1799 年：英格兰普雷斯科特的钟表匠阿瑟·约翰逊培育出第一个杂种 H. × johnsonii。他的温室后来毁于大火，好在他早把植株分给了利物浦植物园。"
+  ],
+  "kin": {
+   "text": "石蒜科，和君子兰、水仙、石蒜同科",
+   "ids": [
+    "clivia",
+    "narcissus",
+    "lycoris"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hippeastrum",
+   "https://zh.wikipedia.org/wiki/%E6%9C%B1%E9%A1%B6%E7%BA%A2",
+   "https://www.iplant.cn/info/Hippeastrum%20rutilum",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/amaryllis"
+  ]
+ },
+ {
+  "id": "cosmos",
+  "cn": "秋英",
+  "latin": "Cosmos bipinnatus",
+  "family": "菊科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "波斯菊",
+   "大波斯菊",
+   "格桑花",
+   "扫帚梅"
+  ],
+  "wiki_en": "Cosmos bipinnatus",
+  "origin": "墨西哥",
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的叶子细得像丝。一大片长在一起时，叶子彼此勾住，风大也能互相撑着不倒。",
+  "facts": [
+   "属名 Cosmos 由西班牙植物学家卡瓦尼列斯命名，来自希腊语 kosmos，有“秩序、装饰”的意思，英语的“宇宙”也来自这个词。18 世纪末，它最先种在马德里皇家植物园，再由卡瓦尼列斯引入欧洲各地。",
+   "它很容易逸为野生。《中国植物志》记载它在云南、四川西部有大面积归化，海拔可达 2700 米。",
+   "它是短日照植物，原种要到秋天才开粉色花；后来育出的早花品种 6 月就能开。"
+  ],
+  "kin": {
+   "text": "菊科，和鬼针草亲缘很近，曾有学者把它并入鬼针草属；向日葵、菊花也在这个科",
+   "ids": [
+    "bidens",
+    "sunflower",
+    "chrysanthemum"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cosmos_bipinnatus",
+   "https://zh.wikipedia.org/wiki/%E7%A7%8B%E8%8B%B1",
+   "https://www.iplant.cn/info/Cosmos%20bipinnatus"
+  ]
+ },
+ {
+  "id": "pansy",
+  "cn": "三色堇",
+  "latin": "Viola × wittrockiana",
+  "family": "堇菜科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "大花三色堇",
+   "蝴蝶花",
+   "人脸花"
+  ],
+  "wiki_en": "Pansy",
+  "origin": "园艺杂交种，亲本三色堇原产欧洲和西亚",
+  "season": {
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 2,
+   "diff": 1,
+   "every": 3,
+   "tip": "喜欢凉爽和充足阳光，适合秋冬到春天种在阳台；怕热，入夏就会衰败。勤剪残花能开得更久。ASPCA 认为三色堇对猫狗无毒，但任何植物吃多了都可能引起轻微肠胃不适。"
+  },
+  "persona": "我花瓣上的深色斑纹凑在一起像一张脸，有人看出人脸，有人看出猫脸。",
+  "facts": [
+   "英文 pansy 来自法语 pensée，意思是“思念”。15 世纪中叶这个名字进入英语，因为人们把它当作怀念的象征。",
+   "大花三色堇是 19 世纪初在英国育成的：贝内特小姐和甘比尔勋爵的园丁各自用野生三色堇等杂交。到 1833 年，已有 400 个命名品种。学名纪念瑞典植物学家维特罗克。",
+   "德语叫它 Stiefmütterchen（小继母）。大人一边摘花瓣一边讲故事：下面最大的那片是继母，两片大花瓣是她的亲女儿，两片小花瓣是受冷落的继女。"
+  ],
+  "kin": {
+   "text": "堇菜科堇菜属，和路边的紫花地丁同属",
+   "ids": [
+    "violet"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pansy",
+   "https://zh.wikipedia.org/wiki/%E4%B8%89%E8%89%B2%E5%A0%87",
+   "https://www.aspca.org/news/popular-fall-plants-which-ones-are-pet-friendly"
+  ]
+ },
+ {
+  "id": "balsam",
+  "cn": "凤仙花",
+  "latin": "Impatiens balsamina",
+  "family": "凤仙花科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "指甲花",
+   "急性子",
+   "金凤花",
+   "好女儿花"
+  ],
+  "wiki_en": "Impatiens balsamina",
+  "origin": "印度、缅甸",
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "别碰我熟透的果子，一碰就炸开，把种子弹出去老远。",
+  "facts": [
+   "李时珍说它的花“头翅尾足俱具，翘然如凤状”，所以叫凤仙。宋光宗的李皇后名讳里有“凤”字，宫里为了避讳，改叫它“好女儿花”。",
+   "果实熟透后一碰就裂开卷起，把种子弹出去，所以种子入药叫“急性子”。属名 Impatiens 在拉丁语里也是“没耐心”的意思。",
+   "民间把花和叶捣碎、加明矾包在指甲上染色，所以它又叫指甲花。这种颜色是半永久的，要等指甲长出去才会褪掉。"
+  ],
+  "kin": {
+   "text": "凤仙花科凤仙花属，花坛常见的非洲凤仙、新几内亚凤仙和它同属",
+   "ids": []
+  },
+  "poem": {
+   "line": "细看金凤小花丛，费尽司花染作工。",
+   "src": "杨万里《金凤花》"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Impatiens_balsamina",
+   "https://en.wikipedia.org/wiki/Impatiens",
+   "https://www.iplant.cn/info/Impatiens%20balsamina",
+   "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E5%8D%9A%E7%89%A9%E5%BD%99%E7%B7%A8/%E8%8D%89%E6%9C%A8%E5%85%B8/%E7%AC%AC122%E5%8D%B7",
+   "https://zh.wikisource.org/wiki/%E8%AA%A0%E9%BD%8B%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%94"
+  ]
+ },
+ {
+  "id": "celosia",
+  "cn": "鸡冠花",
+  "latin": "Celosia argentea",
+  "family": "苋科",
+  "cat": "flower",
+  "rarity": "common",
+  "alias": [
+   "鸡冠",
+   "鸡髻花",
+   "老来少"
+  ],
+  "wiki_en": "Celosia argentea",
+  "origin": "热带地区，具体原产地有争议，一说热带非洲，一说印度",
+  "season": {
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我头顶那块扁扁的、皱巴巴的“鸡冠”，其实是一种畸形，只是人们偏偏喜欢。",
+  "facts": [
+   "鸡冠状的花序来自“带化”（fasciation）这种畸形，被人选育保留下来；没有带化的同类，花序是羽毛状或穗状的。",
+   "属名 Celosia 来自希腊语 kēleos，意思是“燃烧的”，形容它火焰般的花序。",
+   "按现在的分类，鸡冠花和路边常见的青葙是同一个种。它的叶用类型在西非被当作蔬菜，是尼日利亚最主要的叶菜之一。"
+  ],
+  "kin": {
+   "text": "苋科青葙属，和青葙是同一个种的不同类型",
+   "ids": []
+  },
+  "poem": {
+   "line": "精采十分佯欲动，五更只欠一声啼。",
+   "src": "赵企《鸡冠花》"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Celosia_argentea",
+   "https://en.wikipedia.org/wiki/Celosia",
+   "https://zh.wikipedia.org/wiki/%E9%B8%A1%E5%86%A0%E8%8A%B1",
+   "https://zh.wikisource.org/wiki/%E5%85%A8%E8%8A%B3%E5%82%99%E7%A5%96%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%89%8D%E9%9B%86%E5%8D%B726",
+   "https://so.gushiwen.cn/shiwenv_7c80ab6366c1.aspx"
+  ]
+ }
+]

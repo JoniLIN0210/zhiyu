@@ -2006,5 +2006,821 @@
   "page": "https://commons.wikimedia.org/wiki/File:Spring_flowers_at_the_Institute_for_Nature_Study.jpg",
   "author": "Syced",
   "license": "CC0"
+ },
+ "miyehouerhuan": {
+  "file": "File:Cojoba arborea 7zz.jpg",
+  "w": 960,
+  "h": 640,
+  "page": "https://commons.wikimedia.org/wiki/File:Cojoba_arborea_7zz.jpg",
+  "author": "Photo by David J. Stang",
+  "license": "CC BY-SA 4.0"
+ },
+ "birdofparadise": {
+  "file": "File:Bird Of Paradise Flower Backlit Ooty Oct22 A7C 04689.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Bird_Of_Paradise_Flower_Backlit_Ooty_Oct22_A7C_04689.jpg",
+  "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
+  "license": "CC BY-SA 4.0"
+ },
+ "cornplant": {
+  "file": "File:Dracaena fragrans - Jardín Botánico Canario Viera y Clavijo - Gran Canaria.jpg",
+  "w": 657,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Dracaena_fragrans_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria.jpg",
+  "author": "H. Zell",
+  "license": "CC BY-SA 3.0"
+ },
+ "marginata": {
+  "file": "File:Dracaena reflexa var. angustifolia - Jardín Botánico Canario Viera y Clavijo - Gran Canaria.jpg",
+  "w": 736,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Dracaena_reflexa_var._angustifolia_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria.jpg",
+  "author": "H. Zell",
+  "license": "CC BY-SA 3.0"
+ },
+ "chinadoll": {
+  "file": "File:Radermachera sinica kz1.JPG",
+  "w": 960,
+  "h": 686,
+  "page": "https://commons.wikimedia.org/wiki/File:Radermachera_sinica_kz1.JPG",
+  "author": "Krzysztof Ziarnek, Kenraiz",
+  "license": "CC BY-SA 4.0"
+ },
+ "stromanthe": {
+  "file": "File:Stromanthe sanguinea Triostar 1zz.jpg",
+  "w": 640,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Stromanthe_sanguinea_Triostar_1zz.jpg",
+  "author": "Photo by David J. Stang",
+  "license": "CC BY-SA 4.0"
+ },
+ "orbifolia": {
+  "file": "File:Calathea orbifolia kz1.jpg",
+  "w": 960,
+  "h": 656,
+  "page": "https://commons.wikimedia.org/wiki/File:Calathea_orbifolia_kz1.jpg",
+  "author": "Krzysztof Ziarnek, Kenraiz",
+  "license": "CC BY-SA 4.0"
+ },
+ "hoya": {
+  "file": "File:Hoya carnosa - umbel with nectar droplets.jpg",
+  "w": 960,
+  "h": 640,
+  "page": "https://commons.wikimedia.org/wiki/File:Hoya_carnosa_-_umbel_with_nectar_droplets.jpg",
+  "author": "Franz van Duns",
+  "license": "CC BY-SA 4.0"
+ },
+ "heartleaf": {
+  "file": "File:Philodendron hederaceum, Singapore Botanic Gardens (141542).jpg",
+  "w": 640,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Philodendron_hederaceum,_Singapore_Botanic_Gardens_(141542).jpg",
+  "author": "Moheen Reeyad",
+  "license": "CC BY-SA 4.0"
+ },
+ "aglaonema": {
+  "file": "File:20260317 Aglaonema commutatum.jpg",
+  "w": 960,
+  "h": 640,
+  "page": "https://commons.wikimedia.org/wiki/File:20260317_Aglaonema_commutatum.jpg",
+  "author": "Flocci Nivis",
+  "license": "CC BY 4.0"
+ },
+ "swordfern": {
+  "file": "File:Cola de Quetzal (Nephrolepis cordifolia), jardín botánico de Tallinn, Estonia, 2012-08-13, DD 01.JPG",
+  "w": 745,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Cola_de_Quetzal_(Nephrolepis_cordifolia),_jard%C3%ADn_bot%C3%A1nico_de_Tallinn,_Estonia,_2012-08-13,_DD_01.JPG",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0"
+ },
+ "ponytail": {
+  "file": "File:Nolina Eze.JPG",
+  "w": 640,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Nolina_Eze.JPG",
+  "author": "Berthold Werner",
+  "license": "CC BY-SA 3.0"
+ },
+ "bluestar": {
+  "file": "File:Starr 050107-2831 Phlebodium aureum.jpg",
+  "w": 960,
+  "h": 718,
+  "page": "https://commons.wikimedia.org/wiki/File:Starr_050107-2831_Phlebodium_aureum.jpg",
+  "author": "Forest &amp; Kim Starr",
+  "license": "CC BY 3.0"
+ },
+ "zwartkop": {
+  "file": "File:Aeonium arboreum 'Zwartkopf' Plant 2364px.jpg",
+  "w": 960,
+  "h": 812,
+  "page": "https://commons.wikimedia.org/wiki/File:Aeonium_arboreum_%27Zwartkopf%27_Plant_2364px.jpg",
+  "author": "Photo by and (c)2006 Derek Ramsey (Ram-Man). Co-attribution must be given to the Chanticleer Garden.",
+  "license": "CC BY-SA 3.0"
+ },
+ "pandaplant": {
+  "file": "File:Kalanchoe tomentosa 01.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Kalanchoe_tomentosa_01.jpg",
+  "author": "Agnieszka Kwiecień, Nova",
+  "license": "CC BY-SA 4.0"
+ },
+ "stringhearts": {
+  "file": "File:Ceropegia linearis subsp. woodii (22656199466).jpg",
+  "w": 640,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Ceropegia_linearis_subsp._woodii_(22656199466).jpg",
+  "author": "Maja Dumat from Deutschland (Germany)",
+  "license": "CC BY 2.0"
+ },
+ "sedumdasy": {
+  "file": "File:Sedum dasyphyllum1.jpg",
+  "w": 960,
+  "h": 640,
+  "page": "https://commons.wikimedia.org/wiki/File:Sedum_dasyphyllum1.jpg",
+  "author": "СССР",
+  "license": "CC BY-SA 2.5 ca"
+ },
+ "moonstones": {
+  "file": "File:20260317 Pachyphytum oviferum 01.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:20260317_Pachyphytum_oviferum_01.jpg",
+  "author": "Flocci Nivis",
+  "license": "CC BY 4.0"
+ },
+ "elephantbush": {
+  "file": "File:Portulacaria afra 02.JPG",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Portulacaria_afra_02.JPG",
+  "author": "Dinkum",
+  "license": "CC0"
+ },
+ "maughanii": {
+  "file": "File:Haworthia truncata var. maughanii.jpg",
+  "w": 960,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Haworthia_truncata_var._maughanii.jpg",
+  "author": "Eria Wei",
+  "license": "CC BY-SA 4.0"
+ },
+ "perle": {
+  "file": "File:JB Metz - 13082011 - 011.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:JB_Metz_-_13082011_-_011.jpg",
+  "author": "Fab5669",
+  "license": "CC BY-SA 3.0"
+ },
+ "adolphi": {
+  "file": "File:Sedum nussbaumerianum Madagascar01.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Sedum_nussbaumerianum_Madagascar01.jpg",
+  "author": "The Titou",
+  "license": "CC BY-SA 3.0"
+ },
+ "burrotail": {
+  "file": "File:Sedum morganianum OB10.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Sedum_morganianum_OB10.jpg",
+  "author": "Jerzy Opioła",
+  "license": "CC BY-SA 4.0"
+ },
+ "watchchain": {
+  "file": "File:Crassula muscosa Grubosz 2006-05-03 01.jpg",
+  "w": 720,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Crassula_muscosa_Grubosz_2006-05-03_01.jpg",
+  "author": "Agnieszka Kwiecień (Nova)",
+  "license": "CC BY 2.5"
+ },
+ "derenbergii": {
+  "file": "File:Echeveria derenbergii - JBM.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Echeveria_derenbergii_-_JBM.jpg",
+  "author": "Montréalais",
+  "license": "CC BY 3.0"
+ },
+ "hyacinthus": {
+  "file": "File:Hyacinth (Hyacinthus).JPG",
+  "w": 960,
+  "h": 743,
+  "page": "https://commons.wikimedia.org/wiki/File:Hyacinth_(Hyacinthus).JPG",
+  "author": "Alexandar Vujadinovic",
+  "license": "CC BY-SA 4.0"
+ },
+ "clivia": {
+  "file": "File:Clivia FR 2013.jpg",
+  "w": 708,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Clivia_FR_2013.jpg",
+  "author": "JLPC",
+  "license": "CC BY-SA 3.0"
+ },
+ "cyclamen": {
+  "file": "File:Cyclamen persicum 7.jpg",
+  "w": 960,
+  "h": 651,
+  "page": "https://commons.wikimedia.org/wiki/File:Cyclamen_persicum_7.jpg",
+  "author": "Zeynel Cebeci",
+  "license": "CC BY-SA 4.0"
+ },
+ "geranium": {
+  "file": "File:Flora in Lotte Hotel in Tashkent 10.jpg",
+  "w": 720,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Flora_in_Lotte_Hotel_in_Tashkent_10.jpg",
+  "author": "Anastasiya Lvova",
+  "license": "CC BY-SA 4.0"
+ },
+ "periwinkle": {
+  "file": "File:Catharanthus roseus 01450.JPG",
+  "w": 960,
+  "h": 641,
+  "page": "https://commons.wikimedia.org/wiki/File:Catharanthus_roseus_01450.JPG",
+  "author": "Vengolis",
+  "license": "CC BY-SA 4.0"
+ },
+ "poinsettia": {
+  "file": "File:Nochebuenas201711.jpg",
+  "w": 960,
+  "h": 640,
+  "page": "https://commons.wikimedia.org/wiki/File:Nochebuenas201711.jpg",
+  "author": "Carlos Valenzuela",
+  "license": "CC BY-SA 4.0"
+ },
+ "easterlily": {
+  "file": "File:Lilium longiflorum (Easter Lily).JPG",
+  "w": 960,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Lilium_longiflorum_(Easter_Lily).JPG",
+  "author": "UpstateNYer",
+  "license": "CC BY-SA 3.0"
+ },
+ "carnation": {
+  "file": "File:Red Carnations flower.jpg",
+  "w": 714,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Carnations_flower.jpg",
+  "author": "Rashid Jorvee",
+  "license": "CC BY-SA 4.0"
+ },
+ "babybreath": {
+  "file": "File:Gypsophila paniculata.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Gypsophila_paniculata.jpg",
+  "author": "PiPi",
+  "license": "Public domain"
+ },
+ "amaryllis": {
+  "file": "File:Hippeastrum reginae.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Hippeastrum_reginae.jpg",
+  "author": "Drew Avery",
+  "license": "CC BY 2.0"
+ },
+ "cosmos": {
+  "file": "File:Senden, Schloss Senden -- 2020 -- 0452.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Senden,_Schloss_Senden_--_2020_--_0452.jpg",
+  "author": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0"
+ },
+ "pansy": {
+  "file": "File:Yellow Pansy Flower Raindrops Ooty Sep26 A7CR 13223-71 zsp.jpg",
+  "w": 960,
+  "h": 768,
+  "page": "https://commons.wikimedia.org/wiki/File:Yellow_Pansy_Flower_Raindrops_Ooty_Sep26_A7CR_13223-71_zsp.jpg",
+  "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
+  "license": "CC BY-SA 4.0"
+ },
+ "balsam": {
+  "file": "File:Impatiens balsamina 28 08 2009.JPG",
+  "w": 960,
+  "h": 728,
+  "page": "https://commons.wikimedia.org/wiki/File:Impatiens_balsamina_28_08_2009.JPG",
+  "author": "Joydeep",
+  "license": "CC BY-SA 3.0"
+ },
+ "celosia": {
+  "file": "File:Celosia argentea in Philippines.jpg",
+  "w": 960,
+  "h": 640,
+  "page": "https://commons.wikimedia.org/wiki/File:Celosia_argentea_in_Philippines.jpg",
+  "author": "TheNuggeteer",
+  "license": "CC BY-SA 4.0"
+ },
+ "terminalia": {
+  "file": "File:Terminlia mantaly 003.jpg",
+  "w": 960,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Terminlia_mantaly_003.jpg",
+  "author": "Paulo Araujo Prado",
+  "license": "CC BY-SA 4.0"
+ },
+ "alstonia": {
+  "file": "File:Alstonia scholaris - Flower 01.JPG",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Alstonia_scholaris_-_Flower_01.JPG",
+  "author": "Forestowlet",
+  "license": "CC0"
+ },
+ "jacaranda": {
+  "file": "File:Jacaranda tree (Jacaranda mimosifolia) in bloom, Miguel Bombarda Avenue, Lisbon, Portugal julesvernex2.jpg",
+  "w": 960,
+  "h": 874,
+  "page": "https://commons.wikimedia.org/wiki/File:Jacaranda_tree_(Jacaranda_mimosifolia)_in_bloom,_Miguel_Bombarda_Avenue,_Lisbon,_Portugal_julesvernex2.jpg",
+  "author": "Jules Verne Times Two",
+  "license": "CC BY-SA 4.0"
+ },
+ "bauhinia": {
+  "file": "File:Bauhinia blakeana (Key West).jpg",
+  "w": 960,
+  "h": 844,
+  "page": "https://commons.wikimedia.org/wiki/File:Bauhinia_blakeana_(Key_West).jpg",
+  "author": "Ianare",
+  "license": "CC BY-SA 3.0"
+ },
+ "frangipani": {
+  "file": "File:Plumeria (Frangipani) flowers.jpg",
+  "w": 960,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Plumeria_(Frangipani)_flowers.jpg",
+  "author": "Basile Morin",
+  "license": "CC BY-SA 4.0"
+ },
+ "cherryplum": {
+  "file": "File:Blossom of Mirabelle plum.jpg",
+  "w": 960,
+  "h": 635,
+  "page": "https://commons.wikimedia.org/wiki/File:Blossom_of_Mirabelle_plum.jpg",
+  "author": "Trachemys",
+  "license": "CC BY-SA 3.0"
+ },
+ "satozakura": {
+  "file": "File:Sakura in Sochi.JPG",
+  "w": 960,
+  "h": 789,
+  "page": "https://commons.wikimedia.org/wiki/File:Sakura_in_Sochi.JPG",
+  "author": "Sergei Kazantsev",
+  "license": "CC BY-SA 4.0"
+ },
+ "pittosporum": {
+  "file": "File:Pittosporum-tobira-Sitia-Crete-Greece.jpg",
+  "w": 960,
+  "h": 640,
+  "page": "https://commons.wikimedia.org/wiki/File:Pittosporum-tobira-Sitia-Crete-Greece.jpg",
+  "author": "Petro Stelte",
+  "license": "CC BY-SA 4.0"
+ },
+ "lacebark": {
+  "file": "File:Lacebark pine of Susong-dong.jpg",
+  "w": 720,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Lacebark_pine_of_Susong-dong.jpg",
+  "author": "Integral",
+  "license": "CC BY-SA 2.0 kr"
+ },
+ "elaeocarpus": {
+  "file": "File:杜英 Elaeocarpus decipiens -香港濕地公園 Hong Kong Wetland Park- (9227094747).jpg",
+  "w": 960,
+  "h": 718,
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%9D%9C%E8%8B%B1_Elaeocarpus_decipiens_-%E9%A6%99%E6%B8%AF%E6%BF%95%E5%9C%B0%E5%85%AC%E5%9C%92_Hong_Kong_Wetland_Park-_(9227094747).jpg",
+  "author": "阿橋 HQ",
+  "license": "CC BY-SA 2.0"
+ },
+ "jujube": {
+  "file": "File:Jujube fruit in a bowl.jpg",
+  "w": 960,
+  "h": 870,
+  "page": "https://commons.wikimedia.org/wiki/File:Jujube_fruit_in_a_bowl.jpg",
+  "author": "Goldflakes",
+  "license": "CC BY-SA 4.0"
+ },
+ "shantungmaple": {
+  "file": "File:Acer truncatum Leaf.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Acer_truncatum_Leaf.jpg",
+  "author": "Photo (c)2006 Derek Ramsey (Ram-Man)",
+  "license": "CC BY-SA 4.0"
+ },
+ "pistacia": {
+  "file": "File:Autumn Leaves in Kaizuka Campus of Kyushu University.jpg",
+  "w": 720,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Autumn_Leaves_in_Kaizuka_Campus_of_Kyushu_University.jpg",
+  "author": "そらみみ",
+  "license": "CC BY-SA 3.0"
+ },
+ "lemongrass": {
+  "file": "File:Gardenology.org-IMG 2892 rbgs11jan.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_2892_rbgs11jan.jpg",
+  "author": "Raffi Kojian",
+  "license": "CC BY-SA 3.0"
+ },
+ "thyme": {
+  "file": "File:Eristalinus aeneus on Thymus vulgaris, Sète 03.jpg",
+  "w": 960,
+  "h": 600,
+  "page": "https://commons.wikimedia.org/wiki/File:Eristalinus_aeneus_on_Thymus_vulgaris,_S%C3%A8te_03.jpg",
+  "author": "Christian Ferrer",
+  "license": "CC BY-SA 4.0"
+ },
+ "sage": {
+  "file": "File:20260614 Salvia officinalis 02.jpg",
+  "w": 960,
+  "h": 640,
+  "page": "https://commons.wikimedia.org/wiki/File:20260614_Salvia_officinalis_02.jpg",
+  "author": "Flocci Nivis",
+  "license": "CC BY 4.0"
+ },
+ "plectranthus": {
+  "file": "File:Plectranthus tomentosa white background.jpg",
+  "w": 960,
+  "h": 561,
+  "page": "https://commons.wikimedia.org/wiki/File:Plectranthus_tomentosa_white_background.jpg",
+  "author": "SirWalter",
+  "license": "CC0"
+ },
+ "parsley": {
+  "file": "File:Petersilie - Nahaufnahme.JPG",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Petersilie_-_Nahaufnahme.JPG",
+  "author": "Blackerking",
+  "license": "CC BY-SA 4.0"
+ },
+ "chive": {
+  "file": "File:Allium tuberosum kz01.jpg",
+  "w": 640,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Allium_tuberosum_kz01.jpg",
+  "author": "Krzysztof Ziarnek, Kenraiz",
+  "license": "CC BY-SA 4.0"
+ },
+ "napa": {
+  "file": "File:Chinese Cabbage (Unsplash).jpg",
+  "w": 960,
+  "h": 640,
+  "page": "https://commons.wikimedia.org/wiki/File:Chinese_Cabbage_(Unsplash).jpg",
+  "author": "Igor Ovsyannykov igorovsyannykov",
+  "license": "CC0"
+ },
+ "cucumber": {
+  "file": "File:Cucumber in jaffna.JPG",
+  "w": 540,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Cucumber_in_jaffna.JPG",
+  "author": "Maathavan",
+  "license": "CC BY-SA 3.0"
+ },
+ "eggplant": {
+  "file": "File:Solanum melongena 24 08 2012 (1).JPG",
+  "w": 879,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG",
+  "author": "Joydeep",
+  "license": "CC BY-SA 3.0"
+ },
+ "blueberry": {
+  "file": "File:Blaubeeren Makro 2.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Blaubeeren_Makro_2.jpg",
+  "author": "Aconcagua",
+  "license": "CC BY-SA 3.0"
+ },
+ "lychee": {
+  "file": "File:Lychee Fruit.jpg",
+  "w": 960,
+  "h": 661,
+  "page": "https://commons.wikimedia.org/wiki/File:Lychee_Fruit.jpg",
+  "author": "Sanjay Acharya",
+  "license": "CC BY-SA 4.0"
+ },
+ "mango": {
+  "file": "File:Chopped Amrapali mango on a tree, Kurigram, Bangladesh.jpg",
+  "w": 960,
+  "h": 874,
+  "page": "https://commons.wikimedia.org/wiki/File:Chopped_Amrapali_mango_on_a_tree,_Kurigram,_Bangladesh.jpg",
+  "author": "Tanvir Rahat",
+  "license": "CC BY-SA 4.0"
+ },
+ "apple": {
+  "file": "File:Blossom of appletree.jpg",
+  "w": 960,
+  "h": 856,
+  "page": "https://commons.wikimedia.org/wiki/File:Blossom_of_appletree.jpg",
+  "author": "Ввласенко",
+  "license": "CC BY-SA 3.0"
+ },
+ "watermelon": {
+  "file": "File:Taiwan 2009 Tainan City Organic Farm Watermelon FRD 7962.jpg",
+  "w": 638,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+  "author": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
+  "license": "CC BY-SA 3.0"
+ },
+ "mazus": {
+  "file": "File:Mazus pumilus var pumilus.jpg",
+  "w": 960,
+  "h": 841,
+  "page": "https://commons.wikimedia.org/wiki/File:Mazus_pumilus_var_pumilus.jpg",
+  "author": "Mason Brock (Masebrock)",
+  "license": "Public domain"
+ },
+ "trigonotis": {
+  "file": "File:Trigonotis Peduncularis Flowers Cucumber Herb キュウリグサ (254309145).jpeg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Trigonotis_Peduncularis_Flowers_Cucumber_Herb_%E3%82%AD%E3%83%A5%E3%82%A6%E3%83%AA%E3%82%B0%E3%82%B5_(254309145).jpeg",
+  "author": "Greg Peterson",
+  "license": "CC BY-SA 3.0"
+ },
+ "hemistepta": {
+  "file": "File:Saussurea alpina esthonica - Eesti soojumikas - Niitvälja soo2.jpg",
+  "w": 720,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Saussurea_alpina_esthonica_-_Eesti_soojumikas_-_Niitv%C3%A4lja_soo2.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0"
+ },
+ "sowthistle": {
+  "file": "File:Sow-thistle 2.jpg",
+  "w": 960,
+  "h": 718,
+  "page": "https://commons.wikimedia.org/wiki/File:Sow-thistle_2.jpg",
+  "author": "Tony Wills",
+  "license": "CC BY 2.5"
+ },
+ "kalimeris": {
+  "file": "File:Starr-141027-2674-Kalimeris indica subsp indica-flowers-Keanae School-Maui (24880458059).jpg",
+  "w": 720,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Starr-141027-2674-Kalimeris_indica_subsp_indica-flowers-Keanae_School-Maui_(24880458059).jpg",
+  "author": "Forest and Kim Starr",
+  "license": "CC BY 3.0 us"
+ },
+ "fouroclock": {
+  "file": "File:Mirabilis jalapa, Burdwan, West Bengal, India 02 01 2013 (2).jpg",
+  "w": 960,
+  "h": 684,
+  "page": "https://commons.wikimedia.org/wiki/File:Mirabilis_jalapa,_Burdwan,_West_Bengal,_India_02_01_2013_(2).jpg",
+  "author": "Joydeep",
+  "license": "CC BY-SA 3.0"
+ },
+ "wildcarrot": {
+  "file": "File:Daucus-carota-Sitia-Crete-Greece.jpg",
+  "w": 960,
+  "h": 689,
+  "page": "https://commons.wikimedia.org/wiki/File:Daucus-carota-Sitia-Crete-Greece.jpg",
+  "author": "Petro Stelte",
+  "license": "CC BY-SA 4.0"
+ },
+ "cirsium": {
+  "file": "File:Cirsium arvense - põldohakas.jpg",
+  "w": 674,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Cirsium_arvense_-_p%C3%B5ldohakas.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 3.0"
+ },
+ "youngia": {
+  "file": "File:Youngia japonica Japan.jpg",
+  "w": 804,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Youngia_japonica_Japan.jpg",
+  "author": "Mason Brock (Masebrock)",
+  "license": "Public domain"
+ },
+ "causonis": {
+  "file": "File:Cayratia japonica1.jpg",
+  "w": 713,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Cayratia_japonica1.jpg",
+  "author": "KENPEI",
+  "license": "CC BY-SA 3.0"
+ },
+ "whiteclover": {
+  "file": "File:Trifolium March 2008-1.jpg",
+  "w": 960,
+  "h": 789,
+  "page": "https://commons.wikimedia.org/wiki/File:Trifolium_March_2008-1.jpg",
+  "author": "Alvesgaspar",
+  "license": "CC BY-SA 3.0"
+ },
+ "milkvetch": {
+  "file": "File:レンゲソウ20240428-IMG 1100.jpg",
+  "w": 960,
+  "h": 640,
+  "page": "https://commons.wikimedia.org/wiki/File:%E3%83%AC%E3%83%B3%E3%82%B2%E3%82%BD%E3%82%A620240428-IMG_1100.jpg",
+  "author": "くろふね",
+  "license": "CC BY 4.0"
+ },
+ "cudweed": {
+  "file": "File:Gnaphalium affine1.jpg",
+  "w": 713,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Gnaphalium_affine1.jpg",
+  "author": "KENPEI",
+  "license": "CC BY-SA 3.0"
+ },
+ "pennywort": {
+  "file": "File:Starr 980601-1501 Hydrocotyle verticillata.jpg",
+  "w": 960,
+  "h": 640,
+  "page": "https://commons.wikimedia.org/wiki/File:Starr_980601-1501_Hydrocotyle_verticillata.jpg",
+  "author": "Forest &amp; Kim Starr",
+  "license": "CC BY 3.0"
+ },
+ "watercanna": {
+  "file": "File:Starr 071024-0184 Canna glauca.jpg",
+  "w": 720,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Starr_071024-0184_Canna_glauca.jpg",
+  "author": "Forest &amp; Kim Starr",
+  "license": "CC BY 3.0"
+ },
+ "hydrilla": {
+  "file": "File:Hydrilla verticillata kz01 01.jpg",
+  "w": 720,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Hydrilla_verticillata_kz01_01.jpg",
+  "author": "Krzysztof Ziarnek, Kenraiz",
+  "license": "CC BY-SA 4.0"
+ },
+ "parrotfeather": {
+  "file": "File:Myriophyllum aquaticum - side (aka).jpg",
+  "w": 638,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Myriophyllum_aquaticum_-_side_(aka).jpg",
+  "author": "André Karwath aka Aka",
+  "license": "CC BY-SA 2.5"
+ },
+ "waterpoppy": {
+  "file": "File:Hydrocleys nymphoides 9675.jpg",
+  "w": 960,
+  "h": 638,
+  "page": "https://commons.wikimedia.org/wiki/File:Hydrocleys_nymphoides_9675.jpg",
+  "author": "Vengolis",
+  "license": "CC BY-SA 4.0"
+ },
+ "watercress": {
+  "file": "File:Watercress (2).JPG",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Watercress_(2).JPG",
+  "author": "Masparasol",
+  "license": "CC BY 3.0"
+ },
+ "waterspinach": {
+  "file": "File:N Ipoa D1600.JPG",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:N_Ipoa_D1600.JPG",
+  "author": "Eric Guinther",
+  "license": "CC BY-SA 3.0"
+ },
+ "ottelia": {
+  "file": "File:海菜花 Ottelia acuminata -麗江黑龍潭公園 Lijiang, China- (9229896728).jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E8%8F%9C%E8%8A%B1_Ottelia_acuminata_-%E9%BA%97%E6%B1%9F%E9%BB%91%E9%BE%8D%E6%BD%AD%E5%85%AC%E5%9C%92_Lijiang,_China-_(9229896728).jpg",
+  "author": "阿橋 HQ",
+  "license": "CC BY-SA 2.0"
+ },
+ "nymphoides": {
+  "file": "File:Nymphoides indica 9687.jpg",
+  "w": 960,
+  "h": 641,
+  "page": "https://commons.wikimedia.org/wiki/File:Nymphoides_indica_9687.jpg",
+  "author": "Vengolis",
+  "license": "CC BY-SA 4.0"
+ },
+ "bruguiera": {
+  "file": "File:Fruit Black Mangrove Jozani Zanzibar Oct26 A7CR 14612.jpg",
+  "w": 640,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Fruit_Black_Mangrove_Jozani_Zanzibar_Oct26_A7CR_14612.jpg",
+  "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
+  "license": "CC BY-SA 4.0"
+ },
+ "alisma": {
+  "file": "File:Alisma plantago-aquatica20090812 259.jpg",
+  "w": 960,
+  "h": 771,
+  "page": "https://commons.wikimedia.org/wiki/File:Alisma_plantago-aquatica20090812_259.jpg",
+  "author": "Bff",
+  "license": "CC BY-SA 3.0"
+ },
+ "gastrodia": {
+  "file": "File:Gastrodia elata 1.JPG",
+  "w": 720,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Gastrodia_elata_1.JPG",
+  "author": "Qwert1234",
+  "license": "Public domain"
+ },
+ "cocodemer": {
+  "file": "File:Coco de Mer - Le Jardin du Roi - 01.jpg",
+  "w": 960,
+  "h": 655,
+  "page": "https://commons.wikimedia.org/wiki/File:Coco_de_Mer_-_Le_Jardin_du_Roi_-_01.jpg",
+  "author": "NorbertNagel",
+  "license": "CC BY-SA 4.0"
+ },
+ "cobralily": {
+  "file": "File:Darlingtonia californica ne1.JPG",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Darlingtonia_californica_ne1.JPG",
+  "author": "NoahElhardt (talk · contribs)",
+  "license": "CC BY 2.5"
+ },
+ "butterwort": {
+  "file": "File:Pinguicula moranensis.jpg",
+  "w": 960,
+  "h": 791,
+  "page": "https://commons.wikimedia.org/wiki/File:Pinguicula_moranensis.jpg",
+  "author": "Noah Elhardt",
+  "license": "CC BY-SA 3.0"
+ },
+ "horsetail": {
+  "file": "File:Equisetum arvense-271.JPG",
+  "w": 617,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Equisetum_arvense-271.JPG",
+  "author": "Danny S.",
+  "license": "CC BY-SA 3.0"
+ },
+ "clubmoss": {
+  "file": "File:(Waldsteinia ternata and Lycopodium japonicum in Mount Norikura, Japan) - DPLA - 0cdbef1f4e530c0cfd9e0c49081c1d31.jpg",
+  "w": 956,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:(Waldsteinia_ternata_and_Lycopodium_japonicum_in_Mount_Norikura,_Japan)_-_DPLA_-_0cdbef1f4e530c0cfd9e0c49081c1d31.jpg",
+  "author": "Carlquist, Sherwin John, 1930-2021",
+  "license": "CC BY 4.0"
+ },
+ "egretorchid": {
+  "file": "File:Pecteilis radiata (flower).jpg",
+  "w": 960,
+  "h": 768,
+  "page": "https://commons.wikimedia.org/wiki/File:Pecteilis_radiata_(flower).jpg",
+  "author": "Alpsdake",
+  "license": "CC BY-SA 4.0"
+ },
+ "tumbleweed": {
+  "file": "File:Starr 070313-5636 Salsola tragus.jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Starr_070313-5636_Salsola_tragus.jpg",
+  "author": "Forest &amp; Kim Starr",
+  "license": "CC BY 3.0"
+ },
+ "bottletree": {
+  "file": "File:Brachychiton rupestris Brachychiton skalny 2023-02-24 02.jpg",
+  "w": 720,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:Brachychiton_rupestris_Brachychiton_skalny_2023-02-24_02.jpg",
+  "author": "Agnieszka Kwiecień, Nova",
+  "license": "CC BY-SA 4.0"
+ },
+ "medinilla": {
+  "file": "File:20260317 Medinilla magnifica 02.jpg",
+  "w": 640,
+  "h": 960,
+  "page": "https://commons.wikimedia.org/wiki/File:20260317_Medinilla_magnifica_02.jpg",
+  "author": "Flocci Nivis",
+  "license": "CC BY 4.0"
+ },
+ "calystegia": {
+  "file": "File:打碗花 Calystegia hederacea -大連植物園 Dalian Botanical Garden, China- (9229875316).jpg",
+  "w": 960,
+  "h": 718,
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%89%93%E7%A2%97%E8%8A%B1_Calystegia_hederacea_-%E5%A4%A7%E9%80%A3%E6%A4%8D%E7%89%A9%E5%9C%92_Dalian_Botanical_Garden,_China-_(9229875316).jpg",
+  "author": "阿橋 HQ",
+  "license": "CC BY-SA 2.0"
+ },
+ "ficusvirens": {
+  "file": "File:Ficus virens ? (3188514242).jpg",
+  "w": 960,
+  "h": 720,
+  "page": "https://commons.wikimedia.org/wiki/File:Ficus_virens_%3F_(3188514242).jpg",
+  "author": "Dinesh Valke from Thane, India",
+  "license": "CC BY-SA 2.0"
  }
 }

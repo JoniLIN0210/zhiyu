@@ -1,0 +1,588 @@
+[
+ {
+  "id": "miyehouerhuan",
+  "cn": "密叶猴耳环",
+  "latin": "Cojoba arborea",
+  "family": "豆科",
+  "cat": "foliage",
+  "rarity": "uncommon",
+  "alias": [
+   "鸡髯豆",
+   "含羞树",
+   "小豆树"
+  ],
+  "wiki_en": "Cojoba arborea",
+  "origin": "墨西哥、加勒比地区经中美洲到厄瓜多尔；作为室内绿植流通的窄叶变种原产玻利维亚、巴西一带",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 2,
+   "diff": 2,
+   "every": 4,
+   "tip": "喜欢明亮的散射光，放在窗边最好，长期光线不足会黄叶、掉叶；盛夏避开正午直射。生长季土表一干就浇透，它不太耐旱。不耐寒，冬天最好保持在 10℃ 以上，别受霜冻；低温时等土干透几天再浇。天黑后小叶合拢是正常的“睡眠运动”。ASPCA 的名录里没有收录它，毒性资料不足，最好别让猫狗啃。"
+  },
+  "persona": "我的一片叶子由几百枚小羽片排成，天一黑就一对对合拢睡觉。花市叫我猴耳环，可我其实是鸡髯豆。",
+  "facts": [
+   "“密叶猴耳环”是花市商品名。中国科学院植物研究所的 iPlant 收录它的正式中文名为鸡髯豆，学名 Cojoba arborea，属于鸡髯豆属，并不是猴耳环属。日本园艺资料把作为观叶植物流通的植株记为它的窄叶变种 var. angustifolia，日文名“アカサヤネムノキ”，意思是“红荚合欢”。",
+   "林奈在 1753 年的《植物种志》里把它命名为 Mimosa arborea，放在含羞草属。1928 年，Britton 和 Rose 建立了鸡髯豆属，它成了这个属的模式种。",
+   "野生的它是 15 到 18 米高的乔木，成熟的荚果弯曲、红紫色，里面是黑色或白色的种子。种子寿命很短：储存 10 天，发芽率还有约 80%，到第 25 天就降到 0。"
+  ],
+  "kin": {
+   "text": "豆科含羞草类成员，和合欢、含羞草亲缘相近，叶子也会在夜里合拢",
+   "ids": [
+    "silktree",
+    "mimosa"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cojoba_arborea",
+   "https://en.wikipedia.org/wiki/Cojoba",
+   "https://www.iplant.cn/info/Cojoba%20arborea",
+   "https://lovegreen.net/library/house-plant/p92046/",
+   "https://www.ipni.org/n/313968-2"
+  ]
+ },
+ {
+  "id": "birdofparadise",
+  "cn": "鹤望兰",
+  "latin": "Strelitzia reginae",
+  "family": "鹤望兰科",
+  "cat": "foliage",
+  "rarity": "common",
+  "alias": [
+   "天堂鸟",
+   "极乐鸟花"
+  ],
+  "wiki_en": "Strelitzia reginae",
+  "origin": "南非的开普地区和夸祖鲁-纳塔尔省",
+  "season": {
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 2,
+   "diff": 2,
+   "every": 7,
+   "tip": "要充足的阳光才肯开花，放在南向窗边或阳台，夏天可以搬到室外。不耐寒，低于 10℃ 长势很差，要防霜冻。生长期土表干了就浇透，冬天减少浇水。实生苗要 3 到 5 年才开花，分株可能打乱开花节奏，别频繁分盆。ASPCA 把它列为对猫狗有毒，主要是果实和种子，误食可能引起轻度恶心、呕吐、嗜睡。"
+  },
+  "persona": "我开花时像一只侧着头的鸟：橙色的是冠羽，蓝色的是舌头。太阳鸟踩上来喝蜜，我就顺手往它脚上抹花粉。",
+  "facts": [
+   "1788 年由约瑟夫·班克斯命名。属名 Strelitzia 和种加词 reginae（“女王的”）都在纪念英王乔治三世的王后夏洛特，她出身梅克伦堡-施特雷利茨家族。早在 1773 年，它就被引种到英国邱园。",
+   "花的“鸟嘴”是一片硬质的佛焰苞，正好给太阳鸟当栖木。鸟站上去吸蜜时，蓝色的箭头状花瓣会打开，把花粉抹在鸟脚上。鹤望兰属被认为是唯一靠鸟脚传粉的植物属，在没有太阳鸟的地方，要人工授粉才能结籽。",
+   "鹤望兰是美国洛杉矶市的市花，鹤望兰属的花还印在南非 50 分硬币的背面。它有一个黄花品种，名叫 'Mandela's Gold'（曼德拉之金）。"
+  ],
+  "kin": {
+   "text": "鹤望兰科，属于姜目，和芭蕉、姜、竹芋是同目的远亲",
+   "ids": [
+    "banana",
+    "ginger",
+    "calathea"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Strelitzia_reginae",
+   "https://en.wikipedia.org/wiki/Strelitzia",
+   "https://zh.wikipedia.org/zh-cn/鹤望兰属",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower"
+  ]
+ },
+ {
+  "id": "cornplant",
+  "cn": "香龙血树",
+  "latin": "Dracaena fragrans",
+  "family": "天门冬科",
+  "cat": "foliage",
+  "rarity": "common",
+  "alias": [
+   "巴西木",
+   "巴西铁树"
+  ],
+  "wiki_en": "Dracaena fragrans",
+  "origin": "热带非洲，北起苏丹，南到莫桑比克，西到科特迪瓦和安哥拉，生长在海拔 600–2250 米的高地",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 2,
+   "diff": 1,
+   "every": 7,
+   "tip": "很能适应室内：明亮的散射光最好，背阴处也能活，只是叶色会变深、斑纹变淡。土表往下干几厘米再浇，长期泡水容易烂根。不耐霜冻，冬天放在暖和的室内。老茎切成 10 到 20 厘米的段，阴干一天后插进湿润的基质就能发根。ASPCA 把它列为对猫狗有毒，含皂苷，误食会呕吐、流口水，猫还可能瞳孔放大。"
+  },
+  "persona": "大家叫我巴西木，可我老家在非洲。白天我的花苞一声不吭，到了夜里才开花放香。",
+  "facts": [
+   "花市叫它“巴西木”，它其实原产热带非洲。英文名 corn plant 是因为它的茎干像玉米秆。坦桑尼亚的查加人叫它 masale，视它为神圣的植物。",
+   "种加词 fragrans 意思是“芳香的”。它的花序白天是褐色的花苞、闻不到香味，到夜里才张开白色的六瓣小花，香气浓烈。在香港，它偶尔在 4 月开花。",
+   "NASA 的“清洁空气研究”显示它能去除甲醛、二甲苯、甲苯等，但这个结论放不到普通房子里：室内外换气本身去除有机挥发物的速度，要每平方米地面摆 10 到 1000 盆植物才赶得上。"
+  ],
+  "kin": {
+   "text": "龙血树属，和千年木、富贵竹、虎尾兰同属，索科特拉岛的龙血树也是亲戚",
+   "ids": [
+    "marginata",
+    "luckybamboo",
+    "snake",
+    "dragonblood"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dracaena_fragrans",
+   "https://zh.wikipedia.org/zh-cn/香龙血树",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/corn-plant"
+  ]
+ },
+ {
+  "id": "marginata",
+  "cn": "千年木",
+  "latin": "Dracaena reflexa var. angustifolia",
+  "family": "天门冬科",
+  "cat": "foliage",
+  "rarity": "common",
+  "alias": [
+   "红边龙血树",
+   "红边竹蕉",
+   "马达加斯加龙血树"
+  ],
+  "wiki_en": "Dracaena marginata",
+  "origin": "马达加斯加及西印度洋岛屿",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 1,
+   "diff": 1,
+   "every": 10,
+   "tip": "喜欢明亮的散射光，光线太弱会长得细弱。比多数植物耐干，土干透再浇；盆土一直湿着容易烂根。最低温度约 15℃，冬天放在暖和的室内。下部老叶自然发黄脱落是正常的。ASPCA 把它（Madagascar dragon tree）列为对猫狗和马有毒，含皂苷，误食会呕吐、流口水。"
+  },
+  "persona": "我的叶子又细又长，每片都描着一道红边。养我不难，别天天浇水就行。",
+  "facts": [
+   "植物学上它已被并入百合竹（Dracaena reflexa），成为后者的窄叶变种 var. angustifolia，但园艺界仍习惯叫它 Dracaena marginata。英文俗名 red edge dracaena，说的就是它深绿叶片上的红边。",
+   "属名 Dracaena 来自古希腊语 drakaina，意思是“雌龙”。它的英文名叫马达加斯加龙血树（Madagascar dragon tree）。",
+   "茎干可以修成灌丛、直杆、高低错落的多杆或小树等各种造型。常见品种有 'Tarzan'、'Magenta'、'Colorama' 和三色叶的 'Tricolor'，其中 'Tricolor' 获得了英国皇家园艺学会的花园优异奖。"
+  ],
+  "kin": {
+   "text": "龙血树属，和香龙血树、富贵竹、虎尾兰同属",
+   "ids": [
+    "cornplant",
+    "luckybamboo",
+    "snake",
+    "dragonblood"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dracaena_reflexa",
+   "https://en.wikipedia.org/wiki/Dracaena_(plant)",
+   "https://www.iplant.cn/info/Dracaena%20marginata",
+   "https://www.worldfloraonline.org/taxon/wfo-0000765847",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/madagascar-dragon-tree"
+  ]
+ },
+ {
+  "id": "chinadoll",
+  "cn": "菜豆树",
+  "latin": "Radermachera sinica",
+  "family": "紫葳科",
+  "cat": "foliage",
+  "rarity": "common",
+  "alias": [
+   "幸福树",
+   "山菜豆"
+  ],
+  "wiki_en": "Radermachera sinica",
+  "origin": "中国南方（广东、广西、贵州、云南等）和台湾的亚热带山地，不丹也有分布",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 2,
+   "diff": 2,
+   "every": 5,
+   "tip": "要充足的散射光和湿润的土壤，土表一干就浇。太干或太湿都会让小叶发黄、萎蔫、掉落。怕霜冻和干风，冬天放在温暖的室内。ASPCA 的名录里没有收录它。"
+  },
+  "persona": "我在山里能长成 30 米的大树，在你家只是一盆小苗。我的花夜里开、天亮就谢，你多半没见过。",
+  "facts": [
+   "野生的菜豆树能长到 30 米高、树干直径 1 米。因为二回羽状复叶细碎又有光泽，它近年成了流行的室内绿植，在台湾俗称幸福树、旺旺树、进财树。",
+   "它的白花呈喇叭状，长约 7 厘米，夜里开放，香气浓，只开一夜，第二天早上被太阳一晒就凋谢。室内盆栽一般不开花。",
+   "蒴果又长又扭曲，英文因此叫它 serpent tree（蛇树）；果实成熟裂开后，放出带翅的纸质种子随风飘散。各地别名很多：云南叫豇豆树，广西叫豆角木、牛尾豆，海南叫“跌死猫树”。"
+  ],
+  "kin": {
+   "text": "紫葳科，和凌霄、蓝花楹同科",
+   "ids": [
+    "trumpetcreeper",
+    "jacaranda"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Radermachera_sinica",
+   "https://en.wikipedia.org/wiki/Radermachera",
+   "https://zh.wikipedia.org/zh-cn/菜豆树"
+  ]
+ },
+ {
+  "id": "stromanthe",
+  "cn": "紫背竹芋",
+  "latin": "Stromanthe thalia",
+  "family": "竹芋科",
+  "cat": "foliage",
+  "rarity": "uncommon",
+  "alias": [
+   "红背竹芋",
+   "七彩竹芋",
+   "艳锦竹芋",
+   "三色竹芋"
+  ],
+  "wiki_en": "Stromanthe thalia",
+  "origin": "巴西东南部的热带雨林",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 3,
+   "diff": 2,
+   "every": 4,
+   "tip": "喜欢明亮的散射光，午后的直射光会灼伤叶子。土要一直保持湿润但不能积水，根状茎容易烂。空气干燥时叶缘发焦，可以放在加湿器旁。叶片带斑的品种比纯绿的更难养。ASPCA 没有单独收录它，但把同科的竹芋类（Calathea）列为对猫狗无毒。"
+  },
+  "persona": "我正面是绿的，背面是紫红的。天黑以后我把叶子竖起来，你就能看到我的背面了。",
+  "facts": [
+   "它更常见的旧学名是 Stromanthe sanguinea，种加词意为“血红色的”，指紫红色的叶背；现在这个名字被视为 Stromanthe thalia 的异名。它获得过英国皇家园艺学会的花园优异奖。",
+   "花市的七彩竹芋（艳锦竹芋）是它的斑叶品种 'Triostar'，叶上有粉红、乳白和绿色的条纹，因此有“小油画竹芋”之称。真正被叫作“油画竹芋”的，是肖竹芋类的另一种网红品种 'Fusion White'。",
+   "原产巴西雨林，野外主要靠蜂鸟和蜜蜂传粉。条件合适时，它从根状茎萌发后一年左右就能长到 1.2 到 1.8 米高。"
+  ],
+  "kin": {
+   "text": "竹芋科，和孔雀竹芋、青苹果竹芋、再力花同科",
+   "ids": [
+    "calathea",
+    "orbifolia",
+    "thalia"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stromanthe_thalia",
+   "https://en.wikipedia.org/wiki/Stromanthe",
+   "https://www.iplant.cn/info/Stromanthe%20sanguinea",
+   "https://www.jianshu.com/p/32cd2edb2b13",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea"
+  ]
+ },
+ {
+  "id": "orbifolia",
+  "cn": "青苹果竹芋",
+  "latin": "Goeppertia orbifolia",
+  "family": "竹芋科",
+  "cat": "foliage",
+  "rarity": "common",
+  "alias": [],
+  "wiki_en": "Goeppertia orbifolia",
+  "origin": "巴西东部的大西洋沿岸森林，巴西特有",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 1,
+   "water": 3,
+   "diff": 3,
+   "every": 4,
+   "tip": "比较娇气：要明亮但不直射的光、较高的空气湿度，土保持微潮，既不能干透也不能积水。别放在空调或暖气出风口，空气一干叶缘就发焦卷曲。夜间温度最好不低于 15℃。ASPCA 把竹芋类列为对猫狗无毒。"
+  },
+  "persona": "我的叶子又大又圆，银绿相间的条纹像切开的青苹果。屋里空气一干，我的叶边第一个发焦。",
+  "facts": [
+   "它的学名换过三次属：19 世纪 60 年代以 Maranta orbifolia 之名出现在 Linden 的植物目录里，1982 年被改为肖竹芋属的 Calathea orbifolia，2012 年又随分子研究移入 Goeppertia 属。",
+   "Goeppertia 这个属名纪念德国植物学家兼古生物学家海因里希·格佩特（1800–1884）。属名 1831 年就有了，后来被弃用，直到 2012 年才重新启用，现在有 246 个接受种。",
+   "它是巴西特有种，是大西洋沿岸森林的典型物种。整个竹芋科约有 530 种，八成分布在美洲热带。"
+  ],
+  "kin": {
+   "text": "竹芋科，和孔雀竹芋同属，紫背竹芋、再力花是同科亲戚",
+   "ids": [
+    "calathea",
+    "stromanthe",
+    "thalia"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Goeppertia_orbifolia",
+   "https://en.wikipedia.org/wiki/Goeppertia",
+   "https://en.wikipedia.org/wiki/Marantaceae",
+   "https://www.ipni.org/n/41092-2",
+   "https://www.ipni.org/n/60461168-2",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea"
+  ]
+ },
+ {
+  "id": "hoya",
+  "cn": "球兰",
+  "latin": "Hoya carnosa",
+  "family": "夹竹桃科",
+  "cat": "foliage",
+  "rarity": "common",
+  "alias": [
+   "玉蝶梅",
+   "樱兰",
+   "爬岩板"
+  ],
+  "wiki_en": "Hoya carnosa",
+  "origin": "中国南方（含海南）、台湾、老挝和日本（含琉球群岛）",
+  "season": {
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 1,
+   "diff": 1,
+   "every": 10,
+   "tip": "喜欢明亮的散射光，光线太暗不容易开花。叶子肉质能储水，盆土干透再浇；用掺了珍珠岩、浮石等颗粒的透气土，根部闷湿容易烂。开过花的短花梗第二年还会再开，千万别剪。冬天放在室内，别受冻。ASPCA 把球兰列为对猫狗无毒。"
+  },
+  "persona": "我的花像用蜡捏出来的小星星，一球几十朵，夜里最香。开过花的那根短梗别剪，明年我还从那儿开。",
+  "facts": [
+   "球兰属由罗伯特·布朗在 1810 年描述，属名纪念诺森伯兰公爵的园丁托马斯·霍伊（Thomas Hoy），球兰就是这个属的模式种。如今球兰属已有 500 多种。",
+   "花冠厚实，像瓷器或蜡做的，英文因此叫 porcelain flower、wax plant。一个伞形花序有 10 到 50 朵花，香味在夜里最浓，花蜜多时会往下滴。",
+   "清代吴其濬的《植物名实图考》里把它记作“玉蝶梅”。各地叫法五花八门：福建叫壁梅、雪梅，广东叫爬岩板，广西叫马骝解、铁脚板。"
+  ],
+  "kin": {
+   "text": "夹竹桃科，和爱之蔓同属萝藦亚科，沙漠玫瑰、夹竹桃也在这个科",
+   "ids": [
+    "stringhearts",
+    "adenium",
+    "oleander"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hoya_carnosa",
+   "https://en.wikipedia.org/wiki/Hoya_(plant)",
+   "https://zh.wikipedia.org/zh-cn/球兰",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/wax-plant"
+  ]
+ },
+ {
+  "id": "heartleaf",
+  "cn": "心叶蔓绿绒",
+  "latin": "Philodendron hederaceum",
+  "family": "天南星科",
+  "cat": "foliage",
+  "rarity": "common",
+  "alias": [],
+  "wiki_en": "Philodendron hederaceum",
+  "origin": "中美洲和加勒比地区",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 2,
+   "diff": 1,
+   "every": 6,
+   "tip": "好养，明亮的散射光下长得最快，也能适应较暗的角落，但别晒直射光。土保持微潮，表土干了再浇，别让盆底积水。最低温度约 15℃。可以吊着让它垂下，也可以给它一根柱子攀爬；剪下带节的枝条插在水里就能生根。ASPCA 把它列为对猫狗和马有毒，含不溶性草酸钙，啃咬会导致口腔刺痛肿胀、流口水、呕吐。"
+  },
+  "persona": "我的叶子是一颗颗心形，一边长一边找东西往上爬。放在高处，我也乐意垂下来。",
+  "facts": [
+   "属名 Philodendron 由希腊语 philo（爱）和 dendron（树）组成，意思是“爱树的”：它在野外顺着树干往上爬。",
+   "它是半附生植物，根既能扎进土里，也能悬在空气中。它的旧学名是 Philodendron scandens，并以这个名字获得了英国皇家园艺学会的花园优异奖。",
+   "花市里以 Philodendron micans 之名出售的丝绒叶类型，其实就是它的原变种 var. hederaceum，只是沿用了旧名。成熟植株偶尔会开出白色的佛焰苞。"
+  ],
+  "kin": {
+   "text": "天南星科，和龟背竹、绿萝、春羽、合果芋同科",
+   "ids": [
+    "monstera",
+    "pothos",
+    "philo",
+    "syngonium"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Philodendron_hederaceum",
+   "https://www.iplant.cn/info/Philodendron%20hederaceum",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/heartleaf-philodendron"
+  ]
+ },
+ {
+  "id": "aglaonema",
+  "cn": "斜纹粗肋草",
+  "latin": "Aglaonema commutatum",
+  "family": "天南星科",
+  "cat": "foliage",
+  "rarity": "common",
+  "alias": [
+   "粗肋草"
+  ],
+  "wiki_en": "Aglaonema commutatum",
+  "origin": "菲律宾（吕宋岛中部）和印度尼西亚苏拉威西岛东北部",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 1,
+   "water": 2,
+   "diff": 1,
+   "every": 7,
+   "tip": "很耐阴，适合离窗较远的位置，但别晒直射光。土保持湿润但别积水，施肥宁少勿多。最怕冷：15℃ 以下就可能出现冷害，叶面出现深色、像浸了油一样的斑块，冬天要放在暖和处。抽出的花序可以剪掉，能延长植株寿命。ASPCA 把同属的广东万年青（Chinese evergreen）列为对猫狗和马有毒，含不溶性草酸钙；汁液也可能刺激人的皮肤。"
+  },
+  "persona": "我在热带雨林的树荫下长大，客厅的角落我也不嫌暗。只是冬天别让我挨冻，冷了我的叶子会长出油渍一样的斑。",
+  "facts": [
+   "“粗肋草”这个中文名在植物学上指的是同属的广东万年青（A. modestum）。这一种的正式中文名是斜纹粗肋草，原产菲律宾和苏拉威西岛东北部，英文叫 poison dart plant（毒镖草）。",
+   "粗肋草属植物在亚洲作为带来好运的观赏植物已经栽培了几个世纪，直到 1885 年才被带到英国邱园，进入西方园艺。",
+   "最常见的栽培品种 'Silver Queen'（银皇后）就是它和 A. nitidum 的杂交种，获得了英国皇家园艺学会的花园优异奖。"
+  ],
+  "kin": {
+   "text": "天南星科，和花叶万年青、白掌、金钱树、绿萝同科",
+   "ids": [
+    "dieffenbachia",
+    "peacelily",
+    "zz",
+    "pothos"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aglaonema_commutatum",
+   "https://en.wikipedia.org/wiki/Aglaonema",
+   "https://zh.wikipedia.org/zh-cn/广东万年青",
+   "https://www.iplant.cn/info/Aglaonema%20commutatum",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinese-evergreen"
+  ]
+ },
+ {
+  "id": "swordfern",
+  "cn": "肾蕨",
+  "latin": "Nephrolepis cordifolia",
+  "family": "肾蕨科",
+  "cat": "foliage",
+  "rarity": "common",
+  "alias": [
+   "蜈蚣草",
+   "山鸡蛋",
+   "铁鸡蛋"
+  ],
+  "wiki_en": "Nephrolepis cordifolia",
+  "origin": "印度经东南亚到澳大利亚和太平洋岛屿的热带、亚热带地区，中国南方（含海南、台湾和西藏东南部）也有野生",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 2,
+   "diff": 1,
+   "every": 4,
+   "tip": "喜欢明亮的散射光和湿润的空气，盆土保持微潮，别完全干透。比多数蕨类皮实，地下的小块茎能储水，偶尔忘了浇也缓得过来。长满盆后可以分株。ASPCA 把同属的波士顿蕨和长叶肾蕨（sword fern）列为对猫狗无毒。"
+  },
+  "persona": "我在土里结了一串串小圆球，所以有人叫我山鸡蛋。地上的叶子排得整整齐齐，像一条条蜈蚣。",
+  "facts": [
+   "“肾蕨”这个名字一般认为来自它肾形的孢子囊群（也有说法是来自地下的球茎）。它的根状茎上会长出许多小块茎，各地因此叫它山鸡蛋、铁鸡蛋、盐鸡蛋。",
+   "这些块茎含水多，在野外可以用来补充水分；嫩芽和块茎都能吃。",
+   "它适应力极强，被带到各地后在一些地方成了入侵植物：新西兰把它列入《国家有害植物协议》，禁止销售、栽培和传播；美国佛罗里达州也把它列为入侵物种。"
+  ],
+  "kin": {
+   "text": "和波士顿蕨同属肾蕨属，和鸟巢蕨、铁线蕨同为水龙骨目的蕨类",
+   "ids": [
+    "bostonfern",
+    "birdnest",
+    "maidenhair"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nephrolepis_cordifolia",
+   "https://zh.wikipedia.org/zh-cn/肾蕨",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sword-fern",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/boston-fern"
+  ]
+ },
+ {
+  "id": "ponytail",
+  "cn": "酒瓶兰",
+  "latin": "Beaucarnea recurvata",
+  "family": "天门冬科",
+  "cat": "foliage",
+  "rarity": "common",
+  "alias": [],
+  "wiki_en": "Beaucarnea recurvata",
+  "origin": "墨西哥东部，IUCN 认为现仅见于韦拉克鲁斯州",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 1,
+   "every": 14,
+   "tip": "喜欢充足的阳光，半阴也能适应。膨大的茎基能储水，非常耐旱，土干透再浇；浇多了容易烂根，还会招来粉蚧。不耐霜冻，冬天放在室内。叶尖别剪，换盆时尽量保留全部根系。ASPCA 把它列为对猫狗和马无毒。"
+  },
+  "persona": "我下半身像个酒瓶，里面存着水，旱上几个月也不慌。叫我棕榈是误会，我和芦笋才是一家。",
+  "facts": [
+   "英文叫 ponytail palm（马尾棕），但它和真正的棕榈科没什么关系，属于天门冬科。茎基膨大成储水的“酒瓶”，野外老株的茎基周长可达 14 米。",
+   "它长得极慢，墨西哥登记过树龄约 350 年的植株。植株要长到 10 岁以上才会开花，每朵花直径只有 1.5 毫米，乳白色，密密地挤在近 1 米高的圆锥花序上。",
+   "野生种群因栖息地破坏和采挖而受到威胁，墨西哥国家标准把它列为受威胁物种。它还被列入《濒危野生动植物种国际贸易公约》（CITES）附录 II，国际贸易需要许可证。"
+  ],
+  "kin": {
+   "text": "天门冬科，和香龙血树、虎尾兰、蜘蛛抱蛋同属假叶树亚科，文竹也在这个科",
+   "ids": [
+    "cornplant",
+    "snake",
+    "aspidistra",
+    "asparagusfern"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beaucarnea_recurvata",
+   "https://zh.wikipedia.org/zh-cn/酒瓶兰",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pony-tail"
+  ]
+ },
+ {
+  "id": "bluestar",
+  "cn": "蓝星蕨",
+  "latin": "Phlebodium aureum",
+  "family": "水龙骨科",
+  "cat": "foliage",
+  "rarity": "uncommon",
+  "alias": [
+   "金水龙骨"
+  ],
+  "wiki_en": "Phlebodium aureum",
+  "origin": "美洲热带和亚热带：从美国佐治亚州东南部、佛罗里达，经加勒比地区到南美的委内瑞拉、巴西和巴拉圭",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 2,
+   "diff": 1,
+   "every": 5,
+   "tip": "放在中等或偏弱的散射光下，避免直射光灼伤叶片。最好沿盆边浇水，别直接浇在根状茎上；土稍干一点再浇，长期积水会让根状茎腐烂。有光的浴室、厨房很合适。适宜温度 16–24℃，怕冷。ASPCA 的名录里没有收录它。"
+  },
+  "persona": "我在土面上爬的根状茎披着一层金褐色鳞片，毛茸茸的像兔子脚。叶子是银蓝绿色的，所以花市叫我蓝星。",
+  "facts": [
+   "种加词 aureum 意为“金色的”，指它匍匐根状茎上密生的金褐色鳞片，英文因此叫 golden polypody，也叫 hare-foot fern（兔脚蕨）。花市的“蓝星蕨”是叶色银蓝绿的栽培品种 'Blue Star'。",
+   "它过去叫 Polypodium aureum。医学研究常用它的旧异名 Polypodium leucotomos：临床研究显示，口服这种蕨的提取物能帮皮肤抵御 UVA 和 UVB 的损伤，有人提议把它作为防晒霜之外的辅助防晒手段。",
+   "在野外它很少长在地上，多半附生在热带雨林的树冠或棕榈树上。它是北美和加勒比地区唯一的 Phlebodium 属植物，同属其他种都只产在南美。"
+  ],
+  "kin": {
+   "text": "水龙骨科，和鹿角蕨同科；和波士顿蕨同属水龙骨目",
+   "ids": [
+    "staghorn",
+    "bostonfern"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phlebodium_aureum",
+   "https://www.iplant.cn/info/Phlebodium%20aureum"
+  ]
+ }
+]

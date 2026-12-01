@@ -51,7 +51,12 @@ const typeKey = t => ['花期', '叶色', '果期'].includes(t) ? t : '其他';
 const KEY = 'zhiyu.v1';
 const blank = () => ({ collected: {}, journal: [], garden: [] });
 let S = (() => { try { return Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {}); } catch { return blank(); } })();
-function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); return true; } catch { toast('本地空间不够了，照片没能保存'); return false; } }
+function writeLocal() { try { localStorage.setItem(KEY, JSON.stringify(S)); return true; } catch { toast('本地空间不够了，照片没能保存'); return false; } }
+function save() { stamp(); const ok = writeLocal(); syncSoon(); return ok; }
+// 同步状态单独存：同步码、上次同步时间、每条记录上次的指纹（用来判断改没改）、已上传的照片
+const SYNC_KEY = 'zhiyu.sync';
+const SY = (() => { try { return JSON.parse(localStorage.getItem(SYNC_KEY)) || {}; } catch { return {}; } })();
+const sySave = () => { try { localStorage.setItem(SYNC_KEY, JSON.stringify(SY)); } catch {} };
 
 const API = window.ZHIYU_API || '';
 let SVC = { configured: false, server: false };
@@ -741,30 +746,37 @@ const mine = { f: 'all' };
 const waterLeft = g => g.every - Math.round((today() - parse(g.last)) / DAY);
 const span = (a, b) => Math.max(1, Math.round((parse(b) - parse(a)) / DAY));
 
-function addToGarden(plantId, after) {
-  const p = plantOf(plantId), every = (p.care && p.care.every) || 7;
-  const sh = openSheet(`<h2>正在养${esc(p.cn)}</h2>
-    <p>给它起个名字。${p.care ? `按它的习性，默认 ${every} 天提醒一次浇水` : `图鉴里还没有它的家养建议，先按 ${every} 天提醒一次浇水`}，可以改。</p>
-    <div class="field"><label>昵称</label><input id="gName" value="${esc(p.cn)}"></div>
+function addToGarden(plantId, after, custom = '') {
+  const p = plantOf(plantId), every = (p && p.care && p.care.every) || 7, name = p ? p.cn : custom;
+  const sh = openSheet(`<h2>正在养${esc(name)}</h2>
+    <p>${!p ? `图鉴里还没有它，也可以先养着记下来。默认 ${every} 天提醒一次浇水，可以改。` : p.care ? `按它的习性，默认 ${every} 天提醒一次浇水，可以改。` : `图鉴里还没有它的家养建议，先按 ${every} 天提醒一次浇水，可以改。`}</p>
+    <div class="field"><label>昵称</label><input id="gName" value="${esc(name)}"></div>
     <div class="field"><label>几天浇一次</label><input id="gEvery" type="number" min="1" value="${every}"></div>
+    <label class="g-pic" id="gPicL"><input type="file" accept="image/*" id="gPic" hidden><span class="g-pic-ph" id="gPicPh">${ic('img')}</span><span><b>配一张自己的照片</b><small>选填 · 不配就用${p && p.photo ? '图鉴照片' : '名字的第一个字'}</small></span></label>
     <button class="btn spot" id="gOk">${ic('pot')}加进「正在养」</button>`);
-  $('#gOk', sh).onclick = () => {
-    const d = iso(today());
-    S.garden.push({ gid: Date.now().toString(36), plantId, name: $('#gName', sh).value.trim() || p.cn, every: Math.max(1, +$('#gEvery', sh).value || every), last: d, log: [d], added: d, status: 'growing' });
-    save(); closeSheet(); toast(`<b>${esc(p.cn)}</b> 已加进「正在养」`); after && after(); rerender();
+  let file = null;
+  $('#gPic', sh).onchange = e => { file = e.target.files[0] || null; if (file) $('#gPicPh', sh).innerHTML = `<img src="${URL.createObjectURL(file)}" alt="">`; };
+  $('#gOk', sh).onclick = async () => {
+    const d = iso(today()), gid = Date.now().toString(36);
+    const g = { gid, plantId: p ? p.id : null, name: $('#gName', sh).value.trim() || name, every: Math.max(1, +$('#gEvery', sh).value || every), last: d, log: [d], added: d, status: 'growing' };
+    if (file) { try { const cv = await loadCanvas(file, 1400); await PHOTOS.put('g:' + gid, await toBlob(cv, .86)); g.pic = true; } catch { toast('照片没存上，先不配图'); } }
+    S.garden.push(g); save(); closeSheet(); toast(`<b>${esc(g.name)}</b> 已加进「正在养」`); after && after(); rerender();
   };
 }
 
-// 选一种自己在养的植物：全部 251 种都能搜，适合家养的排前面
+// 选一种自己在养的植物：图鉴里的全部植物都能搜，适合家养的排前面
 function pickHomePlant() {
   const all = [...PLANTS].sort((a, b) => (b.home ? 1 : 0) - (a.home ? 1 : 0));
-  const sh = openSheet(`<h2>你在养哪一种？</h2><p>输入名字、别名或学名。可以按家养习惯排序，适合家养的排在前面。</p>
+  const sh = openSheet(`<h2>你在养哪一种？</h2><p>输入名字、别名或学名，适合家养的排在前面。图鉴里没有的，也可以直接用你写的名字加进来。</p>
     <div class="field"><input id="pkQ" placeholder="比如：桂花、龟背竹、Monstera" autocomplete="off"></div>
-    <p class="note" id="pkN"></p><div class="pick" id="pkList"></div>`);
+    <div class="note pk-n" id="pkN"></div><div class="pick" id="pkList"></div>`);
   const draw = q => {
     const k = norm(q);
     const list = k ? all.filter(p => [p.cn, p.latin, ...(p.alias || [])].some(s => norm(s).includes(k))) : all.filter(p => p.home).slice(0, 24);
-    $('#pkN', sh).textContent = k ? (list.length ? `找到 ${list.length} 种` : '图鉴里没有找到，可以换个叫法试试。') : '常见的家养植物';
+    const exact = list.some(p => [p.cn, ...(p.alias || [])].some(s => norm(s) === k));
+    $('#pkN', sh).innerHTML = (k && !exact ? `<button class="pk-own" id="pkOwn">${ic('plus')}<span>图鉴里${list.length ? '没有完全对上的' : '没有'}，就叫「<b>${esc(q.trim())}</b>」加进来</span></button>` : '')
+      + `<span>${k ? (list.length ? `图鉴里找到 ${list.length} 种相近的` : '') : '常见的家养植物'}</span>`;
+    const own = $('#pkOwn', sh); if (own) own.onclick = () => addToGarden(null, null, q.trim());
     $('#pkList', sh).innerHTML = list.slice(0, 48).map(p => `<button data-pk="${p.id}">${p.photo ? `<img src="${p.photo.src}" alt="" loading="lazy">` : ''}${esc(p.cn)}${p.home ? '' : '<small class="pk-out">户外为主</small>'}</button>`).join('');
     $$('[data-pk]', sh).forEach(b => b.onclick = () => addToGarden(b.dataset.pk));
   };
@@ -785,7 +797,7 @@ function mineCard(g, i) {
     acts = `<div class="card-acts"><button data-again="${g.gid}">又养上了</button></div>`;
   }
   return `<div class="item hov sr mc" data-id="${g.gid}" style="transition-delay:${(i % 4) * 60}ms">
-    <div class="ph">${img(p)}<span class="st st-${g.status === 'past' ? 'past' : 'growing'}">${g.status === 'past' ? '养过' : '正在养'}</span></div>
+    <div class="ph">${gImg(g)}<span class="st st-${g.status === 'past' ? 'past' : 'growing'}">${g.status === 'past' ? '养过' : '正在养'}</span></div>
     <div class="cap"><span class="fig">${fig}</span><h4>${esc(g.name)}</h4><p>${sub}</p>${acts}</div></div>`;
 }
 
@@ -821,6 +833,15 @@ function renderMine() {
   const deck = !counts.all ? '遇见的、正在养的、养过的植物，都记在这里。'
     : due.length ? `今天有 ${due.length} 盆等着喝水：${due.map(g => esc(g.name)).join('、')}。`
     : J.length ? `手记已经写到第 ${J.length} 页。` : `正在养的 ${growing.length} 盆今天都喝饱了。`;
+  // 一种植物只出现一次：在养的排最前，然后养过的，最后是只遇见过的
+  const keyOf = x => x.plantId || 'n:' + (x.name || '').trim();
+  const seen = new Set(), sheet = [];
+  [...growing, ...past].forEach(g => { const k = keyOf(g); if (!seen.has(k)) { seen.add(k); sheet.push({ g, k: g.status }); } });
+  const linked = new Set(G.map(g => g.jid).filter(Boolean));
+  J.forEach(j => { const k = keyOf(j); if (linked.has(j.jid) || (j.name && seen.has(k))) return; seen.add(k); sheet.push({ j, k: 'met' }); });
+  const csHTML = !sheet.length ? '' : `<section class="cs"><div class="grp-h"><h3>一览</h3><span>${sheet.length} 种 · 在养 ${growing.length} · 养过 ${past.length} · 遇见 ${sheet.filter(x => x.k === 'met').length}</span></div>
+    <div class="cs-grid">${sheet.map(({ g, j, k }) => `<button class="cs-i cs-${k}" ${g ? `data-g="${g.gid}"` : `data-csj="${j.jid}"`}>
+      <span class="ph">${g ? gImg(g) : jImg(j, jName(j))}</span><span class="cs-n">${esc(g ? g.name : jName(j))}</span><span class="cs-k">${{ growing: '在养', past: '养过', met: '遇见' }[k]}</span></button>`).join('')}</div></section>`;
   const gridSec = (title, en, list) => `<section class="mine-sec"><div class="grp-h"><h3>${title}</h3><span>${list.length} ${en}</span></div><div class="grid4">${list.map(mineCard).join('')}</div></section>`;
 
   $('#v-mine').innerHTML = `
@@ -830,11 +851,12 @@ function renderMine() {
     <div class="statline"><div><b>${counts.met}</b><span>页遇见手记</span></div><div><b>${counts.growing}</b><span>盆正在养</span></div><div><b>${counts.past}</b><span>种养过</span></div><div><b>${Math.round(got / PLANTS.length * 100)}%</b><span>图鉴完成 · ${got}/${PLANTS.length}</span></div></div>
     ${due.length ? `<section class="due"><div class="grp-h"><h3>今天要浇水</h3><span>${due.length} pots</span></div>
       <div class="g-list">${due.map(g => { const p = plantOf(g.plantId); const left = waterLeft(g);
-        return `<div class="gl"><div class="ph" data-open="${p.id}">${img(p)}</div><div><span class="fig">${NO(p)}</span><h3>${esc(g.name)}</h3>
-          <div class="sp">${esc(p.cn)} · 每 ${g.every} 天浇水</div><span class="when due">${left < 0 ? `已经晚了 ${-left} 天` : '今天该浇水了'}</span></div>
+        return `<div class="gl"><div class="ph" data-g="${g.gid}">${gImg(g)}</div><div><span class="fig">${p ? NO(p) : '图鉴外'}</span><h3>${esc(g.name)}</h3>
+          <div class="sp">${p ? esc(p.cn) + ' · ' : ''}每 ${g.every} 天浇水</div><span class="when due">${left < 0 ? `已经晚了 ${-left} 天` : '今天该浇水了'}</span></div>
           <button class="wbtn" data-w="${g.gid}" title="记录一次浇水">${ic('drop')}</button></div>`; }).join('')}</div></section>` : ''}
     <div class="bar-f" style="margin-top:56px"><div class="tabs">${[['all', '全部'], ['met', '遇见手记'], ['growing', '正在养'], ['past', '养过']].map(([k, n]) =>
         `<button class="${f === k ? 'on' : ''}" data-mf="${k}">${n}<sup>${counts[k]}</sup></button>`).join('')}</div></div>
+    ${f === 'all' ? csHTML : ''}
     ${f === 'all' || f === 'met' ? journalHTML(J, nos) : ''}
     ${(f === 'all' || f === 'growing') && growing.length ? gridSec('正在养', 'pots', growing) : ''}
     ${(f === 'all' || f === 'past') && past.length ? gridSec('养过', 'plants', past) : ''}
@@ -852,7 +874,9 @@ function renderMine() {
     g.status = 'past'; g.ended = iso(today()); save(); toast(`<b>${esc(g.name)}</b> 移到了「养过」`); rerender(); });
   $$('[data-again]', v).forEach(b => b.onclick = e => { e.stopPropagation(); const g = findG(b.dataset.again);
     g.status = 'growing'; delete g.ended; g.last = iso(today()); save(); toast(`<b>${esc(g.name)}</b> 回到了「正在养」`); rerender(); });
-  $$('.mc', v).forEach(el => el.onclick = () => { const g = findG(el.dataset.id); if (g) openDetail(g.plantId); });
+  $$('.mc', v).forEach(el => el.onclick = () => { const g = findG(el.dataset.id); if (g) openGarden(g); });
+  $$('[data-g]', v).forEach(el => el.onclick = () => { const g = findG(el.dataset.g); if (g) openGarden(g); });
+  $$('[data-csj]', v).forEach(el => el.onclick = () => { const j = S.journal.find(x => x.jid === el.dataset.csj); if (j) openEntry(j); });
 }
 
 const RENDER = { home: renderHome, atlas: renderAtlas, calendar: renderCalendar, mine: renderMine };
@@ -864,13 +888,16 @@ async function openSettings() {
     <div class="sec-t">AI 小助手</div>
     ${SVC.public || API ? `<p class="p">看图猜名、遇见笔记和 AI 查询由 DeepSeek 提供。为了控制费用，每人每天可以用 ${SVC.per_ip || 10} 次，每用一项算一次。</p>
       <div class="status-line"><i class="${SVC.remaining ? 'ok' : ''}"></i>${SVC.down ? 'AI 小助手暂时在休息' : `今天还可以用 ${SVC.remaining} 次`}</div>
-      <p class="note">照片只会发给 DeepSeek 用来猜名字、写笔记，不会保存在服务器上。你的遇见手记、照片和植物记录都只存在你自己的浏览器里。</p>`
+      <p class="note">照片只会发给 DeepSeek 用来猜名字、写笔记，DeepSeek 不保存。${SY.sid ? '开启同步后，你的手记、照片和植物记录会通过加密连接存到植遇在阿里云上的存储里，只有拿着同步码的设备能读到。' : '没开同步时，你的遇见手记、照片和植物记录只存在这个浏览器里。'}</p>`
     : `<p class="p">AI 功能使用 DeepSeek 的 deepseek-flash，按用量计费。Key 只保存在这台电脑的本地服务里，网页读不到。</p>
       <div class="status-line"><i class="${SVC.configured ? 'ok' : ''}"></i>${!SVC.server ? '没有连上本地服务' : SVC.configured ? (SVC.from_env ? 'AI 已开启（Key 来自系统环境变量）' : 'AI 已开启') : '未配置：AI 功能关闭，记录照常可用'}</div>
       ${SVC.server && !SVC.from_env ? `<div class="field"><label>DEEPSEEK API KEY</label><input id="sKey" type="password" placeholder="${SVC.configured ? '已保存，输入新的可替换' : 'sk-…'}"></div><button class="btn ink" id="sSave">保存</button>` : ''}`}
+    <div class="sec-t">多设备同步</div>
+    ${syncHTML()}
     <div class="sec-t">体验数据</div>
     <button class="opt" id="sDemo"><span class="oi">${ic('spark')}</span><span><b>载入示例数据</b><small>放几条遇见记录和几盆在养的植物</small></span></button>
-    <button class="opt" id="sClear"><span class="oi">${ic('close')}</span><span><b>清空本地数据</b><small>图鉴点亮、遇见手记（含照片）和在养的记录都会清空</small></span></button>`);
+    <button class="opt" id="sClear"><span class="oi">${ic('close')}</span><span><b>清空本地数据</b><small>${SY.sid ? '清空这台设备上的记录并停止同步，其他设备不受影响' : '图鉴点亮、遇见手记（含照片）和在养的记录都会清空'}</small></span></button>`);
+  bindSync(sh);
   const sv = $('#sSave', sh);
   if (sv) sv.onclick = async () => {
     const key = $('#sKey', sh).value.trim(); if (!key && SVC.configured) return closeSheet();
@@ -879,7 +906,7 @@ async function openSettings() {
     $('#svcDot').classList.toggle('ok', SVC.configured); closeSheet(); toast(SVC.configured ? '已保存，<b>AI</b> 已开启' : '已清除 Key');
   };
   $('#sDemo', sh).onclick = () => { loadSample(); closeSheet(); toast('示例数据已载入'); rerender(); };
-  $('#sClear', sh).onclick = () => { if (confirm('确定清空图鉴点亮、遇见手记和在养的植物？照片也会一起删掉。')) { S.journal.forEach(j => j.pic && PHOTOS.del(j.jid)); S = blank(); save(); closeSheet(); rerender(); toast('已清空'); } };
+  $('#sClear', sh).onclick = () => { if (confirm('确定清空图鉴点亮、遇见手记和在养的植物？照片也会一起删掉。')) { S.journal.forEach(j => j.pic && PHOTOS.del(j.jid)); S.garden.forEach(g => g.pic && PHOTOS.del('g:' + g.gid)); stopSync(); S = blank(); save(); closeSheet(); rerender(); toast('已清空'); } };
 }
 function loadSample() {
   const t = today(), ago = n => iso(new Date(t - n * DAY));
@@ -917,17 +944,163 @@ const PHOTOS = (() => {
     url: k => urls[k] ? Promise.resolve(urls[k]) : run('readonly', s => s.get(k)).then(b => b ? (urls[k] = URL.createObjectURL(b)) : ''),
     cached: k => urls[k] || '',
     del: k => run('readwrite', s => s.delete(k)).then(() => forget(k)).catch(() => {}),
+    blob: k => run('readonly', s => s.get(k)),
   };
 })();
+// ───────────────────────── 多设备同步（扫码配对，不用注册）
+// 每条遇见手记、每盆植物各自带一个修改时间 u；两边合并时同一条取较新的，删掉的留一个删除记号。
+const fp = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); };
+const itemsOf = st => [...(st.journal || []).map(j => ['j:' + j.jid, j]), ...(st.garden || []).map(g => ['g:' + g.gid, g])];
+const printOf = it => { const { u, ...rest } = it; return fp(JSON.stringify(rest)); };
+function stamp() {
+  if (!SY.sid) return;
+  const now = Date.now(), prev = SY.snap || {}, next = {};
+  itemsOf(S).forEach(([id, it]) => { const h = printOf(it); if (prev[id] ? prev[id] !== h : !it.u) it.u = now; next[id] = h; });
+  Object.keys(prev).forEach(id => { if (!(id in next)) (S.del = S.del || {})[id] = now; });
+  SY.snap = next; sySave();
+}
+const reSnap = () => { SY.snap = Object.fromEntries(itemsOf(S).map(([id, it]) => [id, printOf(it)])); sySave(); };
+function mergeState(a, b) {
+  const del = { ...(b.del || {}) };
+  Object.entries(a.del || {}).forEach(([k, t]) => { del[k] = Math.max(del[k] || 0, t); });
+  const list = (la, lb, idk, pre) => {
+    const m = new Map();
+    [...(lb || []), ...(la || [])].forEach(it => { const o = m.get(it[idk]); if (!o || (it.u || 0) >= (o.u || 0)) m.set(it[idk], it); });
+    return [...m.values()].filter(it => !(del[pre + it[idk]] && del[pre + it[idk]] >= (it.u || 0)));
+  };
+  const collected = { ...(b.collected || {}) };
+  Object.entries(a.collected || {}).forEach(([k, v]) => { const o = collected[k]; if (!o || (v.date || '') < (o.date || '')) collected[k] = v; });
+  return { ...b, ...a, del, collected, journal: list(a.journal, b.journal, 'jid', 'j:').sort(byNewest), garden: list(a.garden, b.garden, 'gid', 'g:') };
+}
+async function syPost(path, body) {
+  const res = await fetch(API + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sid: SY.sid, ...body }) });
+  if (!res.ok) { let m = ''; try { m = (await res.json()).message; } catch {} throw new Error(m || `同步服务没有响应（${res.status}）`); }
+  return res;
+}
+const blobB64 = b => new Promise((ok, no) => { const fr = new FileReader(); fr.onload = () => ok(String(fr.result).split(',')[1]); fr.onerror = no; fr.readAsDataURL(b); });
+let syBusy = null, syAgain = false, syTimer = 0;
+function syncSoon(ms = 2500) { if (!SY.sid) return; clearTimeout(syTimer); syTimer = setTimeout(() => syncNow(), ms); }
+function syncNow(loud = false) {
+  if (!SY.sid) return Promise.resolve();
+  if (syBusy) { syAgain = true; return syBusy; }
+  syBusy = (async () => {
+    try {
+      stamp();
+      const remote = (await (await syPost('/api/sync/get', {})).json()).state;
+      const before = JSON.stringify(S), had = itemsOf(S);
+      if (remote) S = mergeState(S, remote);
+      // 别的设备删掉的记录，本机的照片也一起删
+      const left = new Set(itemsOf(S).map(([id]) => id));
+      had.forEach(([id, it]) => { if (!left.has(id) && it.pic) PHOTOS.del(id[0] === 'j' ? it.jid : 'g:' + it.gid); });
+      reSnap(); writeLocal();
+      const now = JSON.stringify(S);
+      if (!remote || JSON.stringify(remote) !== now) await syPost('/api/sync/put', { state: S });
+      SY.at = Date.now(); SY.err = ''; sySave();
+      if (now !== before) rerender();
+      await syncPhotos();
+      if (loud) toast('已同步');
+    } catch (e) { SY.err = e.message || '同步失败'; sySave(); if (loud) toast(esc(SY.err)); }
+    finally { syBusy = null; drawSync(); if (syAgain) { syAgain = false; syncSoon(800); } }
+  })();
+  return syBusy;
+}
+// 照片：本机有、云端还没有的上传；记录里有、本机没有的下载
+async function syncPhotos() {
+  const keys = [...S.journal.filter(j => j.pic).map(j => j.jid), ...S.garden.filter(g => g.pic).map(g => 'g:' + g.gid)];
+  SY.up = SY.up || {}; let got = 0;
+  for (const k of keys) {
+    if (SY.up[k] || !SY.sid) continue;
+    const b = await PHOTOS.blob(k).catch(() => null);
+    if (b) await syPost('/api/sync/photo/put', { key: k, image: await blobB64(b) });
+    else {
+      const res = await fetch(API + '/api/sync/photo/get', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sid: SY.sid, key: k }) });
+      if (!res.ok) continue;
+      await PHOTOS.put(k, await res.blob()); got++;
+    }
+    SY.up[k] = 1; sySave();
+  }
+  if (got) hydrate(document.body);
+}
+const newSid = () => { const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567', b = crypto.getRandomValues(new Uint8Array(26)); return [...b].map(x => A[x % 32]).join(''); };
+const sidFmt = s => s.match(/.{1,4}/g).join(' ');
+const sidClean = s => String(s || '').toUpperCase().replace(/[^A-Z2-7]/g, '');
+const pairLink = () => `${location.origin}${location.pathname}#pair=${SY.sid}`;
+function startSync(sid) {
+  Object.keys(SY).forEach(k => delete SY[k]);
+  SY.sid = sid; SY.snap = {}; SY.up = {}; sySave();
+  return syncNow(true);
+}
+function stopSync() { Object.keys(SY).forEach(k => delete SY[k]); sySave(); clearTimeout(syTimer); }
+const ago = t => { const s = (Date.now() - t) / 1000; return s < 60 ? '刚刚' : s < 3600 ? `${Math.floor(s / 60)} 分钟前` : s < 86400 ? `${Math.floor(s / 3600)} 小时前` : `${Math.floor(s / 86400)} 天前`; };
+function drawSync() {
+  const el = $('#syStat'); if (!el) return;
+  const pics = S.journal.filter(j => j.pic).length + S.garden.filter(g => g.pic).length;
+  el.innerHTML = `<i class="${SY.err ? '' : 'ok'}"></i>${syBusy ? '正在同步…' : SY.err ? `没同步上：${esc(SY.err)}` : SY.at ? `上次同步 ${ago(SY.at)}` : '还没同步过'}　·　${S.journal.length} 页手记 · ${S.garden.length} 盆植物 · ${pics} 张照片`;
+}
+function syncHTML() {
+  if (!SY.sid) return `<p class="p">手机上记的，电脑上也能看到。不用注册：在一台设备上开启同步，再用另一台设备扫码，两边的手记、照片和在养的植物就会自动保持一致。</p>
+    ${!SVC.sync ? `<div class="status-line"><i></i>同步服务还没开通</div>` : `<div class="sy-acts"><button class="btn ink" id="syOn">${ic('turn')}开启同步</button><button class="ul" id="syJoin">已有同步码？输入同步码</button></div>`}`;
+  return `<div class="sy-box"><div class="sy-qr">${QR.svg(pairLink())}</div>
+      <div class="sy-r"><p class="p">用另一台设备的相机扫这个码；电脑上没有相机的话，在电脑的设置里输入下面的同步码。</p>
+        <code class="sy-code">${sidFmt(SY.sid)}</code>
+        <div class="status-line" id="syStat"></div>
+        <div class="sy-acts"><button class="ul" id="syNow">立即同步</button><button class="ul" id="syCopy">复制同步链接</button><button class="ul" id="syOff">这台设备停止同步</button></div></div></div>
+    <p class="note">同步码就是钥匙：拿到它的人能看到和修改你的记录，只在自己的设备之间用，别发给别人。</p>`;
+}
+function bindSync(sh) {
+  const on = $('#syOn', sh), join = $('#syJoin', sh), now = $('#syNow', sh), copy = $('#syCopy', sh), off = $('#syOff', sh);
+  if (on) on.onclick = async () => { on.disabled = true; await startSync(newSid()); openSettings(); };
+  if (join) join.onclick = () => joinSheet();
+  if (now) now.onclick = () => syncNow(true);
+  if (copy) copy.onclick = async () => { try { await navigator.clipboard.writeText(pairLink()); toast('同步链接已复制，在另一台设备上打开'); } catch { toast('复制失败，可以手动输入同步码'); } };
+  if (off) off.onclick = () => { if (confirm('这台设备停止同步？本机的记录会留着，其他设备不受影响。')) { stopSync(); openSettings(); toast('这台设备已停止同步'); } };
+  drawSync();
+}
+function joinSheet(code = '') {
+  const sh = openSheet(`<h2>输入同步码</h2><p>在已经开启同步的那台设备上，打开「设置 → 多设备同步」，就能看到 26 位同步码。</p>
+    <div class="field"><label>同步码</label><input id="syIn" value="${esc(code)}" placeholder="ABCD EFGH …" autocomplete="off" autocapitalize="characters" spellcheck="false"></div>
+    <p class="note" id="syMsg">这台设备上已有的记录不会丢，会和另一台设备的合在一起。</p>
+    <button class="btn ink" id="syGo">${ic('turn')}加入同步</button>`);
+  $('#syGo', sh).onclick = async () => {
+    const sid = sidClean($('#syIn', sh).value);
+    if (sid.length !== 26) { $('#syMsg', sh).textContent = `同步码是 26 位，现在是 ${sid.length} 位，再核对一下。`; return; }
+    $('#syGo', sh).disabled = true; $('#syMsg', sh).textContent = '正在连接…';
+    await startSync(sid);
+    if (SY.err) { $('#syMsg', sh).textContent = SY.err; $('#syGo', sh).disabled = false; stopSync(); return; }
+    closeSheet(); toast(`已加入同步 · ${S.journal.length} 页手记、${S.garden.length} 盆植物`);
+  };
+}
+// 扫码打开的链接带着 #pair=同步码
+const PAIR = (() => { const m = location.hash.match(/pair=([A-Za-z2-7]{26})/); if (m) history.replaceState(null, '', location.pathname + location.search); return m ? sidClean(m[1]) : ''; })();
+function askPair() {
+  if (!PAIR) return;
+  if (SY.sid === PAIR) return toast('这台设备已经在同步了');
+  const sh = openSheet(`<h2>把这台设备加入同步？</h2>
+    <p>加入后，这台设备和另一台设备上的遇见手记、照片、在养的植物会合在一起，以后自动保持一致。${SY.sid ? '这台设备现在用的是另一个同步码，加入后会换成新的。' : ''}</p>
+    <button class="btn ink" id="pjGo">${ic('turn')}加入同步</button><button class="btn out" id="pjNo" style="margin-top:10px">先不了</button>`);
+  $('#pjNo', sh).onclick = closeSheet;
+  $('#pjGo', sh).onclick = async () => { $('#pjGo', sh).disabled = true; await startSync(PAIR); closeSheet();
+    toast(SY.err ? esc(SY.err) : `已加入同步 · ${S.journal.length} 页手记、${S.garden.length} 盆植物`); if (SY.err) stopSync(); };
+}
+addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') syncSoon(300); });
+setInterval(() => { if (document.visibilityState === 'visible') syncSoon(0); }, 90000);
+
 const pad3 = n => String(n).padStart(3, '0');
 const ymd = d => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
 const jPhoto = j => j.photo || (j.pic ? PHOTOS.cached(j.jid) : '');
 // 遇见记录的照片：自己拍的优先，IndexedDB 里的异步取出后再填进 <img>
 const jImg = (j, alt = '') => {
-  if (!j.photo && !j.pic) return img(plantOf(j.plantId));
+  if (!j.photo && !j.pic) return plantOf(j.plantId) ? img(plantOf(j.plantId)) : `<div class="noimg">${esc((j.name || '?')[0])}</div>`;
   const src = jPhoto(j);
   return `<span class="lz" style="background:#20261f"><img ${src ? `src="${src}"` : ''} ${!j.photo ? `data-jp="${j.jid}"` : ''} alt="${esc(alt)}" onload="this.classList.add('ok')"></span>`;
 };
+// 自己存在 IndexedDB 里的照片：先占位，hydrate() 再异步填进去
+const ownImg = (key, alt = '') => { const src = PHOTOS.cached(key); return `<span class="lz" style="background:#20261f"><img ${src ? `src="${src}"` : ''} data-jp="${key}" alt="${esc(alt)}" onload="this.classList.add('ok')"></span>`; };
+const gJournal = g => g.jid && S.journal.find(j => j.jid === g.jid);
+const gImg = g => { const j = gJournal(g), p = plantOf(g.plantId);
+  return g.pic ? ownImg('g:' + g.gid, g.name) : j && (j.photo || j.pic) ? jImg(j, g.name) : p ? img(p) : `<div class="noimg">${esc((g.name || '?')[0])}</div>`; };
+// 点开在养的植物：图鉴里有就打开图鉴页，否则打开当初那页遇见手记
+const openGarden = g => { const p = plantOf(g.plantId), j = gJournal(g); if (p) openDetail(p.id); else if (j) openEntry(j); else toast(`<b>${esc(g.name)}</b> 不在图鉴里，记一次遇见时勾上「我在养」，就会有自己的一页`); };
 function hydrate(root) {
   $$('img[data-jp]', root).forEach(im => { if (im.getAttribute('src')) return; PHOTOS.url(im.dataset.jp).then(u => { if (u) im.src = u; }).catch(() => {}); });
 }
@@ -1012,6 +1185,7 @@ async function compose(file) {
         <div id="cGuessBox"></div>
         <div class="field"><label>在哪儿遇见的 · 选填</label><input id="cPlace" placeholder="比如：小区门口、西湖边" maxlength="30"></div>
         <div class="field"><label>写一句 · 选填</label><input id="cNote" placeholder="比如：先闻到香味，才找到它" maxlength="80"></div>
+        <label class="cmp-own"><input type="checkbox" id="cOwn"><span class="sw"><i></i></span><span><b>这是我自己在养的</b><small>同时加进「正在养」，按时提醒浇水</small></span></label>
       </div>
     </div>
     <div class="a-actions"><button class="btn ink" id="cBind">${ic('book')}装订成页</button></div>`);
@@ -1062,8 +1236,15 @@ async function compose(file) {
     }
     ov.close();
     const saved = record(j);
+    let owned = '';
+    if ($('#cOwn', el).checked) {
+      const had = p && S.garden.find(g => g.plantId === p.id && g.status !== 'past');
+      if (had) { if (!had.pic && !had.jid) had.jid = j.jid; owned = '，它本来就在「正在养」里'; }
+      else { const dd = iso(d); S.garden.push({ gid: Date.now().toString(36), plantId: p ? p.id : null, name: j.name || jName(j), every: (p && p.care && p.care.every) || 7, last: dd, log: [dd], added: dd, status: 'growing', jid: j.jid }); owned = ' · 也加进了「正在养」'; }
+      save();
+    }
     closeArticle(el); rerender(); openEntry(saved);
-    toast(err ? `这一页装订好了，笔记没写成：${esc(err)}` : first ? `装订好了 · 图鉴点亮了 <b>${esc(p.cn)}</b>` : `装订好了 · No. ${no}`);
+    toast(err ? `这一页装订好了，笔记没写成：${esc(err)}` : (first ? `装订好了 · 图鉴点亮了 <b>${esc(p.cn)}</b>` : `装订好了 · No. ${no}`) + owned);
   };
 }
 // 装订中的遮罩：可以跳过笔记直接装订
@@ -1175,11 +1356,12 @@ async function shareCard(j) {
   const p = plantOf(j.plantId), no = pad3(entryNo(j)), d = parse(j.date), term = j.term || solar(d).cur;
   toast('正在排版…');
   const src = jPhoto(j) || (j.pic ? await PHOTOS.url(j.jid).catch(() => '') : '') || (p && p.photo && p.photo.src);
-  try { await Promise.all([document.fonts.load('50px "Zhiyu Logo"', '植遇'), document.fonts.ready]); } catch {}
+  try { const txt = [j.name, j.story, j.note, j.place, p && p.persona, '植遇遇见手记'].filter(Boolean).join('');
+    await Promise.all([document.fonts.load('50px "Zhiyu Logo"', '植遇'), document.fonts.load('300 50px "ZY Serif"', txt), document.fonts.load('400 50px "ZY Serif"', txt), document.fonts.ready]); } catch {}
   let im = null; try { im = src ? await loadImg(src) : null; } catch {}
   const W = 1080, H = 1440, M = 72, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
   const x = cv.getContext('2d');
-  const SERIF = '"Songti SC", "STSong", "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", serif', SANS = '"PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif';
+  const SERIF = '"ZY Serif", "Songti SC", "STSong", "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", serif', SANS = '"PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif';
   const LAT = '"Hoefler Text", "Baskerville", Georgia, serif';
   x.fillStyle = '#F4F5F1'; x.fillRect(0, 0, W, H);
   x.fillStyle = '#111311'; x.textBaseline = 'alphabetic';
@@ -1397,8 +1579,20 @@ function renderFoot() {
 // ───────────────────────── 启动
 masthead();
 renderFoot();
+// 图鉴后来收录了的植物：自己写名字加进来的在养/遇见记录，名字对得上就自动关联
+(() => {
+  let n = 0;
+  [...S.garden, ...S.journal].forEach(x => {
+    if (x.plantId || !x.name) return;
+    const p = matchPlant(x.name); if (!p) return;
+    x.plantId = p.id; n++;
+    if (x.jid) { x.latin = x.latin || p.latin; x.family = x.family || p.family; x.cat = x.cat || p.cat; if (!S.collected[p.id]) S.collected[p.id] = { date: x.date, place: x.place || '' }; }
+  });
+  if (n) save();
+})();
 refreshSvc();
 go('home');
+if (PAIR) setTimeout(askPair, 900); else syncSoon(1200);
 // 开场结束后才放封面的入场动画
 (window.M ? M.intro : f => f())(() => { document.documentElement.classList.add('ready'); });
 })();

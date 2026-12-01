@@ -1,0 +1,644 @@
+[
+ {
+  "id": "lemongrass",
+  "cn": "柠檬草",
+  "latin": "Cymbopogon citratus",
+  "family": "禾本科",
+  "cat": "herb",
+  "rarity": "uncommon",
+  "alias": [
+   "香茅",
+   "柠檬香茅",
+   "香茅草"
+  ],
+  "wiki_en": "Cymbopogon citratus",
+  "origin": "南亚至东南亚海岛",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 2,
+   "diff": 1,
+   "every": 3,
+   "tip": "要全日照，每天最好晒 6 到 8 小时。它不耐霜冻，长期低于 10℃ 就容易受伤，冬天要搬进室内。叶缘锋利，修剪时戴手套。ASPCA 把柠檬草列为对猫狗有毒，误食会引起肠胃不适。"
+  },
+  "persona": "我是一丛草，不是柠檬树。掐一片叶子揉一揉，柠檬味就出来了，那是我叶子里的柠檬醛。",
+  "facts": [
+   "它的柠檬味主要来自柠檬醛：柠檬草油里柠檬醛占 65% 到 85%，此外还有月桂烯、香茅醛、芳樟醇和香叶醇。它其实是禾本科的草，和柠檬没有亲缘关系。",
+   "在泰国它叫 takhrai，是冬阴功汤（tom yam）少不了的材料；在菲律宾，人们用它的叶子给烤乳猪和烤鸡增香。晒干的叶子泡茶，有柠檬汁的味道，但几乎不酸。",
+   "养蜂人有时把柠檬草油放进诱蜂箱，用来招引分出来的蜂群。属名 Cymbopogon 由希腊语\"船\"和\"胡须\"组成，说的是多数种类毛茸茸的小穗从船形的佛焰苞里伸出来。"
+  ],
+  "kin": {
+   "text": "禾本科香茅属，和水稻、小麦、白茅同科；提炼香茅油的亚香茅是它的同属亲戚",
+   "ids": [
+    "rice",
+    "wheat",
+    "maize",
+    "cogon"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cymbopogon_citratus",
+   "https://en.wikipedia.org/wiki/Cymbopogon",
+   "https://zh.wikipedia.org/wiki/香茅屬",
+   "https://www.iplant.cn/info/Cymbopogon%20citratus",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon-grass",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:396896-1"
+  ]
+ },
+ {
+  "id": "thyme",
+  "cn": "百里香",
+  "latin": "Thymus vulgaris",
+  "family": "唇形科",
+  "cat": "herb",
+  "rarity": "uncommon",
+  "alias": [
+   "普通百里香",
+   "庭院百里香"
+  ],
+  "wiki_en": "Thymus vulgaris",
+  "origin": "欧洲西南部至意大利南部",
+  "season": {
+   "months": [
+    5,
+    6
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 2,
+   "every": 7,
+   "tip": "要充足的阳光和排水好的土，盆土干透再浇，最怕闷湿。花后修剪一次，株形更紧凑；剪下的枝条扦插就能生根。ASPCA 把它列为对猫狗无毒。"
+  },
+  "persona": "我只有十几到三十厘米高，叶子比米粒大不了多少，香味却很冲。炖肉放一小枝就够了。",
+  "facts": [
+   "在植物学中文名里，\"百里香\"指的是原产中国北方的 Thymus mongolicus。西餐里用的这一种原产欧洲西南部，正式中文名是普通百里香，和它同属不同种。",
+   "古埃及人用它做尸体防腐的香料。古希腊人把它加进洗澡水，在神庙里焚烧，认为它能带来勇气。中世纪欧洲的女子也常把百里香叶送给出征的骑士。",
+   "百里香精油含 20% 到 54% 的百里香酚（thymol），它有防腐作用，至今仍是李施德林等漱口水的有效成分之一。"
+  ],
+  "kin": {
+   "text": "唇形科百里香属，和迷迭香、薰衣草、薄荷、药用鼠尾草同科",
+   "ids": [
+    "rosemary",
+    "lavender",
+    "mint",
+    "sage"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thymus_vulgaris",
+   "https://en.wikipedia.org/wiki/Thyme",
+   "https://zh.wikipedia.org/wiki/百里香",
+   "https://www.iplant.cn/info/Thymus%20vulgaris",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/thyme",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:461765-1"
+  ]
+ },
+ {
+  "id": "sage",
+  "cn": "药用鼠尾草",
+  "latin": "Salvia officinalis",
+  "family": "唇形科",
+  "cat": "herb",
+  "rarity": "uncommon",
+  "alias": [
+   "欧鼠尾草",
+   "鼠尾草",
+   "庭院鼠尾草"
+  ],
+  "wiki_en": "Salvia officinalis",
+  "origin": "地中海地区",
+  "season": {
+   "months": [
+    5,
+    6
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 2,
+   "every": 6,
+   "tip": "喜欢阳光，最怕冬天又冷又湿，盆土一定要排水好，宁干勿湿。夏天剪枝条扦插很容易活。ASPCA 把它列为对猫狗无毒。"
+  },
+  "persona": "摸摸我的叶子，正面皱巴巴，背面毛茸茸、几乎是白的。英语里有一种灰绿色，就是照着我的叶子取名的。",
+  "facts": [
+   "种加词 officinalis 来自拉丁语 officina，原指修道院里存放药草的储藏室。带这个种加词的植物，过去多半是常用的药草或香料。",
+   "它的叶子是灰绿色的，叶背密生短软毛，看上去几乎发白。英语里的颜色词 sage（一种灰绿色）就来自它的叶色。",
+   "罗马人称它为\"圣草\"，在宗教仪式中使用。中世纪早期，查理曼大帝提倡种植它，加洛林王朝时它被种进了修道院的园子。"
+  ],
+  "kin": {
+   "text": "唇形科鼠尾草属，是这个属的模式种；迷迭香如今也被并入鼠尾草属，成了它的同属亲戚",
+   "ids": [
+    "rosemary",
+    "thyme",
+    "lavender",
+    "basil"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salvia_officinalis",
+   "https://www.iplant.cn/info/Salvia%20officinalis",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sage"
+  ]
+ },
+ {
+  "id": "plectranthus",
+  "cn": "碰碰香",
+  "latin": "Coleus hadiensis",
+  "family": "唇形科",
+  "cat": "herb",
+  "rarity": "common",
+  "alias": [
+   "哈迪耶鞘蕊花",
+   "一抹香",
+   "苹果香"
+  ],
+  "wiki_en": "Plectranthus hadiensis",
+  "origin": "非洲东部和南部至阿拉伯半岛西南部",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 1,
+   "diff": 1,
+   "every": 5,
+   "tip": "喜欢明亮的散射光，夏天避开暴晒。叶片肉质，比较耐旱，盆土干了再浇，积水容易烂根。枝条长了就剪，剪下来插进土里很快能生根。ASPCA 没有单独收录碰碰香，但把同属的到手香（Coleus amboinicus）列为对猫狗有毒，最好别让猫狗啃。"
+  },
+  "persona": "不碰我，我几乎不香。手指拂过叶子，香味就沾到你手上了，名字就是这么来的。",
+  "facts": [
+   "博物学家福斯科尔（Peter Forsskål）在也门的哈迪耶（Hadiyah）发现了它，1775 年把它命名为 Ocimum hadiense。种加词 hadiensis 的意思就是\"产自哈迪耶的\"。",
+   "国内资料多把碰碰香写作 Plectranthus hadiensis var. tomentosus。2019 年，Paton 等人把它转入鞘蕊花属，改名 Coleus hadiensis。现在 POWO 和 WFO 都用这个名字，也不再单独承认这个变种。",
+   "2017 年一项研究用固相微萃取结合气质联用分析了碰碰香叶片的挥发物，鉴定出 39 种成分。含量较高的有柠檬烯、乙酸龙脑酯和石竹烯。"
+  ],
+  "kin": {
+   "text": "唇形科鞘蕊花属，和彩叶草、到手香同属；也和罗勒、薄荷、紫苏同科",
+   "ids": [
+    "basil",
+    "mint",
+    "perilla",
+    "thyme"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Plectranthus_hadiensis",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77201104-1",
+   "https://www.ipni.org/n/77201104-1",
+   "https://www.gbif.org/species/10964472",
+   "http://chinafoodj.ijournals.cn/ch/reader/view_abstract.aspx?file_no=20170117002&st=alljournals",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/coleus"
+  ]
+ },
+ {
+  "id": "parsley",
+  "cn": "欧芹",
+  "latin": "Petroselinum crispum",
+  "family": "伞形科",
+  "cat": "herb",
+  "rarity": "uncommon",
+  "alias": [
+   "香芹",
+   "法香",
+   "洋芫荽"
+  ],
+  "wiki_en": "Parsley",
+  "origin": "希腊、巴尔干半岛至北非",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 2,
+   "diff": 2,
+   "every": 2,
+   "tip": "种子发芽很慢，要有耐心，播种前可以先泡水。喜欢阳光和湿润、排水好的土。它第二年抽薹开花后就会枯死，想一直有叶子吃就每年重播。ASPCA 把它列为对猫狗有毒：含呋喃香豆素，大量误食可能引起光敏性皮炎。"
+  },
+  "persona": "西餐盘子边上那撮卷卷的绿叶就是我。很多人当装饰拨到一边，其实我是可以吃的。",
+  "facts": [
+   "属名 Petroselinum 来自希腊语 petroselinon，意思是\"岩石上的芹菜\"。英语 parsley 和德语 Petersilie 都是从这个词演变来的。",
+   "它的种子发芽很慢，通常要 4 到 6 周，原因之一是种皮里含有呋喃香豆素。",
+   "它是二年生植物：第一年长出一丛叶子和储藏养分的直根，第二年抽出高约 75 厘米的花茎，开黄绿色的小伞形花，结籽后整株死去。一些凤蝶的幼虫专吃它的叶子。"
+  ],
+  "kin": {
+   "text": "伞形科，和芫荽、水芹、野胡萝卜同科",
+   "ids": [
+    "coriander",
+    "celery",
+    "wildcarrot"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parsley",
+   "https://www.iplant.cn/info/Petroselinum%20crispum",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parsley"
+  ]
+ },
+ {
+  "id": "chive",
+  "cn": "韭",
+  "latin": "Allium tuberosum",
+  "family": "石蒜科",
+  "cat": "herb",
+  "rarity": "common",
+  "alias": [
+   "韭菜",
+   "草钟乳"
+  ],
+  "wiki_en": "Allium tuberosum",
+  "origin": "中国北方（西伯利亚—蒙古—华北草原）",
+  "season": {
+   "months": [
+    8,
+    9
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 2,
+   "diff": 1,
+   "every": 3,
+   "tip": "喜欢阳光，土保持微湿。割的时候离土面留两三厘米，根留在盆里，过几周又能长一茬。夏末抽出的白色花球可以摘下来做韭花酱。ASPCA 把同属的细香葱列为对猫狗有毒，葱属植物可能引起溶血性贫血，别让猫狗啃。"
+  },
+  "persona": "割了一茬又长一茬，我不用年年重种。古人管我叫懒人菜，我当是夸我。",
+  "facts": [
+   "《说文解字》这样解释\"韭\"字：\"一种而久者，故谓之韭。\"意思是种一次能吃很多年。宋代罗愿的《尔雅翼》还记了一句俗语：\"韭者懒人菜\"，因为它不用每年播种。",
+   "南齐的周颙清贫，常年吃素。有人问他住在山里吃什么，他说：\"赤米白盐，绿葵紫蓼。\"文惠太子问他什么菜最好吃，他答：\"春初早韭，秋末晚菘。\"",
+   "韭黄也是韭菜：把割过的韭菜放在不见光的地方重新长，叶子长不绿，就成了嫩黄色。隋唐时的《食经》里已经有\"韭黄\"这个叫法。"
+  ],
+  "kin": {
+   "text": "石蒜科葱属，和葱、蒜同属",
+   "ids": [
+    "scallion",
+    "garlic"
+   ]
+  },
+  "poem": {
+   "line": "夜雨剪春韭，新炊间黄粱。",
+   "src": "杜甫《赠卫八处士》"
+  },
+  "sources": [
+   "https://zh.wikipedia.org/wiki/韭菜",
+   "https://zh.wikisource.org/wiki/康熙字典/韭部/韭部",
+   "https://zh.wikisource.org/wiki/爾雅翼_(四庫全書本)/卷05",
+   "https://zh.wikisource.org/wiki/南齊書/卷41",
+   "https://zh.wikisource.org/wiki/贈衛八處士",
+   "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chives"
+  ]
+ },
+ {
+  "id": "napa",
+  "cn": "白菜",
+  "latin": "Brassica rapa subsp. pekinensis",
+  "family": "十字花科",
+  "cat": "herb",
+  "rarity": "common",
+  "alias": [
+   "大白菜",
+   "黄芽白",
+   "胶菜",
+   "绍菜",
+   "菘"
+  ],
+  "wiki_en": "Napa cabbage",
+  "origin": "中国",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "我的心叶裹在最里面，晒不到太阳，所以是嫩黄色的。冬天把我码在窗台下，能放好几个月。",
+  "facts": [
+   "白菜一类的蔬菜古称\"菘\"。宋代陆佃在《埤雅》里说它\"凌冬不凋，四时常见，有松之操\"，所以字从\"松\"。到元代，民间才开始叫它\"白菜\"。",
+   "大白菜很可能是芜菁和小白菜（青菜）自然杂交的后代，人工杂交实验和分子数据都支持这一说法。三者都属于同一个种 Brassica rapa。",
+   "台北故宫的\"翠玉白菜\"长 18.7 厘米，是用一块半白半绿的翡翠雕成的大白菜，叶子间还藏着一只蝗虫和一只螽斯。"
+  ],
+  "kin": {
+   "text": "十字花科芸薹属，和油菜同属；荠、二月兰、豆瓣菜也在十字花科",
+   "ids": [
+    "rapeseed",
+    "shepherd",
+    "orychophragmus",
+    "watercress"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://zh.wikipedia.org/wiki/大白菜",
+   "https://en.wikipedia.org/wiki/Napa_cabbage",
+   "https://en.wikipedia.org/wiki/Jadeite_Cabbage"
+  ]
+ },
+ {
+  "id": "cucumber",
+  "cn": "黄瓜",
+  "latin": "Cucumis sativus",
+  "family": "葫芦科",
+  "cat": "herb",
+  "rarity": "common",
+  "alias": [
+   "胡瓜",
+   "青瓜",
+   "刺瓜"
+  ],
+  "wiki_en": "Cucumber",
+  "origin": "南亚（在印度驯化）",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "我身上的小刺，长在一个个小疙瘩上。我是靠卷须一圈圈缠住架子往上爬的。",
+  "facts": [
+   "据老普林尼记载，罗马皇帝提比略一年到头天天要吃黄瓜。人们把黄瓜种在带轮子的苗床里，白天推出去晒太阳，冬天收进盖着透光\"镜石\"（可能是云母片）的框子里。",
+   "它原产南亚，古称\"胡瓜\"，相传是张骞从西域带回来的。后来改叫\"黄瓜\"，一说是隋炀帝忌讳\"胡\"字，一说是后赵皇帝石勒忌讳。",
+   "2024 年全世界产了 8800 万吨黄瓜和小黄瓜，其中 78% 来自中国。黄瓜皮微苦，是因为含有葫芦素。"
+  ],
+  "kin": {
+   "text": "葫芦科，和西瓜同科",
+   "ids": [
+    "watermelon"
+   ]
+  },
+  "poem": {
+   "line": "牛衣古柳卖黄瓜。",
+   "src": "苏轼《浣溪沙·簌簌衣巾落枣花》"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cucumber",
+   "https://zh.wikipedia.org/wiki/黄瓜",
+   "https://zh.wikisource.org/wiki/浣溪沙_(蔌蔌衣巾落棗花)"
+  ]
+ },
+ {
+  "id": "eggplant",
+  "cn": "茄",
+  "latin": "Solanum melongena",
+  "family": "茄科",
+  "cat": "herb",
+  "rarity": "common",
+  "alias": [
+   "茄子",
+   "矮瓜",
+   "落苏"
+  ],
+  "wiki_en": "Eggplant",
+  "origin": "南亚和东亚（至少两次独立驯化）",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "我的花是淡紫色的，中间一圈黄色的雄蕊，和番茄、土豆的花长得很像，因为我们是一家人。",
+  "facts": [
+   "英文 eggplant 最早见于 1763 年，起初指白色的品种，因为它们看上去很像鸡蛋。",
+   "茄子是从野生的 Solanum incanum 驯化来的，很可能经历了两次独立驯化，一次在南亚，一次在东亚。野生的果子直径不到 3 厘米。",
+   "茄子籽发苦，是因为含有或包裹着烟碱类生物碱，和它的亲戚烟草类似。切开的果肉一接触空气就很快变褐。"
+  ],
+  "kin": {
+   "text": "茄科茄属，和番茄、马铃薯、龙葵同属，和辣椒同科",
+   "ids": [
+    "tomato",
+    "potato",
+    "nightshade",
+    "chili"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eggplant",
+   "https://zh.wikipedia.org/wiki/茄",
+   "https://www.iplant.cn/info/Solanum%20melongena"
+  ]
+ },
+ {
+  "id": "blueberry",
+  "cn": "蓝莓",
+  "latin": "Vaccinium corymbosum",
+  "family": "杜鹃花科",
+  "cat": "herb",
+  "rarity": "uncommon",
+  "alias": [
+   "高丛越橘",
+   "高丛蓝莓",
+   "伞房花越橘"
+  ],
+  "wiki_en": "Vaccinium corymbosum",
+  "origin": "北美洲东部",
+  "season": {
+   "months": [
+    6,
+    7
+   ],
+   "type": "果期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 2,
+   "diff": 3,
+   "every": 2,
+   "tip": "关键是酸性土，pH 要在 4.5 到 5.5 之间，用泥炭这类酸性介质种，别用普通园土。它不能自花授粉，最好种两个品种才结得好。多数品种冬天需要足够的低温才能正常开花，别整个冬天放在暖气房里。ASPCA 的名录没有收录蓝莓，美国犬业俱乐部（AKC）说狗可以适量吃蓝莓。"
+  },
+  "persona": "我的果子表面那层白霜不是农药，是我自己分泌的蜡。别急着擦掉，它能帮果子保鲜。",
+  "facts": [
+   "高丛蓝莓是 20 世纪初才被驯化的。新泽西的伊丽莎白·怀特出钱向当地人收购果子特别大的野生蓝莓植株，美国农业部的科维尔和她合作育种，到 1916 年成功栽培出蓝莓。",
+   "它是四倍体，不能自花授粉。多数品种需要 800 小时以上的冬季低温才能正常开花结果，土壤还得很酸，pH 在 4.5 到 5.5 之间。",
+   "蓝莓都原产北美。到 2025 年，全世界的高丛蓝莓有 35% 产自中国。"
+  ],
+  "kin": {
+   "text": "杜鹃花科越橘属，和杜鹃同科",
+   "ids": [
+    "azalea"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vaccinium_corymbosum",
+   "https://en.wikipedia.org/wiki/Blueberry",
+   "https://www.iplant.cn/info/Vaccinium%20corymbosum",
+   "https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+  ]
+ },
+ {
+  "id": "lychee",
+  "cn": "荔枝",
+  "latin": "Litchi chinensis",
+  "family": "无患子科",
+  "cat": "herb",
+  "rarity": "uncommon",
+  "alias": [
+   "荔支"
+  ],
+  "wiki_en": "Lychee",
+  "origin": "中国南方",
+  "season": {
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "type": "果期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "剥开我的红壳，里面那层白肉其实不是果肉，是包着种子的假种皮。摘下来之后，我一天比一天不好吃。",
+  "facts": [
+   "荔枝能吃的那层晶莹果肉是假种皮，包在一颗深褐色的种子外面。有些品种的种子发育不全，皱缩成小片，英文叫\"鸡舌\"（chicken tongues）。这种果子能吃的部分多，卖得也更贵。",
+   "唐代白居易在《荔枝图序》里写道：\"若离本枝，一日而色变，二日而香变，三日而味变，四五日外，色香味尽去矣。\"",
+   "荔枝种子含亚甲基环丙基甘氨酸（MCPG）。印度和越南北部多次出现营养不良的孩子空腹吃大量荔枝（尤其是没熟的）后低血糖、引发脑病的情况。美国疾控中心调查后建议，孩子要少吃荔枝，晚饭一定要吃。"
+  ],
+  "kin": {
+   "text": "无患子科，和无患子、栾树同科；按现行分类，鸡爪槭、七叶树也在这一科",
+   "ids": [
+    "soapberry",
+    "goldenrain",
+    "maple",
+    "horsechestnut"
+   ]
+  },
+  "poem": {
+   "line": "一骑红尘妃子笑，无人知是荔枝来。",
+   "src": "杜牧《过华清宫绝句三首·其一》"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lychee",
+   "https://zh.wikipedia.org/wiki/荔枝",
+   "https://zh.wikisource.org/wiki/荔枝圖序",
+   "https://zh.wikisource.org/wiki/過華清宮_(杜牧)"
+  ]
+ },
+ {
+  "id": "mango",
+  "cn": "杧果",
+  "latin": "Mangifera indica",
+  "family": "漆树科",
+  "cat": "herb",
+  "rarity": "uncommon",
+  "alias": [
+   "芒果",
+   "檬果"
+  ],
+  "wiki_en": "Mangifera indica",
+  "origin": "印度东北部、孟加拉国至缅甸西北部",
+  "season": {
+   "months": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "type": "果期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "在华南，我常被种成行道树，能长到三十米高。果子熟了掉下来，记得别站在树底下。",
+  "facts": [
+   "杧果属于漆树科，果皮里含有漆酚类物质。有些人吃完嘴角发红发痒，就是接触性皮炎。接触过毒漆藤等同科植物的人更容易出现这种反应。",
+   "1968 年 8 月，巴基斯坦外长送给毛泽东一箱杧果。毛泽东把它转送给了进驻清华大学的工人宣传队。此后杧果成了被崇拜的对象，有的被泡进福尔马林，有的被封进蜡里供起来。",
+   "英文 mango 经马来语传入，追根溯源来自泰米尔语。印度、巴基斯坦和菲律宾都把杧果定为国果，杧果树还是孟加拉国的国树。"
+  ],
+  "kin": {
+   "text": "漆树科，和黄连木同科；腰果、漆树也在这个科",
+   "ids": [
+    "pistacia"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mangifera_indica",
+   "https://en.wikipedia.org/wiki/Mango",
+   "https://en.wikipedia.org/wiki/Mango_cult",
+   "https://www.iplant.cn/info/Mangifera%20indica"
+  ]
+ },
+ {
+  "id": "apple",
+  "cn": "苹果",
+  "latin": "Malus domestica",
+  "family": "蔷薇科",
+  "cat": "herb",
+  "rarity": "common",
+  "alias": [
+   "西洋苹果"
+  ],
+  "wiki_en": "Apple",
+  "origin": "中亚天山一带",
+  "season": {
+   "months": [
+    4
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "把我拦腰切开，果核会排成一颗五角星。那五个小室才是我真正的果实，你吃的是外面那圈花托。",
+  "facts": [
+   "栽培苹果的野生祖先是 Malus sieversii，至今仍生长在哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦和中国西北的天山一带。苹果大约在 4000 到 10000 年前在那里被驯化，再沿丝绸之路传到欧洲。",
+   "用苹果籽种出来的树，结的果子往往和母树很不一样，所以苹果品种都靠嫁接来保持。全世界有 7500 多个苹果品种。",
+   "我们吃的果肉是花托膨大形成的。果核里通常有 5 个心室，少的只有 3 个，每室有一两粒种子。"
+  ],
+  "kin": {
+   "text": "蔷薇科苹果属，和垂丝海棠同属，和沙梨、枇杷、桃同科",
+   "ids": [
+    "crabapple",
+    "pear",
+    "loquat",
+    "peach"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Apple",
+   "https://www.iplant.cn/info/Malus%20domestica"
+  ]
+ },
+ {
+  "id": "watermelon",
+  "cn": "西瓜",
+  "latin": "Citrullus lanatus",
+  "family": "葫芦科",
+  "cat": "herb",
+  "rarity": "common",
+  "alias": [
+   "寒瓜"
+  ],
+  "wiki_en": "Watermelon",
+  "origin": "非洲东北部（苏丹）",
+  "season": {
+   "months": [
+    7,
+    8
+   ],
+   "type": "果期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "要长成一个形状周正的瓜，我的柱头上得均匀落上大约一千粒花粉。授粉不够，瓜里可能会空心。",
+  "facts": [
+   "现代西瓜是在苏丹被驯化的，苏丹科尔多凡地区的一种甜瓜可能就是它的祖先。公元前 2000 年，埃及已经在种西瓜了。",
+   "南宋的洪皓出使金国，1143 年回国时带回了西瓜种子，种在中原和杭州等地。他在《松漠纪闻》里记下了\"西瓜\"这个名字。",
+   "无籽西瓜是三倍体，1939 年由日本科学家最先培育出来。它的花粉不育，田里得混种有籽品种来提供花粉。"
+  ],
+  "kin": {
+   "text": "葫芦科，和黄瓜同科",
+   "ids": [
+    "cucumber"
+   ]
+  },
+  "poem": {
+   "line": "碧蔓凌霜卧软沙，年来处处食西瓜。",
+   "src": "范成大《西瓜园》"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Watermelon",
+   "https://zh.wikipedia.org/wiki/西瓜",
+   "https://zh.wikisource.org/wiki/石湖詩集_(四庫全書本)/卷12"
+  ]
+ }
+]

@@ -1,0 +1,417 @@
+[
+ {
+  "id": "gastrodia",
+  "cn": "天麻",
+  "latin": "Gastrodia elata",
+  "family": "兰科",
+  "cat": "odd",
+  "rarity": "uncommon",
+  "alias": [
+   "赤箭",
+   "定风草"
+  ],
+  "wiki_en": "Gastrodia elata",
+  "origin": "中国、日本、朝鲜半岛、俄罗斯远东、尼泊尔、不丹和印度",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "我一辈子不长绿叶，也不晒太阳，吃的全靠地下的蜜环菌送上门。地面上能看到的，只有初夏冒出来的一根橙黄色花茎。",
+  "facts": [
+   "它没有绿叶，不能进行光合作用。蜜环菌的菌丝侵入它的块茎，它再把菌丝消化掉，从中获得养分。它的种子萌发也要靠真菌，主要是几种小菇属真菌。",
+   "一个蒴果里有 2～4 万粒粉末一样细的种子。人工栽培时，先把蜜环菌接种到截好的栎、桦等硬木段上，再把天麻种在菌材旁边。",
+   "《神农本草经》叫它“赤箭”。它的花茎直立、没有绿叶，多为橙黄色，栽培最广的红天麻花茎是橙红色。它是国家二级重点保护野生植物，也列在《濒危野生动植物种国际贸易公约》（CITES）附录 II。"
+  ],
+  "kin": {
+   "text": "兰科，和蝴蝶兰、春兰、鹭兰同科",
+   "ids": [
+    "moth",
+    "cymbidium",
+    "egretorchid"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gastrodia_elata",
+   "https://zh.wikipedia.org/wiki/天麻",
+   "https://www.iplant.cn/info/Gastrodia%20elata",
+   "https://zh.wikipedia.org/wiki/蜜環菌",
+   "https://zh.wikipedia.org/wiki/国家重点保护野生植物名录"
+  ]
+ },
+ {
+  "id": "cocodemer",
+  "cn": "复椰子",
+  "latin": "Lodoicea maldivica",
+  "family": "棕榈科",
+  "cat": "odd",
+  "rarity": "legend",
+  "alias": [
+   "巨籽棕",
+   "海椰子",
+   "海底椰"
+  ],
+  "wiki_en": "Lodoicea",
+  "origin": "塞舌尔普拉兰岛和屈里厄斯岛特有",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "我的大叶子像一个个漏斗，下雨时把落在叶上的花粉和碎屑冲到树脚下，给我自己和落在脚边的孩子施肥。",
+  "facts": [
+   "它的种子是植物界最大、最重的。果实直径 40～50 厘米，重达几十公斤，要好几年才成熟（各处记载从 6 年到 10 年不等）。",
+   "1768 年以前，人们只在马尔代夫等地的海滩上捡到漂来的果壳，以为它长在海底的树上，“海椰子”和学名里的 maldivica（马尔代夫的）都由此而来。其实新鲜果实太重，浮不起来，能漂走的只有腐烂中空的果壳。",
+   "野生的只剩塞舌尔的普拉兰岛和屈里厄斯岛，2019 年约有 8000 株成年树，被 IUCN 列为濒危。中国市场上叫“泰国海底椰”的东西其实是糖棕，不是它。"
+  ],
+  "kin": {
+   "text": "棕榈科，和散尾葵、袖珍椰子、棕竹同科",
+   "ids": [
+    "arecapalm",
+    "parlourpalm",
+    "rhapis"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lodoicea",
+   "https://zh.wikipedia.org/wiki/海椰子",
+   "https://www.iplant.cn/info/Lodoicea%20maldivica"
+  ]
+ },
+ {
+  "id": "cobralily",
+  "cn": "眼镜蛇瓶子草",
+  "latin": "Darlingtonia californica",
+  "family": "瓶子草科",
+  "cat": "odd",
+  "rarity": "rare",
+  "alias": [
+   "加州瓶子草",
+   "眼镜蛇草"
+  ],
+  "wiki_en": "Darlingtonia californica",
+  "origin": "美国加利福尼亚州北部和俄勒冈州西南部",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "我住在美国西海岸常年流着冷水的山间沼泽里，根得一直泡在凉水里。捕虫管顶上那个兜帽，加上垂下来的分叉“舌头”，让我看起来像一条立起来的眼镜蛇。",
+  "facts": [
+   "管状叶的顶端弯成兜帽，下面垂着一片分叉的叶片，像蛇的毒牙或舌头。兜帽上有许多半透明的斑块，虫子把它们当成出口，撞来撞去累了，就掉进管底。",
+   "它不接雨水，而是把根吸上来的水分泌进捕虫管，自己调节管里的水位。过去人们以为它不产消化酶，全靠细菌分解猎物；后来发现它至少会分泌一种蛋白酶。",
+   "它只生长在常年有冷水流过的沼泽和渗水坡上，常长在对多数植物有害的蛇纹岩土上。它的根怕热，栽培者夏天会在盆面放冰块降温。1841 年威尔克斯探险队在沙斯塔山发现它，属名纪念植物学家威廉·达林顿。"
+  ],
+  "kin": {
+   "text": "瓶子草科，和紫瓶子草同科；瓶子草科在杜鹃花目，和杜鹃、茶同目",
+   "ids": [
+    "sarracenia",
+    "azalea",
+    "tea"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darlingtonia_californica",
+   "https://zh.wikipedia.org/wiki/眼鏡蛇瓶子草",
+   "https://www.iplant.cn/info/Darlingtonia%20californica"
+  ]
+ },
+ {
+  "id": "butterwort",
+  "cn": "墨兰捕虫堇",
+  "latin": "Pinguicula moranensis",
+  "family": "狸藻科",
+  "cat": "odd",
+  "rarity": "uncommon",
+  "alias": [
+   "捕虫堇",
+   "波多西捕虫堇"
+  ],
+  "wiki_en": "Pinguicula moranensis",
+  "origin": "墨西哥、危地马拉、洪都拉斯和萨尔瓦多",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 2,
+   "diff": 2,
+   "every": 3,
+   "tip": "放在明亮的窗边，用纯净水或雨水浇。生长期盆土保持湿润但别积水；冬天它换成不捕虫的小叶时要很少浇水。叶面的黏液能粘住家里的小飞虫。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+  },
+  "persona": "我的叶子摸上去油油黏黏的，那是专门粘小飞虫的胶。到了冬天，我就收起捕虫叶，缩成一团肉肉的小莲座。",
+  "facts": [
+   "它一年换两种样子：夏天长出平铺的大叶，叶面密布带柄的黏液腺，能粘住小飞虫，再由贴着叶面的消化腺分解、吸收；冬天换成一团不捕虫的肉质小叶，节省能量。",
+   "属名 Pinguicula 来自拉丁语 pinguis（“肥”），说的是叶面油亮的质感。它的花梗上也长着腺毛，同样能粘住虫子。",
+   "1799 到 1804 年间，洪堡和邦普兰在墨西哥伊达尔戈州的墨兰矿山（Mina de Morán）附近采到它，种加词 moranensis 和中文名“墨兰”都由此而来。它是栽培最普遍的捕虫堇之一。"
+  ],
+  "kin": {
+   "text": "狸藻科，和狸藻同科；狸藻科在唇形目，和薄荷、罗勒同目",
+   "ids": [
+    "bladderwort",
+    "mint",
+    "basil"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pinguicula_moranensis",
+   "https://zh.wikipedia.org/wiki/墨蘭捕蟲堇",
+   "https://www.iplant.cn/info/Pinguicula%20moranensis"
+  ]
+ },
+ {
+  "id": "horsetail",
+  "cn": "问荆",
+  "latin": "Equisetum arvense",
+  "family": "木贼科",
+  "cat": "odd",
+  "rarity": "common",
+  "alias": [
+   "杉菜"
+  ],
+  "wiki_en": "Equisetum arvense",
+  "origin": "北半球寒带至温带；中国大部分省区都有",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "早春我先探出一根不绿的褐色小笔，散完孢子就倒下。等它退场，绿色的我才像一把把小扫帚冒出来。",
+  "facts": [
+   "同一条地下茎会长出两种茎：早春先冒出黄褐色、不含叶绿素的孢子茎，散完孢子就枯死；随后长出绿色的营养茎，侧枝一圈圈轮生，一直长到秋天下霜。",
+   "它从土里吸收大量的硅，含硅 2%～3%。以前人们用它打磨锡器和木器，英文旧名叫 pewterwort（锡器草）。现在欧盟和英国批准它的水提取物作为农用杀菌剂。",
+   "它对家畜有毒，尤其是马。它的地下茎能钻到 1.8 米深，割、烧都除不干净。它在 1920 年代被带进新西兰，现在那里禁止出售、传播和栽培它。"
+  ],
+  "kin": {
+   "text": "木贼科；按现在的分类，木贼也算蕨类，和铁线蕨、肾蕨、桫椤是一大家",
+   "ids": [
+    "maidenhair",
+    "swordfern",
+    "treefern"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Equisetum_arvense",
+   "https://zh.wikipedia.org/wiki/问荆",
+   "https://www.iplant.cn/info/Equisetum%20arvense"
+  ]
+ },
+ {
+  "id": "clubmoss",
+  "cn": "石松",
+  "latin": "Lycopodium japonicum",
+  "family": "石松科",
+  "cat": "odd",
+  "rarity": "uncommon",
+  "alias": [
+   "伸筋草",
+   "日本石松"
+  ],
+  "wiki_en": "Lycopodium japonicum",
+  "origin": "尼泊尔至东亚温带、菲律宾和所罗门群岛；中国除华北、东北外广布",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "我是石松类，祖上在恐龙出现之前就长成过大片森林，后来被埋成了煤。我的孢子细得像烟，撒到火上会“轰”地一下烧起来。",
+  "facts": [
+   "石松类是最早出现的现存维管植物类群之一，约 4.1 亿年前就出现了。石炭纪时，鳞木等树状石松类组成大片森林，留下了许多煤层。",
+   "石松类的孢子粉极细、含油多，和空气混合后很容易燃烧，现在用来制造舞台和魔术里的火焰效果，早年还当过摄影闪光粉。摄影术先驱尼埃普斯还拿它作燃料，造出了最早的内燃机之一。",
+   "种加词 japonicum 是因为模式标本采自日本，但它从尼泊尔到东亚、菲律宾和所罗门群岛都有分布，在中国除华北、东北外几乎都能见到。中药里叫它“伸筋草”。"
+  ],
+  "kin": {
+   "text": "石松科；石松类和卷柏同属古老的石松类植物",
+   "ids": [
+    "selaginella"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lycopodium_japonicum",
+   "https://zh.wikipedia.org/wiki/日本石松",
+   "https://zh.wikipedia.org/wiki/石松類",
+   "https://en.wikipedia.org/wiki/Lycopodium_powder",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17523170-1"
+  ]
+ },
+ {
+  "id": "egretorchid",
+  "cn": "鹭草",
+  "latin": "Pecteilis radiata",
+  "family": "兰科",
+  "cat": "odd",
+  "rarity": "rare",
+  "alias": [
+   "鹭兰",
+   "狭叶白蝶兰",
+   "日本鹭草"
+  ],
+  "wiki_en": "Pecteilis radiata",
+  "origin": "日本、朝鲜半岛和俄罗斯远东；中国仅见于河南西部",
+  "season": {
+   "months": [
+    7,
+    8
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 3,
+   "diff": 3,
+   "every": 1,
+   "tip": "块茎种在湿润的水苔里，生长期放在光照充足处，水苔不能干。花后叶子枯黄就进入休眠，把新块茎放在微湿的水苔里阴凉处过冬，来年春天再种。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+  },
+  "persona": "我开花时像一只张开翅膀的小白鹭，翅膀边缘撕成了一缕缕流苏。晚上有天蛾悬停在我面前，把长嘴伸进我身后那根细管里喝蜜。",
+  "facts": [
+   "白色唇瓣深裂成三片，两侧裂片的外缘撕成长长的流苏，整朵花像一只展翅的白鹭。唇瓣后面垂着一根 2.5～4 厘米长的细距，蜜就藏在距的末端。",
+   "在日本近畿的研究中，研究者用摄像机拍到天蛾在花前悬停，把长喙伸进距里吸蜜。由于生境被破坏和过度采挖，它在日本被列为近危（NT）。",
+   "《中国植物志》只记录到它分布在河南栾川老君山海拔约 1500 米的林下草地。它是东京世田谷区的区花。POWO 现在接受的学名是 Pecteilis radiata，园艺界常用的 Habenaria radiata 是它的异名。"
+  ],
+  "kin": {
+   "text": "兰科，和天麻、春兰、蝴蝶兰同科",
+   "ids": [
+    "gastrodia",
+    "cymbidium",
+    "moth"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pecteilis_radiata",
+   "https://www.iplant.cn/info/Pecteilis%20radiata",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795838/",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649919-1"
+  ]
+ },
+ {
+  "id": "tumbleweed",
+  "cn": "刺沙蓬",
+  "latin": "Salsola tragus",
+  "family": "苋科",
+  "cat": "odd",
+  "rarity": "uncommon",
+  "alias": [
+   "刺蓬",
+   "风滚草"
+  ],
+  "wiki_en": "Salsola tragus",
+  "origin": "欧亚大陆（中亚、西南亚和东南欧）；中国北方的沙地和戈壁也有",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "秋天我会从根上断开，团成一个球让风推着跑，边滚边撒种子。在美国荒原上滚来滚去的风滚草，最常见的就是我。",
+  "facts": [
+   "果实成熟时，整株植物枯干变脆，茎基在大风里折断，整团植株就被风推着滚走，一路撒下种子。一棵大株能结约 20 万粒种子。",
+   "它在 19 世纪 70 年代混在俄国的亚麻种子里传进美国南达科他州，很快成为北美到处可见的入侵杂草。干枯的团块很容易着火，有风时会带着火越过防火带，甚至点燃房屋。",
+   "它不和菌根真菌共生，土壤里的菌根真菌侵入它的根反而会伤害甚至杀死它，所以它最容易在表土被破坏的荒地上占据优势。美国“沙尘暴”年代干草歉收，农民曾拿它喂牛。"
+  ],
+  "kin": {
+   "text": "苋科（旧称藜科），和鸡冠花同科；同在石竹目的还有马齿苋、紫茉莉",
+   "ids": [
+    "celosia",
+    "purslane",
+    "fouroclock"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salsola_tragus",
+   "https://zh.wikipedia.org/wiki/刺沙蓬",
+   "https://www.iplant.cn/info/Salsola%20tragus"
+  ]
+ },
+ {
+  "id": "bottletree",
+  "cn": "岩生酒瓶树",
+  "latin": "Brachychiton rupestris",
+  "family": "锦葵科",
+  "cat": "odd",
+  "rarity": "uncommon",
+  "alias": [
+   "昆士兰瓶干树",
+   "澳洲佛肚树",
+   "昆士兰瓶树"
+  ],
+  "wiki_en": "Brachychiton rupestris",
+  "origin": "澳大利亚昆士兰州中部特有",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 1,
+   "diff": 1,
+   "every": 10,
+   "tip": "要全日照和排水好的土，耐旱怕涝，宁干勿湿。它不耐寒，长江流域冬天要搬进室内。种荚里的种子包着刺激皮肤的绒毛，取种要戴手套。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+  },
+  "persona": "我把水存在鼓鼓的树干里，像抱着一只大酒桶。旱季我干脆把叶子落光，靠肚子里的存货过日子。",
+  "facts": [
+   "树干中段鼓得像酒桶，胸径可达 3.5 米。1848 年探险家米切尔在昆士兰见到它，写道树干中间鼓出来，粗得差不多是地面处的两倍。幼树要长到 5～8 年才看得出瓶子的形状。",
+   "原住民会吃幼株的根和树干伤口流出的汁液，还用它的纤维织网。干旱时，农民会把整棵树砍倒，剥开树皮，用里面富含能量的软髓喂牛。",
+   "昆士兰小镇罗马（Roma）有一条瓶树大道，种于 1918～1920 年，每棵树代表一位在第一次世界大战中阵亡的本地男子，共 93 位。"
+  ],
+  "kin": {
+   "text": "锦葵科梧桐亚科，和梧桐同亚科；也和猴面包树、木棉、发财树同科",
+   "ids": [
+    "parasol",
+    "baobab",
+    "kapok",
+    "pachira"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brachychiton_rupestris",
+   "https://zh.wikipedia.org/wiki/昆士蘭瓶幹樹",
+   "https://www.iplant.cn/info/Brachychiton%20rupestris"
+  ]
+ },
+ {
+  "id": "medinilla",
+  "cn": "宝莲灯",
+  "latin": "Medinilla magnifica",
+  "family": "野牡丹科",
+  "cat": "odd",
+  "rarity": "uncommon",
+  "alias": [
+   "粉苞酸脚杆",
+   "宝莲花",
+   "珍珠宝莲"
+  ],
+  "wiki_en": "Medinilla magnifica",
+  "origin": "菲律宾",
+  "season": {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 2,
+   "diff": 3,
+   "every": 5,
+   "tip": "喜欢明亮的散射光，怕夏天烈日直晒。要湿度高，可以把盆放在铺满湿石子的托盘上。气温低于 15℃ 就会受伤，长江流域冬天要放在温暖的室内。生长期适量浇水，冬天少浇。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+  },
+  "persona": "在老家，我长在大树的树杈上，不吸树的养分，只吃积在树杈里的落叶和苔藓。到了花店，人们看中的是我那一串串粉红色的大苞片。",
+  "facts": [
+   "在菲律宾，它是附生植物，长在大树的枝杈上。它靠积在树杈里的落叶、苔藓等腐殖质获取养分，不从树上吸养分，不是寄生植物。",
+   "下垂的花序可长达 50 厘米，挂着粉红色的大苞片，真正的花只有 2.5 厘米左右，粉红、红或紫色。它获得过英国皇家园艺学会的花园优异奖（AGM）。",
+   "比利时国王博杜安很喜欢它，在王家温室里大量栽培，它还被印上了 10000 比利时法郎纸币。属名纪念 1820 年时的马里亚纳群岛总督梅迪尼利亚（José de Medinilla y Pineda）。"
+  ],
+  "kin": {
+   "text": "野牡丹科在桃金娘目，和紫薇、石榴、千屈菜、小叶榄仁同目",
+   "ids": [
+    "crapemyrtle",
+    "pomegranate",
+    "loosestrife",
+    "terminalia"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Medinilla_magnifica",
+   "https://www.rhs.org.uk/plants/11004/rose-grape/details",
+   "https://www.iplant.cn/info/Medinilla%20magnifica"
+  ]
+ }
+]

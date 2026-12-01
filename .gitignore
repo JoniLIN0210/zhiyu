@@ -10,3 +10,5 @@ _build/colors.json
 __pycache__/
 .DS_Store
 fc/
+# 本地开发时的同步数据
+_sync/

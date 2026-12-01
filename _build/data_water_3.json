@@ -1,0 +1,496 @@
+[
+ {
+  "id": "pennywort",
+  "cn": "铜钱草",
+  "latin": "Hydrocotyle verticillata",
+  "family": "五加科",
+  "cat": "water",
+  "rarity": "common",
+  "alias": [
+   "南美天胡荽",
+   "香菇草"
+  ],
+  "wiki_en": "Hydrocotyle verticillata",
+  "origin": "北美洲、南美洲和西印度群岛",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 3,
+   "diff": 1,
+   "every": 3,
+   "tip": "喜欢明亮的散射光，光太弱时叶柄会徒长、叶片变小。可以种在泡着浅水的盆土里，也能直接水培，水培的几天换一次水。剪一段带节的匍匐茎放进水里就能长根。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+  },
+  "persona": "我的叶柄插在圆叶正中间，像举着一把把小绿伞。花市里叫我铜钱草的人很多，不过这个名字不只我一个在用。",
+  "facts": [
+   "叶柄长在圆形叶片的正中央，叶子像一面小盾牌（盾状叶），所以英文叫 shield pennywort。它的花序分成 2～7 轮，小花一圈圈轮生，种加词 verticillata 就是“轮生的”。",
+   "名字里有“南美”，其实它在北美洲、南美洲和西印度群岛都有原生。天胡荽属以前归伞形科，现在归在五加科。它在水族箱里也常见，被当作前景草。",
+   "“铜钱草”是个被好几种圆叶植物共用的俗名：中文维基说南美天胡荽又叫铜钱草，iPlant 又把“铜钱草”记为积雪草的俗名。在花市买“铜钱草”“香菇草”，最好认学名。"
+  ],
+  "kin": {
+   "text": "五加科，和常春藤、鹅掌藤同科；它以前被放在伞形科，和欧芹、野胡萝卜同在伞形目",
+   "ids": [
+    "ivy",
+    "schefflera",
+    "parsley",
+    "wildcarrot"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hydrocotyle_verticillata",
+   "https://en.wikipedia.org/wiki/Hydrocotyle",
+   "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Hydrocotyle~verticillata",
+   "https://zh.wikipedia.org/wiki/南美天胡荽",
+   "https://www.iplant.cn/info/Hydrocotyle%20verticillata",
+   "https://www.iplant.cn/info/Centella%20asiatica"
+  ]
+ },
+ {
+  "id": "watercanna",
+  "cn": "水生美人蕉",
+  "latin": "Canna glauca",
+  "family": "美人蕉科",
+  "cat": "water",
+  "rarity": "common",
+  "alias": [
+   "粉美人蕉",
+   "粉叶美人蕉"
+  ],
+  "wiki_en": "Canna glauca",
+  "origin": "美国东南部、墨西哥、中美洲、南美洲和西印度群岛",
+  "season": {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的根泡在浅水里，叶子蓝绿色，上面还有一层白粉。我开淡黄色的花，花瓣上没有一个斑点。",
+  "facts": [
+   "种加词 glauca 指叶子带白粉、呈蓝绿色。《中国植物志》描述它的叶片被白粉，叶缘有一圈白色透明的窄边；花黄色，没有斑点。",
+   "它原产美洲热带的湿地，1730 年被引到英国。它是挺水植物，长在水边，能在约 15 厘米深的静水或缓流里生长；株高 1.5～2 米。",
+   "美人蕉研究者田中伸幸把它分成两个变种。其中 var. siamensis 广布南亚和东南亚，被认为是在近几百年里才在当地分化出来的。"
+  ],
+  "kin": {
+   "text": "美人蕉科在姜目，和香蕉、姜、再力花、鹤望兰是同一个目",
+   "ids": [
+    "banana",
+    "ginger",
+    "thalia",
+    "birdofparadise"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Canna_glauca",
+   "https://www.iplant.cn/info/Canna%20glauca",
+   "https://en.wikipedia.org/wiki/Zingiberales"
+  ]
+ },
+ {
+  "id": "hydrilla",
+  "cn": "黑藻",
+  "latin": "Hydrilla verticillata",
+  "family": "水鳖科",
+  "cat": "water",
+  "rarity": "common",
+  "alias": [
+   "水王孙"
+  ],
+  "wiki_en": "Hydrilla",
+  "origin": "亚洲、非洲和澳大利亚的淡水中，中国南北大多数省区都有",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 3,
+   "diff": 1,
+   "every": 7,
+   "tip": "插进鱼缸底沙里或直接漂着养都行，光线足时长得很快，太密就剪掉一些。多余的黑藻别倒进河湖或下水道。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+  },
+  "persona": "我的叶子一圈圈轮生在茎上，薄到放在显微镜下，能看见里面的叶绿体在转圈。很多人第一次在显微镜里看活细胞，看的就是我。",
+  "facts": [
+   "叶子 3～8 片轮生，边缘锯齿明显，常带紫红色小斑点。它的雄花成熟后会从佛焰苞里脱出来，漂到水面上开放。",
+   "人教版高中生物必修 1 的实验“用高倍显微镜观察叶绿体和细胞质的流动”，常用新鲜黑藻的小叶做材料。观察时看叶绿体随细胞质一起流动。",
+   "1950 年代，佛罗里达一位水族商从斯里兰卡进了一批黑藻，嫌品相不好，倒进了坦帕湾附近的运河。它从此在美国扩散开，成了佛罗里达最严重的水草问题。它主要靠断枝、块茎和越冬芽繁殖，块茎能在泥里休眠好几年。"
+  ],
+  "kin": {
+   "text": "水鳖科，和苦草、海菜花同科",
+   "ids": [
+    "eelgrass",
+    "ottelia"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hydrilla",
+   "https://zh.wikipedia.org/wiki/黑藻",
+   "https://www.iplant.cn/info/Hydrilla%20verticillata",
+   "https://m.fx361.com/news/2020/0726/17274634.html"
+  ]
+ },
+ {
+  "id": "parrotfeather",
+  "cn": "粉绿狐尾藻",
+  "latin": "Myriophyllum aquaticum",
+  "family": "小二仙草科",
+  "cat": "water",
+  "rarity": "common",
+  "alias": [
+   "大聚藻"
+  ],
+  "wiki_en": "Myriophyllum aquaticum",
+  "origin": "南美洲亚马孙河流域",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "我的叶子细得像鹦鹉的羽毛，挺出水面那一截像一排小冷杉。离开南美后，各地见到的我几乎都是雌株，靠断下来的枝条一路扩散。",
+  "facts": [
+   "叶子 4～6 片轮生，羽状深裂成许多细条。挺出水面的枝叶能高出水面约 30 厘米，看上去像一棵棵小冷杉。英文名 parrot's feather 就是“鹦鹉羽毛”。",
+   "在南美洲以外，几乎所有植株都是雌株，从没发现过雄株，北美的植株也不结种子。它全靠断枝繁殖，所以割除、切碎的办法不但控制不住它，反而可能帮它扩散。",
+   "它是公认的入侵水草。英国从 2014 年 4 月起禁止出售它，欧盟 2016 年把它列入“欧盟关注的外来入侵物种”名单。在中国，iPlant 的中国外来入侵物种信息系统把它列为 3 级（局部入侵）。"
+  ],
+  "kin": {
+   "text": "小二仙草科在虎耳草目，和玉树、芍药、枫香同目",
+   "ids": [
+    "jade",
+    "herbpeony",
+    "sweetgum"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Myriophyllum_aquaticum",
+   "https://www.iplant.cn/ias/info/90",
+   "https://www.iplant.cn/info/Myriophyllum%20aquaticum",
+   "https://en.wikipedia.org/wiki/Saxifragales"
+  ]
+ },
+ {
+  "id": "waterpoppy",
+  "cn": "水罂粟",
+  "latin": "Hydrocleys nymphoides",
+  "family": "泽泻科",
+  "cat": "water",
+  "rarity": "uncommon",
+  "alias": [
+   "水金英"
+  ],
+  "wiki_en": "Hydrocleys nymphoides",
+  "origin": "中美洲和南美洲",
+  "season": {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 3,
+   "diff": 2,
+   "every": 3,
+   "tip": "要全日照，水温到 21℃ 左右以上才开花。盆里保持约 15 厘米深的水层，浮在水面的走茎长出根后可以分株。它不耐冻，长江流域冬天要把盆搬进室内光亮处。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+  },
+  "persona": "我每朵花只开一天，第二天就换下一朵接班。叶子浮在水面上像小睡莲，其实我和慈姑才是一家。",
+  "facts": [
+   "每朵花通常只开一天，但整个夏天会一朵接一朵地开。花有 3 片淡黄色花瓣，中心红褐色，多开在水面匍匐的走茎上。",
+   "属名 Hydrocleys 来自希腊语 hydor（水）和 kleis（钥匙）；种加词 nymphoides 意为“像睡莲的”。它的厚叶浮在水面上，确实像小号睡莲叶，但它属于泽泻科。",
+   "它被当作观赏水草带到世界各地，已经在澳大利亚、新西兰、南非、斐济和美国佛罗里达、得克萨斯等地归化。密苏里植物园提醒，在冬天不结霜的地方，它可能长得有点像杂草。"
+  ],
+  "kin": {
+   "text": "泽泻科，和慈姑、东方泽泻同科",
+   "ids": [
+    "arrowhead",
+    "alisma"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278316",
+   "https://en.wikipedia.org/wiki/Hydrocleys_nymphoides",
+   "https://zh.wikipedia.org/wiki/水金英",
+   "https://www.iplant.cn/info/Hydrocleys%20nymphoides"
+  ]
+ },
+ {
+  "id": "watercress",
+  "cn": "豆瓣菜",
+  "latin": "Nasturtium officinale",
+  "family": "十字花科",
+  "cat": "water",
+  "rarity": "common",
+  "alias": [
+   "西洋菜",
+   "水田芥"
+  ],
+  "wiki_en": "Watercress",
+  "origin": "欧洲和西南亚",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 2,
+   "water": 3,
+   "diff": 1,
+   "every": 2,
+   "tip": "它原本长在清澈的流水边，盆栽时要保持湿润、勤换水。茎节很容易生根，把带节的茎段插进水里，长根后水培或种进常湿的盆土都行。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+  },
+  "persona": "我的茎是空心的，能浮在水上，节上随时都能长出根。广东人叫我西洋菜，常拿我和猪骨一起煲汤。",
+  "facts": [
+   "广东一带叫它“西洋菜”。据记载，它在 19 世纪从欧洲经香港、澳门传入中国；《中国植物志》也记录两广地区常把它当蔬菜栽培。",
+   "2014 年，美国疾控中心期刊《预防慢性病》发表了一项研究：按每 100 千卡热量所含的 17 种营养素给 47 种蔬果打分。豆瓣菜得了满分 100，排第一。",
+   "英格兰的 Kersey、Kesgrave 等地名，都来自古英语里指豆瓣菜的词 êacerse。野外采的要当心：长在施过粪肥的环境里，它可能带有肝片吸虫等寄生虫，最好煮熟再吃。"
+  ],
+  "kin": {
+   "text": "十字花科，和油菜、白菜、荠同科",
+   "ids": [
+    "rapeseed",
+    "napa",
+    "shepherd"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Watercress",
+   "https://zh.wikipedia.org/wiki/西洋菜",
+   "https://www.iplant.cn/info/Nasturtium%20officinale",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4049200/"
+  ]
+ },
+ {
+  "id": "waterspinach",
+  "cn": "蕹菜",
+  "latin": "Ipomoea aquatica",
+  "family": "旋花科",
+  "cat": "water",
+  "rarity": "common",
+  "alias": [
+   "空心菜",
+   "通菜",
+   "藤藤菜"
+  ],
+  "wiki_en": "Ipomoea aquatica",
+  "origin": "热带亚洲，一般认为最早在东南亚栽培",
+  "season": null,
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 3,
+   "diff": 1,
+   "every": 1,
+   "tip": "喜热、喜湿，遇霜茎叶就会枯死。买回来的空心菜留几段带节的茎，插进水里或湿土里就能长根。阳台用大盆种，掐尖能一茬一茬地吃。ASPCA 没有单列蕹菜，同属的番薯被列为对猫狗无毒。"
+  },
+  "persona": "我的茎是空心的，泡在水里就能浮起来。一千七百年前，就有人把我种在芦苇编的筏子上，让我跟着水位一起涨落。",
+  "facts": [
+   "茎的节间是空的，所以叫空心菜。这段空腔让它能浮在水上，茎节上随时会长出不定根。",
+   "西晋嵇含的《南方草木状》记载：南方人用芦苇编成筏子，开小孔，把蕹菜种在孔里浮在水面上，长大后茎叶从孔中伸出，随水上下，称它是“南方之奇蔬”。书里还记了一则传说：曹操能吃下一尺长的剧毒冶葛，是因为先吃了蕹菜。",
+   "它在美国被列为有害杂草，尤其在佛罗里达逸为野生。它还很会富集镉、铅、汞，所以长在污水里的空心菜不宜采来吃。"
+  ],
+  "kin": {
+   "text": "旋花科，和牵牛、打碗花、菟丝子同科",
+   "ids": [
+    "morningglory",
+    "calystegia",
+    "dodder"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ipomoea_aquatica",
+   "https://zh.wikipedia.org/wiki/蕹菜",
+   "https://zh.wikisource.org/wiki/南方草木狀/卷上",
+   "https://www.iplant.cn/info/Ipomoea%20aquatica",
+   "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sweet-potato-vine"
+  ]
+ },
+ {
+  "id": "ottelia",
+  "cn": "海菜花",
+  "latin": "Ottelia acuminata",
+  "family": "水鳖科",
+  "cat": "water",
+  "rarity": "rare",
+  "alias": [
+   "异叶水车前",
+   "龙爪菜"
+  ],
+  "wiki_en": "Ottelia acuminata",
+  "origin": "中国特有，产广东、海南、广西、四川、贵州和云南",
+  "season": {
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我整个身子泡在水里，只把白花送出水面。水一脏我就活不下去，所以有人拿我来看湖水干不干净。",
+  "facts": [
+   "整株沉在水下，只有三瓣白花浮在水面开放。叶柄的长短随水深变化：浅水田里只有 4～20 厘米，深水湖里能长到 2～3 米。",
+   "它雌雄异株：一个雄佛焰苞里有 40～50 朵雄花，雌佛焰苞里只有 2～3 朵雌花。《植物名实图考》里叫它“龙爪菜”。",
+   "它对污染非常敏感，环保部门常把湖里有没有海菜花当作判断水质的标志；泸沽湖的波叶海菜花只长在Ⅰ类水里。它可以食用。2021 年起，海菜花属所有种都是国家二级重点保护野生植物。"
+  ],
+  "kin": {
+   "text": "水鳖科，和黑藻、苦草同科",
+   "ids": [
+    "hydrilla",
+    "eelgrass"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ottelia_acuminata",
+   "https://www.iplant.cn/info/Ottelia%20acuminata",
+   "https://news.qq.com/rain/a/20210623A06HU600",
+   "https://zh.wikipedia.org/wiki/国家重点保护野生植物名录"
+  ]
+ },
+ {
+  "id": "nymphoides",
+  "cn": "金银莲花",
+  "latin": "Nymphoides indica",
+  "family": "睡菜科",
+  "cat": "water",
+  "rarity": "uncommon",
+  "alias": [
+   "印度荇菜",
+   "白花荇菜",
+   "一叶莲"
+  ],
+  "wiki_en": "Nymphoides indica",
+  "origin": "世界热带至温带地区；中国产东北、华东、华南及河北、云南",
+  "season": {
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "type": "花期"
+  },
+  "home": true,
+  "care": {
+   "light": 3,
+   "water": 3,
+   "diff": 1,
+   "every": 3,
+   "tip": "要阳光充足，种进沉在水下 30～60 厘米的盆里或大水缸里。长江流域冬天要防冻，可以整盆移进室内光亮处。繁殖最简单的办法是把叶子上长出的小苗分下来种。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+  },
+  "persona": "我的白花边缘长满流苏一样的毛，远看像落在水面上的雪花。每朵花只开一天，叶子上还会冒出小苗，自己分家。",
+  "facts": [
+   "花冠白色、基部黄色，裂片上密生流苏状的长毛，英文叫 water snowflake（水雪花）。每朵花只开一天。",
+   "它的花有长花柱和短花柱两种类型（花柱二型）。它还会在叶子上长出小苗，分下来就是新植株；在冬天温和的地方，它会扩散得比较快。",
+   "“金银莲花”这个名字出自明代《草花谱》。属名 Nymphoides 的意思是“像睡莲的”，但它和睡莲不同科，和荇菜才是同属。"
+  ],
+  "kin": {
+   "text": "睡菜科，和荇菜同属；睡菜科在菊目，和菊花是远亲",
+   "ids": [
+    "floatingheart",
+    "chrysanthemum"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282720",
+   "https://www.iplant.cn/info/Nymphoides%20indica",
+   "https://en.wikipedia.org/wiki/Nymphoides_indica",
+   "https://zh.wikipedia.org/wiki/印度莕菜"
+  ]
+ },
+ {
+  "id": "bruguiera",
+  "cn": "木榄",
+  "latin": "Bruguiera gymnorhiza",
+  "family": "红树科",
+  "cat": "water",
+  "rarity": "uncommon",
+  "alias": [
+   "鸡爪榄",
+   "大头榄"
+  ],
+  "wiki_en": "Bruguiera gymnorhiza",
+  "origin": "印度洋至西太平洋沿岸；中国产广东、广西、海南和福建南部",
+  "season": null,
+  "home": false,
+  "care": null,
+  "persona": "我的种子还挂在树上时就发了芽，掉下来时已经是一根一二十厘米长的绿“笔”，一头扎进泥里就能站住。",
+  "facts": [
+   "它是胎生的：果实还挂在树上，胚轴就长出来了，长 15～25 厘米。成熟后落下，竖着插进泥滩，很快生根。在中国它是红树林的优势树种之一，但很少长过 6 米，多散生在秋茄树丛里。",
+   "它曾生长在台湾高雄的潟湖里。1959 年那里只剩 22 株，随着港口扩建，它在 1960 年代从台湾消失。",
+   "树皮含单宁 19%～20%，过去用来染渔网、鞣兽皮。在所罗门群岛、马尔代夫等地，人们把它的胚轴削皮后反复换水煮，去掉单宁，再当蔬菜或主粮吃。"
+  ],
+  "kin": {
+   "text": "红树科，和秋茄树同科",
+   "ids": [
+    "kandelia"
+   ]
+  },
+  "poem": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruguiera_gymnorhiza",
+   "https://www.iplant.cn/info/Bruguiera%20gymnorhiza",
+   "https://zh.wikipedia.org/wiki/木榄"
+  ]
+ },
+ {
+  "id": "alisma",
+  "cn": "东方泽泻",
+  "latin": "Alisma plantago-aquatica subsp. orientale",
+  "family": "泽泻科",
+  "cat": "water",
+  "rarity": "uncommon",
+  "alias": [
+   "泽泻"
+  ],
+  "wiki_en": "Alisma orientale",
+  "origin": "喜马拉雅至东亚温带；中国大部分省区都有",
+  "season": {
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "type": "花期"
+  },
+  "home": false,
+  "care": null,
+  "persona": "我的叶子像车前草，花序一层层轮生分枝，像一座小小的白塔。两千多年前，汾水边就有人采我。",
+  "facts": [
+   "花序长 20～70 厘米，有 3～9 轮分枝，每轮 3～9 枝，开白色或淡红色的小花。它和泽泻长得很像，只是花果更小、花柱更短。Kew 的 POWO 把它算作泽泻的一个亚种，《中国植物志》仍把它当作独立的种 Alisma orientale。",
+   "《诗经·魏风·汾沮洳》写“言采其藚”，毛传解释“藚，水舄也”。三国时陆玑说藚就是当时的泽舄，“其叶如车前草大，其味亦相似，徐州广陵人食之”。",
+   "它的块茎是传统中药“泽泻”的来源，日本汉方也用。不过它可能有肝毒性等副作用，不要自己采来服用。"
+  ],
+  "kin": {
+   "text": "泽泻科，和慈姑、水金英同科",
+   "ids": [
+    "arrowhead",
+    "waterpoppy"
+   ]
+  },
+  "poem": {
+   "line": "彼汾一曲，言采其藚。",
+   "src": "《诗经·魏风·汾沮洳》"
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alisma_orientale",
+   "https://www.iplant.cn/info/Alisma%20orientale",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60444562-2",
+   "https://zh.wikisource.org/wiki/詩經/汾沮洳",
+   "https://zh.wikisource.org/wiki/毛詩正義/卷五"
+  ]
+ }
+]

@@ -25,7 +25,7 @@ def tone(pid):
 
 plants, problems = [], []
 for c in CATS:
-    files = [os.path.join(HERE, f'data_{c}.json'), os.path.join(HERE, f'data_{c}_2.json')]
+    files = [os.path.join(HERE, f'data_{c}.json')] + sorted(glob.glob(os.path.join(HERE, f'data_{c}_[0-9].json')))
     for f in files:
         if not os.path.exists(f):
             problems.append(f'缺少 {os.path.basename(f)}'); continue

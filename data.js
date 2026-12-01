@@ -12832,6 +12832,5475 @@ window.PLANTS = [
 "license": "CC BY-SA 3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Bamboo_forest.jpg"
 }
+},
+{
+"id": "miyehouerhuan",
+"cn": "密叶猴耳环",
+"latin": "Cojoba arborea",
+"family": "豆科",
+"cat": "foliage",
+"rarity": "uncommon",
+"alias": [
+"鸡髯豆",
+"含羞树",
+"小豆树"
+],
+"wiki_en": "Cojoba arborea",
+"origin": "墨西哥、加勒比地区经中美洲到厄瓜多尔；作为室内绿植流通的窄叶变种原产玻利维亚、巴西一带",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 2,
+"diff": 2,
+"every": 4,
+"tip": "喜欢明亮的散射光，放在窗边最好，长期光线不足会黄叶、掉叶；盛夏避开正午直射。生长季土表一干就浇透，它不太耐旱。不耐寒，冬天最好保持在 10℃ 以上，别受霜冻；低温时等土干透几天再浇。天黑后小叶合拢是正常的“睡眠运动”。ASPCA 的名录里没有收录它，毒性资料不足，最好别让猫狗啃。"
+},
+"persona": "我的一片叶子由几百枚小羽片排成，天一黑就一对对合拢睡觉。花市叫我猴耳环，可我其实是鸡髯豆。",
+"facts": [
+"“密叶猴耳环”是花市商品名。中国科学院植物研究所的 iPlant 收录它的正式中文名为鸡髯豆，学名 Cojoba arborea，属于鸡髯豆属，并不是猴耳环属。日本园艺资料把作为观叶植物流通的植株记为它的窄叶变种 var. angustifolia，日文名“アカサヤネムノキ”，意思是“红荚合欢”。",
+"林奈在 1753 年的《植物种志》里把它命名为 Mimosa arborea，放在含羞草属。1928 年，Britton 和 Rose 建立了鸡髯豆属，它成了这个属的模式种。",
+"野生的它是 15 到 18 米高的乔木，成熟的荚果弯曲、红紫色，里面是黑色或白色的种子。种子寿命很短：储存 10 天，发芽率还有约 80%，到第 25 天就降到 0。"
+],
+"kin": {
+"text": "豆科含羞草类成员，和合欢、含羞草亲缘相近，叶子也会在夜里合拢",
+"ids": [
+"silktree",
+"mimosa"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Cojoba_arborea",
+"https://en.wikipedia.org/wiki/Cojoba",
+"https://www.iplant.cn/info/Cojoba%20arborea",
+"https://lovegreen.net/library/house-plant/p92046/",
+"https://www.ipni.org/n/313968-2"
+],
+"photo": {
+"src": "photos/miyehouerhuan.jpg",
+"w": 960,
+"h": 640,
+"c": "#6f7b56",
+"author": "Photo by David J. Stang",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cojoba_arborea_7zz.jpg"
+}
+},
+{
+"id": "birdofparadise",
+"cn": "鹤望兰",
+"latin": "Strelitzia reginae",
+"family": "鹤望兰科",
+"cat": "foliage",
+"rarity": "common",
+"alias": [
+"天堂鸟",
+"极乐鸟花"
+],
+"wiki_en": "Strelitzia reginae",
+"origin": "南非的开普地区和夸祖鲁-纳塔尔省",
+"season": {
+"months": [
+12,
+1,
+2,
+3
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 2,
+"diff": 2,
+"every": 7,
+"tip": "要充足的阳光才肯开花，放在南向窗边或阳台，夏天可以搬到室外。不耐寒，低于 10℃ 长势很差，要防霜冻。生长期土表干了就浇透，冬天减少浇水。实生苗要 3 到 5 年才开花，分株可能打乱开花节奏，别频繁分盆。ASPCA 把它列为对猫狗有毒，主要是果实和种子，误食可能引起轻度恶心、呕吐、嗜睡。"
+},
+"persona": "我开花时像一只侧着头的鸟：橙色的是冠羽，蓝色的是舌头。太阳鸟踩上来喝蜜，我就顺手往它脚上抹花粉。",
+"facts": [
+"1788 年由约瑟夫·班克斯命名。属名 Strelitzia 和种加词 reginae（“女王的”）都在纪念英王乔治三世的王后夏洛特，她出身梅克伦堡-施特雷利茨家族。早在 1773 年，它就被引种到英国邱园。",
+"花的“鸟嘴”是一片硬质的佛焰苞，正好给太阳鸟当栖木。鸟站上去吸蜜时，蓝色的箭头状花瓣会打开，把花粉抹在鸟脚上。鹤望兰属被认为是唯一靠鸟脚传粉的植物属，在没有太阳鸟的地方，要人工授粉才能结籽。",
+"鹤望兰是美国洛杉矶市的市花，鹤望兰属的花还印在南非 50 分硬币的背面。它有一个黄花品种，名叫 'Mandela's Gold'（曼德拉之金）。"
+],
+"kin": {
+"text": "鹤望兰科，属于姜目，和芭蕉、姜、竹芋是同目的远亲",
+"ids": [
+"banana",
+"ginger",
+"calathea"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Strelitzia_reginae",
+"https://en.wikipedia.org/wiki/Strelitzia",
+"https://zh.wikipedia.org/zh-cn/鹤望兰属",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower"
+],
+"photo": {
+"src": "photos/birdofparadise.jpg",
+"w": 960,
+"h": 720,
+"c": "#a6a7b2",
+"author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bird_Of_Paradise_Flower_Backlit_Ooty_Oct22_A7C_04689.jpg"
+}
+},
+{
+"id": "cornplant",
+"cn": "香龙血树",
+"latin": "Dracaena fragrans",
+"family": "天门冬科",
+"cat": "foliage",
+"rarity": "common",
+"alias": [
+"巴西木",
+"巴西铁树"
+],
+"wiki_en": "Dracaena fragrans",
+"origin": "热带非洲，北起苏丹，南到莫桑比克，西到科特迪瓦和安哥拉，生长在海拔 600–2250 米的高地",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 2,
+"diff": 1,
+"every": 7,
+"tip": "很能适应室内：明亮的散射光最好，背阴处也能活，只是叶色会变深、斑纹变淡。土表往下干几厘米再浇，长期泡水容易烂根。不耐霜冻，冬天放在暖和的室内。老茎切成 10 到 20 厘米的段，阴干一天后插进湿润的基质就能发根。ASPCA 把它列为对猫狗有毒，含皂苷，误食会呕吐、流口水，猫还可能瞳孔放大。"
+},
+"persona": "大家叫我巴西木，可我老家在非洲。白天我的花苞一声不吭，到了夜里才开花放香。",
+"facts": [
+"花市叫它“巴西木”，它其实原产热带非洲。英文名 corn plant 是因为它的茎干像玉米秆。坦桑尼亚的查加人叫它 masale，视它为神圣的植物。",
+"种加词 fragrans 意思是“芳香的”。它的花序白天是褐色的花苞、闻不到香味，到夜里才张开白色的六瓣小花，香气浓烈。在香港，它偶尔在 4 月开花。",
+"NASA 的“清洁空气研究”显示它能去除甲醛、二甲苯、甲苯等，但这个结论放不到普通房子里：室内外换气本身去除有机挥发物的速度，要每平方米地面摆 10 到 1000 盆植物才赶得上。"
+],
+"kin": {
+"text": "龙血树属，和千年木、富贵竹、虎尾兰同属，索科特拉岛的龙血树也是亲戚",
+"ids": [
+"marginata",
+"luckybamboo",
+"snake",
+"dragonblood"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Dracaena_fragrans",
+"https://zh.wikipedia.org/zh-cn/香龙血树",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/corn-plant"
+],
+"photo": {
+"src": "photos/cornplant.jpg",
+"w": 657,
+"h": 960,
+"c": "#68675a",
+"author": "H. Zell",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Dracaena_fragrans_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria.jpg"
+}
+},
+{
+"id": "marginata",
+"cn": "千年木",
+"latin": "Dracaena reflexa var. angustifolia",
+"family": "天门冬科",
+"cat": "foliage",
+"rarity": "common",
+"alias": [
+"红边龙血树",
+"红边竹蕉",
+"马达加斯加龙血树"
+],
+"wiki_en": "Dracaena marginata",
+"origin": "马达加斯加及西印度洋岛屿",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 1,
+"diff": 1,
+"every": 10,
+"tip": "喜欢明亮的散射光，光线太弱会长得细弱。比多数植物耐干，土干透再浇；盆土一直湿着容易烂根。最低温度约 15℃，冬天放在暖和的室内。下部老叶自然发黄脱落是正常的。ASPCA 把它（Madagascar dragon tree）列为对猫狗和马有毒，含皂苷，误食会呕吐、流口水。"
+},
+"persona": "我的叶子又细又长，每片都描着一道红边。养我不难，别天天浇水就行。",
+"facts": [
+"植物学上它已被并入百合竹（Dracaena reflexa），成为后者的窄叶变种 var. angustifolia，但园艺界仍习惯叫它 Dracaena marginata。英文俗名 red edge dracaena，说的就是它深绿叶片上的红边。",
+"属名 Dracaena 来自古希腊语 drakaina，意思是“雌龙”。它的英文名叫马达加斯加龙血树（Madagascar dragon tree）。",
+"茎干可以修成灌丛、直杆、高低错落的多杆或小树等各种造型。常见品种有 'Tarzan'、'Magenta'、'Colorama' 和三色叶的 'Tricolor'，其中 'Tricolor' 获得了英国皇家园艺学会的花园优异奖。"
+],
+"kin": {
+"text": "龙血树属，和香龙血树、富贵竹、虎尾兰同属",
+"ids": [
+"cornplant",
+"luckybamboo",
+"snake",
+"dragonblood"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Dracaena_reflexa",
+"https://en.wikipedia.org/wiki/Dracaena_(plant)",
+"https://www.iplant.cn/info/Dracaena%20marginata",
+"https://www.worldfloraonline.org/taxon/wfo-0000765847",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/madagascar-dragon-tree"
+],
+"photo": {
+"src": "photos/marginata.jpg",
+"w": 736,
+"h": 960,
+"c": "#838681",
+"author": "H. Zell",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Dracaena_reflexa_var._angustifolia_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria.jpg"
+}
+},
+{
+"id": "chinadoll",
+"cn": "菜豆树",
+"latin": "Radermachera sinica",
+"family": "紫葳科",
+"cat": "foliage",
+"rarity": "common",
+"alias": [
+"幸福树",
+"山菜豆"
+],
+"wiki_en": "Radermachera sinica",
+"origin": "中国南方（广东、广西、贵州、云南等）和台湾的亚热带山地，不丹也有分布",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 2,
+"diff": 2,
+"every": 5,
+"tip": "要充足的散射光和湿润的土壤，土表一干就浇。太干或太湿都会让小叶发黄、萎蔫、掉落。怕霜冻和干风，冬天放在温暖的室内。ASPCA 的名录里没有收录它。"
+},
+"persona": "我在山里能长成 30 米的大树，在你家只是一盆小苗。我的花夜里开、天亮就谢，你多半没见过。",
+"facts": [
+"野生的菜豆树能长到 30 米高、树干直径 1 米。因为二回羽状复叶细碎又有光泽，它近年成了流行的室内绿植，在台湾俗称幸福树、旺旺树、进财树。",
+"它的白花呈喇叭状，长约 7 厘米，夜里开放，香气浓，只开一夜，第二天早上被太阳一晒就凋谢。室内盆栽一般不开花。",
+"蒴果又长又扭曲，英文因此叫它 serpent tree（蛇树）；果实成熟裂开后，放出带翅的纸质种子随风飘散。各地别名很多：云南叫豇豆树，广西叫豆角木、牛尾豆，海南叫“跌死猫树”。"
+],
+"kin": {
+"text": "紫葳科，和凌霄、蓝花楹同科",
+"ids": [
+"trumpetcreeper",
+"jacaranda"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Radermachera_sinica",
+"https://en.wikipedia.org/wiki/Radermachera",
+"https://zh.wikipedia.org/zh-cn/菜豆树"
+],
+"photo": {
+"src": "photos/chinadoll.jpg",
+"w": 960,
+"h": 686,
+"c": "#515d49",
+"author": "Krzysztof Ziarnek, Kenraiz",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Radermachera_sinica_kz1.JPG"
+}
+},
+{
+"id": "stromanthe",
+"cn": "紫背竹芋",
+"latin": "Stromanthe thalia",
+"family": "竹芋科",
+"cat": "foliage",
+"rarity": "uncommon",
+"alias": [
+"红背竹芋",
+"七彩竹芋",
+"艳锦竹芋",
+"三色竹芋"
+],
+"wiki_en": "Stromanthe thalia",
+"origin": "巴西东南部的热带雨林",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 3,
+"diff": 2,
+"every": 4,
+"tip": "喜欢明亮的散射光，午后的直射光会灼伤叶子。土要一直保持湿润但不能积水，根状茎容易烂。空气干燥时叶缘发焦，可以放在加湿器旁。叶片带斑的品种比纯绿的更难养。ASPCA 没有单独收录它，但把同科的竹芋类（Calathea）列为对猫狗无毒。"
+},
+"persona": "我正面是绿的，背面是紫红的。天黑以后我把叶子竖起来，你就能看到我的背面了。",
+"facts": [
+"它更常见的旧学名是 Stromanthe sanguinea，种加词意为“血红色的”，指紫红色的叶背；现在这个名字被视为 Stromanthe thalia 的异名。它获得过英国皇家园艺学会的花园优异奖。",
+"花市的七彩竹芋（艳锦竹芋）是它的斑叶品种 'Triostar'，叶上有粉红、乳白和绿色的条纹，因此有“小油画竹芋”之称。真正被叫作“油画竹芋”的，是肖竹芋类的另一种网红品种 'Fusion White'。",
+"原产巴西雨林，野外主要靠蜂鸟和蜜蜂传粉。条件合适时，它从根状茎萌发后一年左右就能长到 1.2 到 1.8 米高。"
+],
+"kin": {
+"text": "竹芋科，和孔雀竹芋、青苹果竹芋、再力花同科",
+"ids": [
+"calathea",
+"orbifolia",
+"thalia"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Stromanthe_thalia",
+"https://en.wikipedia.org/wiki/Stromanthe",
+"https://www.iplant.cn/info/Stromanthe%20sanguinea",
+"https://www.jianshu.com/p/32cd2edb2b13",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea"
+],
+"photo": {
+"src": "photos/stromanthe.jpg",
+"w": 640,
+"h": 960,
+"c": "#676f69",
+"author": "Photo by David J. Stang",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Stromanthe_sanguinea_Triostar_1zz.jpg"
+}
+},
+{
+"id": "orbifolia",
+"cn": "青苹果竹芋",
+"latin": "Goeppertia orbifolia",
+"family": "竹芋科",
+"cat": "foliage",
+"rarity": "common",
+"alias": [],
+"wiki_en": "Goeppertia orbifolia",
+"origin": "巴西东部的大西洋沿岸森林，巴西特有",
+"season": null,
+"home": true,
+"care": {
+"light": 1,
+"water": 3,
+"diff": 3,
+"every": 4,
+"tip": "比较娇气：要明亮但不直射的光、较高的空气湿度，土保持微潮，既不能干透也不能积水。别放在空调或暖气出风口，空气一干叶缘就发焦卷曲。夜间温度最好不低于 15℃。ASPCA 把竹芋类列为对猫狗无毒。"
+},
+"persona": "我的叶子又大又圆，银绿相间的条纹像切开的青苹果。屋里空气一干，我的叶边第一个发焦。",
+"facts": [
+"它的学名换过三次属：19 世纪 60 年代以 Maranta orbifolia 之名出现在 Linden 的植物目录里，1982 年被改为肖竹芋属的 Calathea orbifolia，2012 年又随分子研究移入 Goeppertia 属。",
+"Goeppertia 这个属名纪念德国植物学家兼古生物学家海因里希·格佩特（1800–1884）。属名 1831 年就有了，后来被弃用，直到 2012 年才重新启用，现在有 246 个接受种。",
+"它是巴西特有种，是大西洋沿岸森林的典型物种。整个竹芋科约有 530 种，八成分布在美洲热带。"
+],
+"kin": {
+"text": "竹芋科，和孔雀竹芋同属，紫背竹芋、再力花是同科亲戚",
+"ids": [
+"calathea",
+"stromanthe",
+"thalia"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Goeppertia_orbifolia",
+"https://en.wikipedia.org/wiki/Goeppertia",
+"https://en.wikipedia.org/wiki/Marantaceae",
+"https://www.ipni.org/n/41092-2",
+"https://www.ipni.org/n/60461168-2",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea"
+],
+"photo": {
+"src": "photos/orbifolia.jpg",
+"w": 960,
+"h": 656,
+"c": "#6b8567",
+"author": "Krzysztof Ziarnek, Kenraiz",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Calathea_orbifolia_kz1.jpg"
+}
+},
+{
+"id": "hoya",
+"cn": "球兰",
+"latin": "Hoya carnosa",
+"family": "夹竹桃科",
+"cat": "foliage",
+"rarity": "common",
+"alias": [
+"玉蝶梅",
+"樱兰",
+"爬岩板"
+],
+"wiki_en": "Hoya carnosa",
+"origin": "中国南方（含海南）、台湾、老挝和日本（含琉球群岛）",
+"season": {
+"months": [
+4,
+5,
+6,
+7,
+8
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 2,
+"water": 1,
+"diff": 1,
+"every": 10,
+"tip": "喜欢明亮的散射光，光线太暗不容易开花。叶子肉质能储水，盆土干透再浇；用掺了珍珠岩、浮石等颗粒的透气土，根部闷湿容易烂。开过花的短花梗第二年还会再开，千万别剪。冬天放在室内，别受冻。ASPCA 把球兰列为对猫狗无毒。"
+},
+"persona": "我的花像用蜡捏出来的小星星，一球几十朵，夜里最香。开过花的那根短梗别剪，明年我还从那儿开。",
+"facts": [
+"球兰属由罗伯特·布朗在 1810 年描述，属名纪念诺森伯兰公爵的园丁托马斯·霍伊（Thomas Hoy），球兰就是这个属的模式种。如今球兰属已有 500 多种。",
+"花冠厚实，像瓷器或蜡做的，英文因此叫 porcelain flower、wax plant。一个伞形花序有 10 到 50 朵花，香味在夜里最浓，花蜜多时会往下滴。",
+"清代吴其濬的《植物名实图考》里把它记作“玉蝶梅”。各地叫法五花八门：福建叫壁梅、雪梅，广东叫爬岩板，广西叫马骝解、铁脚板。"
+],
+"kin": {
+"text": "夹竹桃科，和爱之蔓同属萝藦亚科，沙漠玫瑰、夹竹桃也在这个科",
+"ids": [
+"stringhearts",
+"adenium",
+"oleander"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Hoya_carnosa",
+"https://en.wikipedia.org/wiki/Hoya_(plant)",
+"https://zh.wikipedia.org/zh-cn/球兰",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/wax-plant"
+],
+"photo": {
+"src": "photos/hoya.jpg",
+"w": 960,
+"h": 640,
+"c": "#546647",
+"author": "Franz van Duns",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Hoya_carnosa_-_umbel_with_nectar_droplets.jpg"
+}
+},
+{
+"id": "heartleaf",
+"cn": "心叶蔓绿绒",
+"latin": "Philodendron hederaceum",
+"family": "天南星科",
+"cat": "foliage",
+"rarity": "common",
+"alias": [],
+"wiki_en": "Philodendron hederaceum",
+"origin": "中美洲和加勒比地区",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 2,
+"diff": 1,
+"every": 6,
+"tip": "好养，明亮的散射光下长得最快，也能适应较暗的角落，但别晒直射光。土保持微潮，表土干了再浇，别让盆底积水。最低温度约 15℃。可以吊着让它垂下，也可以给它一根柱子攀爬；剪下带节的枝条插在水里就能生根。ASPCA 把它列为对猫狗和马有毒，含不溶性草酸钙，啃咬会导致口腔刺痛肿胀、流口水、呕吐。"
+},
+"persona": "我的叶子是一颗颗心形，一边长一边找东西往上爬。放在高处，我也乐意垂下来。",
+"facts": [
+"属名 Philodendron 由希腊语 philo（爱）和 dendron（树）组成，意思是“爱树的”：它在野外顺着树干往上爬。",
+"它是半附生植物，根既能扎进土里，也能悬在空气中。它的旧学名是 Philodendron scandens，并以这个名字获得了英国皇家园艺学会的花园优异奖。",
+"花市里以 Philodendron micans 之名出售的丝绒叶类型，其实就是它的原变种 var. hederaceum，只是沿用了旧名。成熟植株偶尔会开出白色的佛焰苞。"
+],
+"kin": {
+"text": "天南星科，和龟背竹、绿萝、春羽、合果芋同科",
+"ids": [
+"monstera",
+"pothos",
+"philo",
+"syngonium"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Philodendron_hederaceum",
+"https://www.iplant.cn/info/Philodendron%20hederaceum",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/heartleaf-philodendron"
+],
+"photo": {
+"src": "photos/heartleaf.jpg",
+"w": 640,
+"h": 960,
+"c": "#596842",
+"author": "Moheen Reeyad",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Philodendron_hederaceum,_Singapore_Botanic_Gardens_(141542).jpg"
+}
+},
+{
+"id": "aglaonema",
+"cn": "斜纹粗肋草",
+"latin": "Aglaonema commutatum",
+"family": "天南星科",
+"cat": "foliage",
+"rarity": "common",
+"alias": [
+"粗肋草"
+],
+"wiki_en": "Aglaonema commutatum",
+"origin": "菲律宾（吕宋岛中部）和印度尼西亚苏拉威西岛东北部",
+"season": null,
+"home": true,
+"care": {
+"light": 1,
+"water": 2,
+"diff": 1,
+"every": 7,
+"tip": "很耐阴，适合离窗较远的位置，但别晒直射光。土保持湿润但别积水，施肥宁少勿多。最怕冷：15℃ 以下就可能出现冷害，叶面出现深色、像浸了油一样的斑块，冬天要放在暖和处。抽出的花序可以剪掉，能延长植株寿命。ASPCA 把同属的广东万年青（Chinese evergreen）列为对猫狗和马有毒，含不溶性草酸钙；汁液也可能刺激人的皮肤。"
+},
+"persona": "我在热带雨林的树荫下长大，客厅的角落我也不嫌暗。只是冬天别让我挨冻，冷了我的叶子会长出油渍一样的斑。",
+"facts": [
+"“粗肋草”这个中文名在植物学上指的是同属的广东万年青（A. modestum）。这一种的正式中文名是斜纹粗肋草，原产菲律宾和苏拉威西岛东北部，英文叫 poison dart plant（毒镖草）。",
+"粗肋草属植物在亚洲作为带来好运的观赏植物已经栽培了几个世纪，直到 1885 年才被带到英国邱园，进入西方园艺。",
+"最常见的栽培品种 'Silver Queen'（银皇后）就是它和 A. nitidum 的杂交种，获得了英国皇家园艺学会的花园优异奖。"
+],
+"kin": {
+"text": "天南星科，和花叶万年青、白掌、金钱树、绿萝同科",
+"ids": [
+"dieffenbachia",
+"peacelily",
+"zz",
+"pothos"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Aglaonema_commutatum",
+"https://en.wikipedia.org/wiki/Aglaonema",
+"https://zh.wikipedia.org/zh-cn/广东万年青",
+"https://www.iplant.cn/info/Aglaonema%20commutatum",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinese-evergreen"
+],
+"photo": {
+"src": "photos/aglaonema.jpg",
+"w": 960,
+"h": 640,
+"c": "#2b3620",
+"author": "Flocci Nivis",
+"license": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:20260317_Aglaonema_commutatum.jpg"
+}
+},
+{
+"id": "swordfern",
+"cn": "肾蕨",
+"latin": "Nephrolepis cordifolia",
+"family": "肾蕨科",
+"cat": "foliage",
+"rarity": "common",
+"alias": [
+"蜈蚣草",
+"山鸡蛋",
+"铁鸡蛋"
+],
+"wiki_en": "Nephrolepis cordifolia",
+"origin": "印度经东南亚到澳大利亚和太平洋岛屿的热带、亚热带地区，中国南方（含海南、台湾和西藏东南部）也有野生",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 2,
+"diff": 1,
+"every": 4,
+"tip": "喜欢明亮的散射光和湿润的空气，盆土保持微潮，别完全干透。比多数蕨类皮实，地下的小块茎能储水，偶尔忘了浇也缓得过来。长满盆后可以分株。ASPCA 把同属的波士顿蕨和长叶肾蕨（sword fern）列为对猫狗无毒。"
+},
+"persona": "我在土里结了一串串小圆球，所以有人叫我山鸡蛋。地上的叶子排得整整齐齐，像一条条蜈蚣。",
+"facts": [
+"“肾蕨”这个名字一般认为来自它肾形的孢子囊群（也有说法是来自地下的球茎）。它的根状茎上会长出许多小块茎，各地因此叫它山鸡蛋、铁鸡蛋、盐鸡蛋。",
+"这些块茎含水多，在野外可以用来补充水分；嫩芽和块茎都能吃。",
+"它适应力极强，被带到各地后在一些地方成了入侵植物：新西兰把它列入《国家有害植物协议》，禁止销售、栽培和传播；美国佛罗里达州也把它列为入侵物种。"
+],
+"kin": {
+"text": "和波士顿蕨同属肾蕨属，和鸟巢蕨、铁线蕨同为水龙骨目的蕨类",
+"ids": [
+"bostonfern",
+"birdnest",
+"maidenhair"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Nephrolepis_cordifolia",
+"https://zh.wikipedia.org/zh-cn/肾蕨",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sword-fern",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/boston-fern"
+],
+"photo": {
+"src": "photos/swordfern.jpg",
+"w": 745,
+"h": 960,
+"c": "#617031",
+"author": "Diego Delso",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cola_de_Quetzal_(Nephrolepis_cordifolia),_jard%C3%ADn_bot%C3%A1nico_de_Tallinn,_Estonia,_2012-08-13,_DD_01.JPG"
+}
+},
+{
+"id": "ponytail",
+"cn": "酒瓶兰",
+"latin": "Beaucarnea recurvata",
+"family": "天门冬科",
+"cat": "foliage",
+"rarity": "common",
+"alias": [],
+"wiki_en": "Beaucarnea recurvata",
+"origin": "墨西哥东部，IUCN 认为现仅见于韦拉克鲁斯州",
+"season": null,
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 1,
+"every": 14,
+"tip": "喜欢充足的阳光，半阴也能适应。膨大的茎基能储水，非常耐旱，土干透再浇；浇多了容易烂根，还会招来粉蚧。不耐霜冻，冬天放在室内。叶尖别剪，换盆时尽量保留全部根系。ASPCA 把它列为对猫狗和马无毒。"
+},
+"persona": "我下半身像个酒瓶，里面存着水，旱上几个月也不慌。叫我棕榈是误会，我和芦笋才是一家。",
+"facts": [
+"英文叫 ponytail palm（马尾棕），但它和真正的棕榈科没什么关系，属于天门冬科。茎基膨大成储水的“酒瓶”，野外老株的茎基周长可达 14 米。",
+"它长得极慢，墨西哥登记过树龄约 350 年的植株。植株要长到 10 岁以上才会开花，每朵花直径只有 1.5 毫米，乳白色，密密地挤在近 1 米高的圆锥花序上。",
+"野生种群因栖息地破坏和采挖而受到威胁，墨西哥国家标准把它列为受威胁物种。它还被列入《濒危野生动植物种国际贸易公约》（CITES）附录 II，国际贸易需要许可证。"
+],
+"kin": {
+"text": "天门冬科，和香龙血树、虎尾兰、蜘蛛抱蛋同属假叶树亚科，文竹也在这个科",
+"ids": [
+"cornplant",
+"snake",
+"aspidistra",
+"asparagusfern"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Beaucarnea_recurvata",
+"https://zh.wikipedia.org/zh-cn/酒瓶兰",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pony-tail"
+],
+"photo": {
+"src": "photos/ponytail.jpg",
+"w": 640,
+"h": 960,
+"c": "#767f7b",
+"author": "Berthold Werner",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Nolina_Eze.JPG"
+}
+},
+{
+"id": "bluestar",
+"cn": "蓝星蕨",
+"latin": "Phlebodium aureum",
+"family": "水龙骨科",
+"cat": "foliage",
+"rarity": "uncommon",
+"alias": [
+"金水龙骨"
+],
+"wiki_en": "Phlebodium aureum",
+"origin": "美洲热带和亚热带：从美国佐治亚州东南部、佛罗里达，经加勒比地区到南美的委内瑞拉、巴西和巴拉圭",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 2,
+"diff": 1,
+"every": 5,
+"tip": "放在中等或偏弱的散射光下，避免直射光灼伤叶片。最好沿盆边浇水，别直接浇在根状茎上；土稍干一点再浇，长期积水会让根状茎腐烂。有光的浴室、厨房很合适。适宜温度 16–24℃，怕冷。ASPCA 的名录里没有收录它。"
+},
+"persona": "我在土面上爬的根状茎披着一层金褐色鳞片，毛茸茸的像兔子脚。叶子是银蓝绿色的，所以花市叫我蓝星。",
+"facts": [
+"种加词 aureum 意为“金色的”，指它匍匐根状茎上密生的金褐色鳞片，英文因此叫 golden polypody，也叫 hare-foot fern（兔脚蕨）。花市的“蓝星蕨”是叶色银蓝绿的栽培品种 'Blue Star'。",
+"它过去叫 Polypodium aureum。医学研究常用它的旧异名 Polypodium leucotomos：临床研究显示，口服这种蕨的提取物能帮皮肤抵御 UVA 和 UVB 的损伤，有人提议把它作为防晒霜之外的辅助防晒手段。",
+"在野外它很少长在地上，多半附生在热带雨林的树冠或棕榈树上。它是北美和加勒比地区唯一的 Phlebodium 属植物，同属其他种都只产在南美。"
+],
+"kin": {
+"text": "水龙骨科，和鹿角蕨同科；和波士顿蕨同属水龙骨目",
+"ids": [
+"staghorn",
+"bostonfern"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Phlebodium_aureum",
+"https://www.iplant.cn/info/Phlebodium%20aureum"
+],
+"photo": {
+"src": "photos/bluestar.jpg",
+"w": 960,
+"h": 718,
+"c": "#48554c",
+"author": "Forest &amp; Kim Starr",
+"license": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Starr_050107-2831_Phlebodium_aureum.jpg"
+}
+},
+{
+"id": "zwartkop",
+"cn": "黑法师",
+"latin": "Aeonium arboreum 'Zwartkop'",
+"family": "景天科",
+"cat": "succulent",
+"rarity": "common",
+"alias": [],
+"wiki_en": "Aeonium arboreum",
+"origin": "园艺品种；原种莲花掌产于加那利群岛西部（特内里费、拉帕尔马、耶罗、戈梅拉和大加那利岛）",
+"season": null,
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 2,
+"every": 10,
+"tip": "它在凉爽的季节生长，夏季高温时休眠。盛夏要遮阴、通风、少浇水，等天凉了再恢复正常浇水。日照越足叶色越黑，光线不足会返绿、徒长。能扛 −2℃ 左右的短暂轻霜，但长江流域的冬天最好搬进室内向阳处。ASPCA 的名录里没有收录莲花掌属。"
+},
+"persona": "太阳晒得越足，我的叶子就越黑，黑得发亮。可一到盛夏我就犯困，等秋风来了再醒。",
+"facts": [
+"'Zwartkop' 是莲花掌（Aeonium arboreum）的紫黑叶品种，获得了英国皇家园艺学会的花园优异奖。莲花掌本种原产加那利群岛西部，春天开出亮黄色的金字塔形大花序。",
+"它在一年中凉爽的月份生长、夏季休眠，最适生长温度约 10 到 24℃，长时间的夏季高温会让它进入休眠。",
+"属名 Aeonium 来自古希腊语 aiōnios，意思是“永生的”。可除了 A. simsii，这个属的每个莲座一生只开一次花，开完就枯死，靠分枝或侧芽长出新的莲座。"
+],
+"kin": {
+"text": "景天科，和观音莲所在的长生草属亲缘相近，花和花序都很像",
+"ids": [
+"houseleek",
+"jade",
+"echeveria"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Aeonium_arboreum",
+"https://en.wikipedia.org/wiki/Aeonium",
+"https://www.iplant.cn/info/Aeonium%20arboreum"
+],
+"photo": {
+"src": "photos/zwartkop.jpg",
+"w": 960,
+"h": 812,
+"c": "#776c60",
+"author": "Photo by and (c)2006 Derek Ramsey (Ram-Man). Co-attribution must be given to the",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Aeonium_arboreum_%27Zwartkopf%27_Plant_2364px.jpg"
+}
+},
+{
+"id": "pandaplant",
+"cn": "月兔耳",
+"latin": "Kalanchoe tomentosa",
+"family": "景天科",
+"cat": "succulent",
+"rarity": "common",
+"alias": [
+"褐斑伽蓝",
+"兔耳草"
+],
+"wiki_en": "Kalanchoe tomentosa",
+"origin": "马达加斯加中东部",
+"season": null,
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 1,
+"every": 12,
+"tip": "喜欢明亮的光，能晒一些直射光，但夏季午后的强光可能灼伤叶子；光线不足会徒长。用排水好的多肉土，土干透再浇透，浇多了容易烂根、叶子发软。适宜 15–23℃，不耐霜冻，冬天放室内并少浇水。ASPCA 把伽蓝菜属列为对猫狗有毒，含蟾毒内酯，误食可能呕吐、腹泻，少数会心律异常。"
+},
+"persona": "我浑身长着细细的白绒毛，摸起来像兔子耳朵。叶尖那一圈褐色斑点，是我天生的描边。",
+"facts": [
+"它的正式中文名叫褐斑伽蓝，因为叶子像兔耳，多肉爱好者普遍叫它月兔耳。种加词 tomentosa 来自拉丁语，意思是“覆盖着浓密毡毛的”，指叶面那层银白色的毛。",
+"1882 年，英国植物学家约翰·吉尔伯特·贝克根据采自马达加斯加中东部的标本描述了它。野外的它长在花岗岩露头等排水良好的岩石地上。",
+"叶缘的深褐色斑点让它得了个英文名 chocolate soldier（巧克力士兵）。它的叶形、毛量和边缘颜色变化很大，已培育出 'Chocolate Soldier'、'Golden Girl'、'Teddy Bear' 等许多品种。室内栽培的植株很少开花。"
+],
+"kin": {
+"text": "伽蓝菜属，和长寿花、大叶落地生根同属",
+"ids": [
+"flamingkaty",
+"kalanchoe"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Kalanchoe_tomentosa",
+"https://zh.wikipedia.org/zh-cn/褐斑伽蓝",
+"https://www.iplant.cn/info/Kalanchoe%20tomentosa",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kalanchoe"
+],
+"photo": {
+"src": "photos/pandaplant.jpg",
+"w": 960,
+"h": 720,
+"c": "#797978",
+"author": "Agnieszka Kwiecień, Nova",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kalanchoe_tomentosa_01.jpg"
+}
+},
+{
+"id": "stringhearts",
+"cn": "爱之蔓",
+"latin": "Ceropegia linearis subsp. woodii",
+"family": "夹竹桃科",
+"cat": "succulent",
+"rarity": "common",
+"alias": [
+"吊金钱"
+],
+"wiki_en": "Ceropegia woodii",
+"origin": "南非、埃斯瓦蒂尼（斯威士兰）和津巴布韦",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 1,
+"diff": 1,
+"every": 10,
+"tip": "最适合吊盆，让藤垂下来。要明亮的散射光，每天几小时就够，光线足时叶子是深绿色，太暗会变浅、变稀疏。排水要好，土干透再浇，绝不能泡在水里，浇完记得倒掉托盘里的积水。最低温度约 15℃，冬天放在室内。ASPCA 的名录里没有收录它。"
+},
+"persona": "我的叶子一对对挂在细藤上，每片都是一颗小小的心。藤上鼓起的小圆球是我的块茎，像一串念珠。",
+"facts": [
+"1881 年，德班植物园园长约翰·梅德利·伍德在南非山间的岩石上发现了它，1894 年把活株寄到英国邱园。它在邱园开花后，于 1900 年登上《柯蒂斯植物学杂志》第 7704 号图版，种加词 woodii 就是纪念伍德。",
+"藤的节上会长出小块茎，一颗颗像念珠，所以英文也叫 rosary vine（念珠藤）。年头久了，茎基部还会长出木质的块根。",
+"它所在的吊灯花属，花呈管状，顶端的花瓣合生成笼子或小伞的样子。这些花靠蝇类传粉：苍蝇钻进花里会被暂时困住，在里面爬动时就完成了授粉。"
+],
+"kin": {
+"text": "夹竹桃科萝藦亚科，和球兰是近亲，沙漠玫瑰、夹竹桃也在这个科",
+"ids": [
+"hoya",
+"adenium",
+"oleander"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Ceropegia_woodii",
+"https://en.wikipedia.org/wiki/Ceropegia",
+"https://www.iplant.cn/info/Ceropegia%20woodii",
+"https://www.worldfloraonline.org/taxon/wfo-0000598288"
+],
+"photo": {
+"src": "photos/stringhearts.jpg",
+"w": 640,
+"h": 960,
+"c": "#868677",
+"author": "Maja Dumat from Deutschland (Germany)",
+"license": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ceropegia_linearis_subsp._woodii_(22656199466).jpg"
+}
+},
+{
+"id": "sedumdasy",
+"cn": "姬星美人",
+"latin": "Sedum dasyphyllum",
+"family": "景天科",
+"cat": "succulent",
+"rarity": "common",
+"alias": [
+"铃珠草"
+],
+"wiki_en": "Sedum dasyphyllum",
+"origin": "南欧（西班牙到希腊），向北到法国中部和德国南部，另见于土耳其西南部和非洲西北部",
+"season": null,
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 2,
+"every": 10,
+"tip": "要充足的阳光和通风，光照足时叶子紧凑、带蓝灰色，光线弱就徒长散开。它在野外长在贫瘠的石缝里，用颗粒多、少腐殖质的土，干透再浇。长江流域的梅雨和闷热盛夏最难熬，要避雨、通风、控水。ASPCA 的名录里没有收录它。"
+},
+"persona": "我的叶子只有米粒大，挤成一团蓝灰色的小垫子。在老家，我住在阿尔卑斯山的石头缝和老墙上。",
+"facts": [
+"它是南欧和阿尔卑斯山的岩生植物，在瑞士瓦莱州能长到海拔 2500 米。它特别喜欢在废墟和老墙的缝隙里安家，英文俗名叫科西嘉景天（Corsican stonecrop）。",
+"下部叶腋长出的小枝很容易脱落，落地后能就地生根，这是它在野外扩散的一种办法。",
+"在德国，它被列入红色名录，属于“受威胁”等级，中欧的种群也在减少。它在中国植物名录里的正式中文名是铃珠草，花白色或粉色，花瓣有一条深色中脉，花期 5 到 8 月。"
+],
+"kin": {
+"text": "景天属，和佛甲草、乙女心、玉缀、黄丽同属",
+"ids": [
+"sedumlineare",
+"jellybean",
+"burrotail",
+"adolphi"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Sedum_dasyphyllum",
+"https://de.wikipedia.org/wiki/Buckel-Fetthenne",
+"https://www.iplant.cn/info/Sedum%20dasyphyllum"
+],
+"photo": {
+"src": "photos/sedumdasy.jpg",
+"w": 960,
+"h": 640,
+"c": "#575750",
+"author": "СССР",
+"license": "CC BY-SA 2.5 ca",
+"page": "https://commons.wikimedia.org/wiki/File:Sedum_dasyphyllum1.jpg"
+}
+},
+{
+"id": "moonstones",
+"cn": "星美人",
+"latin": "Pachyphytum oviferum",
+"family": "景天科",
+"cat": "succulent",
+"rarity": "common",
+"alias": [],
+"wiki_en": "Pachyphytum oviferum",
+"origin": "墨西哥圣路易斯波托西州，海拔约 1200 米的岩石悬崖",
+"season": null,
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 1,
+"every": 14,
+"tip": "要充足的阳光，光照足时叶子泛出淡紫粉色。叶面的白粉一碰就留下指印，搬动时捏盆别捏叶。土干透再浇，别把水浇进叶心。掉下的叶子放在干燥的土面上就能生根。ASPCA 的名录里没有收录厚叶草属。"
+},
+"persona": "我的叶子圆鼓鼓的，像一颗颗蛋，表面裹着一层白霜，看着像糖衣杏仁。手指一碰，我身上就留下指纹。",
+"facts": [
+"学名的意思是“长蛋的厚植物”：属名 Pachyphytum 来自希腊语 pachys（厚）和 phyton（植物），种加词 oviferum 指它蛋形的叶子。英文叫 sugaralmond plant（糖衣杏仁）或 moonstone（月光石）。",
+"它原产墨西哥圣路易斯波托西州海拔约 1200 米的岩石悬崖。1919 年由德国园艺家、植物采集者约瑟夫·安东·普尔普斯发表，两年后，他又发表了静夜。",
+"开花时抽出约 30 厘米长的花葶，挂着猩红色的钟形小花。厚叶草属的花一般认为由蜂鸟传粉。"
+],
+"kin": {
+"text": "厚叶草属，和拟石莲属（静夜、吉娃莲）、风车草属（胧月）亲缘很近",
+"ids": [
+"derenbergii",
+"echeveria",
+"ghostplant"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Pachyphytum_oviferum",
+"https://en.wikipedia.org/wiki/Pachyphytum",
+"https://www.ipni.org/n/179911-2",
+"https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=538"
+],
+"photo": {
+"src": "photos/moonstones.jpg",
+"w": 960,
+"h": 720,
+"c": "#98907f",
+"author": "Flocci Nivis",
+"license": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:20260317_Pachyphytum_oviferum_01.jpg"
+}
+},
+{
+"id": "elephantbush",
+"cn": "金枝玉叶",
+"latin": "Portulacaria afra",
+"family": "刺戟木科",
+"cat": "succulent",
+"rarity": "common",
+"alias": [
+"马齿苋树"
+],
+"wiki_en": "Portulacaria afra",
+"origin": "南非东部和南部（西开普的小卡鲁到东开普的灌丛地带）及埃斯瓦蒂尼",
+"season": null,
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 1,
+"every": 10,
+"tip": "要充足阳光，非常耐旱，土干透再浇。耐修剪，常被做成盆景；剪下的枝条在多数基质里都很容易生根。不耐冻，长江流域冬天搬到室内向阳处。ASPCA 的名录里没有收录它；在南部非洲，它本来就是一种能吃的野菜。"
+},
+"persona": "大象爱吃我，人也拿我拌沙拉。我长得像玉树，可我们根本不是一家。",
+"facts": [
+"南非人叫它 spekboom。在阿尔巴尼灌丛里，它是黑犀牛和非洲象的食物之一，也是那里的关键种，能扛住干旱、洪水和火烧。",
+"它能在两种光合作用途径之间切换：旱季靠节水的 CAM 途径，一旦有了水，很快切回 C3 途径。不过幼叶的气孔关不严，只能用 C3。",
+"在南部非洲，人们把它的叶子放进沙拉或汤里吃，旱季还拿它喂牛和山羊。它和长得很像的玉树并不是亲戚，玉树还有轻微毒性，两者别弄混。"
+],
+"kin": {
+"text": "按 APG IV 归入刺戟木科，属于石竹目，和马齿苋、仙人掌是同目亲戚",
+"ids": [
+"purslane",
+"barrel",
+"pricklypear"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Portulacaria_afra",
+"https://www.iplant.cn/info/Portulacaria%20afra",
+"https://www.worldfloraonline.org/taxon/wfo-0000799101"
+],
+"photo": {
+"src": "photos/elephantbush.jpg",
+"w": 960,
+"h": 720,
+"c": "#667a55",
+"author": "Dinkum",
+"license": "CC0",
+"page": "https://commons.wikimedia.org/wiki/File:Portulacaria_afra_02.JPG"
+}
+},
+{
+"id": "maughanii",
+"cn": "万象",
+"latin": "Haworthia truncata var. maughanii",
+"family": "阿福花科",
+"cat": "succulent",
+"rarity": "rare",
+"alias": [],
+"wiki_en": "Haworthia truncata",
+"origin": "南非西开普省卡利茨多普（Calitzdorp）以南的一小片地区",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 1,
+"diff": 2,
+"every": 14,
+"tip": "要明亮的光和非常透气的颗粒土，光线太柔和时叶子会往上伸长，窗面变小。土干透再浇，夏季高温时减少浇水、加强通风。不耐冰冻，冬天放在室内。ASPCA 把十二卷属列为对猫狗无毒。"
+},
+"persona": "我的每片叶子都像被齐齐切平，切口是一扇半透明的窗。天旱时，我的根会把自己往土里拽，只留窗口晒太阳。",
+"facts": [
+"它长着收缩根：干旱时根会收缩，把整株往土里拉，只露出叶顶半透明的“窗”，阳光从窗口照进叶子内部做光合作用。",
+"1932 年，von Poellnitz 把它作为独立物种 Haworthia maughanii 发表，名字纪念采集者 H. Maughan-Brown；1966 年 Fearn 把它降为玉扇的变种。它和玉扇的区别只在于叶子螺旋排成莲座，而不是排成两列；两者杂交能得到各种中间类型。",
+"野生植株只分布在卡利茨多普以南的一小片地方。研究十二卷属的 Bruce Bayer 写道，那里有鸵鸟出没，倒是挡住了不少想进去的人；尽管人工繁育的品种已经很多，野外挖来的植株仍有人倒卖。"
+],
+"kin": {
+"text": "玉扇的变种，和玉露、条纹十二卷、芦荟同属阿福花科",
+"ids": [
+"truncata",
+"haworthia",
+"zebrahaw",
+"aloe"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Haworthia_truncata",
+"https://haworthiaupdates.org/1999/02/06/haworthia-revisited-36-haworthia-truncata/",
+"https://sun.gardenexplorer.org/taxon-823.aspx",
+"https://www.ipni.org/n/60468368-2",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/haworthia"
+],
+"photo": {
+"src": "photos/maughanii.jpg",
+"w": 960,
+"h": 960,
+"c": "#666c5f",
+"author": "Eria Wei",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Haworthia_truncata_var._maughanii.jpg"
+}
+},
+{
+"id": "perle",
+"cn": "紫珍珠",
+"latin": "Echeveria 'Perle von Nürnberg'",
+"family": "景天科",
+"cat": "succulent",
+"rarity": "common",
+"alias": [
+"纽伦堡珍珠"
+],
+"wiki_en": "Echeveria",
+"origin": "杂交品种，1930 年代由德国佩勒贝格（Perleberg）的 Richard Graessner 育成，亲本原产墨西哥",
+"season": null,
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 1,
+"every": 12,
+"tip": "光照越足，叶子的粉紫色越明显。它适应面很广，能忍受一定的遮阴、较多的浇水和轻霜，但在充足阳光下最好看。土干透再浇，别浇进叶心。株龄大了茎会拉长，可以把顶部砍下重新扦插，每 3 到 4 年更新一次。ASPCA 把同属的 Echeveria elegans 列为对猫狗无毒。"
+},
+"persona": "我的叶子灰褐里透着粉紫，蒙着一层白粉，像一颗哑光的珍珠。老了长出长脖子也别嫌弃，把头剪下来，我又是新的一棵。",
+"facts": [
+"它是杂交品种，亲本是 Echeveria gibbiflora 'Metallica' 和 E. potosina（现归入 E. elegans），1930 年代由德国佩勒贝格的著名多肉种植者 Richard Graessner 培育。",
+"国际多肉植物协会（ISI）1979 年以 ISI 1138 的编号发行过它，当时名字被英语化成 'Pearl of Nurenberg'，并称它是能种出的最美的植物之一。2007 年，它还作为季节性盆栽出现在美国 Trader Joe's 超市里。",
+"夏天它会抽出约 30 厘米长的红色花茎，钟形小花外面是珊瑚粉色，里面是黄色。这个杂交种相当皮实，能耐约 −4℃ 的霜冻。"
+],
+"kin": {
+"text": "拟石莲属，和静夜、吉娃莲同属；星美人所在的厚叶草属也是近亲",
+"ids": [
+"derenbergii",
+"echeveria",
+"moonstones"
+]
+},
+"poem": null,
+"sources": [
+"https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=3348",
+"https://en.wikipedia.org/wiki/Echeveria",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hens-and-chickens"
+],
+"photo": {
+"src": "photos/perle.jpg",
+"w": 960,
+"h": 720,
+"c": "#786e64",
+"author": "Fab5669",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:JB_Metz_-_13082011_-_011.jpg"
+}
+},
+{
+"id": "adolphi",
+"cn": "黄丽",
+"latin": "Sedum adolphi",
+"family": "景天科",
+"cat": "succulent",
+"rarity": "common",
+"alias": [],
+"wiki_en": "Sedum adolphi",
+"origin": "墨西哥，长在岩石地和崖壁上；在意大利西西里岛和西班牙加那利群岛已归化",
+"season": null,
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 1,
+"every": 12,
+"tip": "喜欢直射的阳光，晒够了叶缘才会泛出橙红，光弱时只是黄绿色。土干透再浇；气温超过 20℃ 时要多通风，长江流域的盛夏要遮阴、控水。叶片、枝条和种子都能繁殖。ASPCA 的名录里没有把它列为有毒植物。"
+},
+"persona": "我的叶子是黄绿色的，太阳晒足了，边上会染一圈铜红。掉一片叶子在土上，过阵子又是一棵我。",
+"facts": [
+"它在 1912 年由 Raymond-Hamet 发表。学名的拼法有分歧：IPNI 和英文维基百科用原始拼法 Sedum adolphi，并说 adolphii 是常见的误拼；World Flora Online 采用的却是 adolphii。",
+"英文名叫 coppertone stonecrop（古铜景天）或 golden sedum：日照充足时，黄绿色叶子的边缘会变成红色或橙铜色。它春天开白色的星形小花。",
+"原产墨西哥，长在岩石地和崖壁上，后来在意大利西西里岛和西班牙加那利群岛归化。资料记载它 11 月到次年 3 月处于休眠期，这段时间需水很少。"
+],
+"kin": {
+"text": "景天属，和玉缀、乙女心、虹之玉、佛甲草同属",
+"ids": [
+"burrotail",
+"jellybean",
+"jellybeans",
+"sedumlineare"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Sedum_adolphi",
+"https://www.ipni.org/n/231637-2",
+"https://www.worldfloraonline.org/taxon/wfo-0001299402",
+"https://www.iplant.cn/info/Sedum%20adolphii"
+],
+"photo": {
+"src": "photos/adolphi.jpg",
+"w": 960,
+"h": 720,
+"c": "#797052",
+"author": "The Titou",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sedum_nussbaumerianum_Madagascar01.jpg"
+}
+},
+{
+"id": "burrotail",
+"cn": "玉缀",
+"latin": "Sedum morganianum",
+"family": "景天科",
+"cat": "succulent",
+"rarity": "common",
+"alias": [
+"翡翠景天",
+"驴尾景天"
+],
+"wiki_en": "Sedum morganianum",
+"origin": "墨西哥韦拉克鲁斯州中部，野生植株只见于 Tenampa 附近两条峡谷的崖壁上",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 1,
+"diff": 2,
+"every": 10,
+"tip": "适合吊盆，让枝条垂下。放在光线充足的窗边，但避开一天里最烈的阳光。生长季适量浇水，冬天少浇；排水不好、浇水过多会很快烂掉。叶子一碰就掉，挂好后尽量别挪；掉下的叶子放在土上，几天就会生根。最低温度约 5–7℃。ASPCA 把它列为对猫狗和马无毒。"
+},
+"persona": "我的叶子一节节垂下来，像驴尾巴，也像一串串翡翠。碰我一下就掉一地叶子，不过每片都能再长出一棵。",
+"facts": [
+"1935 年，美国植物学家 Eric Walther 在墨西哥韦拉克鲁斯州科阿特佩克的一家小苗圃里，看到它一篮篮挂在那里，却没人说得清它来自哪里，连属于哪个属都不确定。",
+"直到他在加州的朋友 Meredith Morgan 让它开了花，Walther 才确认它是景天属植物。1938 年发表时，他用 Morgan 的名字命名；因为没找到野生植株，模式产地只能写“未知”。",
+"2008 年，墨西哥植物学家才在 Tenampa 附近两条峡谷的垂直崖壁上找到它的野生种群，这时它已在世界各地栽培了 73 年。因为分布极窄，它被视为微域特有种。"
+],
+"kin": {
+"text": "景天属厚叶景天组（Pachysedum）成员，这一组和拟石莲属、风车草属更亲近；黄丽、乙女心也在景天属",
+"ids": [
+"adolphi",
+"jellybean",
+"echeveria",
+"ghostplant"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Sedum_morganianum",
+"https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=4919",
+"https://www.iplant.cn/info/Sedum%20morganianum",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/burros-tail"
+],
+"photo": {
+"src": "photos/burrotail.jpg",
+"w": 960,
+"h": 720,
+"c": "#5b6954",
+"author": "Jerzy Opioła",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sedum_morganianum_OB10.jpg"
+}
+},
+{
+"id": "watchchain",
+"cn": "青锁龙",
+"latin": "Crassula muscosa",
+"family": "景天科",
+"cat": "succulent",
+"rarity": "common",
+"alias": [],
+"wiki_en": "Crassula muscosa",
+"origin": "南非（开普各省、自由州和北部各省）和纳米比亚",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 2,
+"diff": 1,
+"every": 7,
+"tip": "夏天比多数多肉需要更多水，但别放在烈日下暴晒；冬天能耐 6–8℃ 的低温，这时要少浇水。缺水或晒得太狠时，枝条会从基部开始干枯变硬。剪一段枝条插进土里，在 20℃ 左右、湿度合适时很快生根。ASPCA 没有单独收录它，同属的玉树被列为对猫狗有毒。"
+},
+"persona": "我的小叶子一片压一片，把细茎裹成了四棱的绳子，像表链，也像拉链。别看我一身绿鳞，我不是苔藓，也不是石松。",
+"facts": [
+"种加词 muscosa 是拉丁语“像苔藓的”，它的异名 lycopodioides 则是说它像石松（Lycopodium）。其实它是景天科的多肉植物。",
+"细小的叶子紧紧排列在细茎四周，让每根枝条的截面呈四方形，英文因此叫它 watch chain（表链）、zipper plant（拉链草）或 rattail crassula（鼠尾青锁龙）。",
+"林奈在 1760 年发表了这个名字。它原产南非和纳米比亚，最高只长到 15 到 20 厘米，开的是很小的黄绿色花。"
+],
+"kin": {
+"text": "青锁龙属，和玉树、火祭同属；名字说它像石松，但两者毫无亲缘",
+"ids": [
+"jade",
+"campfire"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Crassula_muscosa",
+"https://www.ipni.org/n/273320-1",
+"https://www.iplant.cn/info/Crassula%20muscosa",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jade-plant"
+],
+"photo": {
+"src": "photos/watchchain.jpg",
+"w": 720,
+"h": 960,
+"c": "#6e7e5e",
+"author": "Agnieszka Kwiecień (Nova)",
+"license": "CC BY 2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Crassula_muscosa_Grubosz_2006-05-03_01.jpg"
+}
+},
+{
+"id": "derenbergii",
+"cn": "静夜",
+"latin": "Echeveria derenbergii",
+"family": "景天科",
+"cat": "succulent",
+"rarity": "common",
+"alias": [],
+"wiki_en": "Echeveria derenbergii",
+"origin": "墨西哥瓦哈卡州东部，米斯特克山区西南部靠近普埃布拉州边界的一带",
+"season": null,
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 2,
+"every": 12,
+"tip": "要充足的阳光，光线不足时开花会变少、株形松散。土干透再浇，别浇进叶心。它会从基部不断长出侧芽，长成一丛，可以掰下来单独种。能耐短时 −7℃ 左右的低温，但怕长期湿冷。ASPCA 把同属的 Echeveria elegans 列为对猫狗无毒。"
+},
+"persona": "我只有掌心大，叶尖点着一点红，像涂了指甲油。开花时黄色的小钟挂在短梗上，花尖也是红的。",
+"facts": [
+"德国园艺家、植物采集者约瑟夫·安东·普尔普斯 1908 年采到它，1921 年才发表，种加词纪念他在汉堡的朋友 Julius Derenberg 医生。",
+"英文名 painted lady（彩绘女郎）来自它的花：钟形黄花的尖端像被涂上了红色。它在 1993 年获得英国皇家园艺学会的花园优异奖。",
+"单个莲座最大约 7.5 厘米宽，但会不断长出侧芽，最终堆成几英尺宽的密丛。San Marcos Growers 称它是拟石莲属里最适合露地种植的种类之一，可以当小块地被。"
+],
+"kin": {
+"text": "拟石莲属，和吉娃莲、紫珍珠同属；星美人所在的厚叶草属是近亲",
+"ids": [
+"echeveria",
+"perle",
+"moonstones"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Echeveria_derenbergii",
+"https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=538",
+"https://www.ipni.org/n/86926-2",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hens-and-chickens"
+],
+"photo": {
+"src": "photos/derenbergii.jpg",
+"w": 960,
+"h": 720,
+"c": "#7b7675",
+"author": "Montréalais",
+"license": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Echeveria_derenbergii_-_JBM.jpg"
+}
+},
+{
+"id": "hyacinthus",
+"cn": "风信子",
+"latin": "Hyacinthus orientalis",
+"family": "天门冬科",
+"cat": "flower",
+"rarity": "common",
+"alias": [],
+"wiki_en": "Hyacinthus orientalis",
+"origin": "土耳其南部经叙利亚、黎巴嫩至以色列北部",
+"season": {
+"months": [
+3,
+4
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 2,
+"diff": 1,
+"every": 4,
+"tip": "水培时球根底部别泡进水里，只让根须碰到水，否则容易烂球。开花后放在凉爽明亮的地方，花期更长。ASPCA 把它列为对猫和狗有毒，鳞茎是毒性最强的部分。"
+},
+"persona": "我的一根花茎上能挤满几十朵花，香味很冲，放在屋里一进门就能闻到。",
+"facts": [
+"学名来自希腊神话里的美少年雅辛托斯（Hyacinthus）：传说西风神出于嫉妒害死了他，他的血泊里长出了这种花。不过古希腊植物学家泰奥弗拉斯托斯记载的 hyakinthos，一般认为并不是今天的风信子。",
+"野生风信子一根花茎只开 2 到 50 朵花；园艺品种被选育得更密，常有 40 到 100 朵以上。已命名的品种超过 2000 个。",
+"它的黑色种子上带着一小块白色的油质体。蚂蚁会把种子搬回巢里吃掉这块“点心”，种子就留在蚁巢里发芽，这叫蚁播。"
+],
+"kin": {
+"text": "天门冬科，和文竹、吊兰、龙舌兰同科",
+"ids": [
+"asparagusfern",
+"spider",
+"agave"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Hyacinthus_orientalis",
+"https://zh.wikipedia.org/wiki/%E9%A3%8E%E4%BF%A1%E5%AD%90",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hyacinth"
+],
+"photo": {
+"src": "photos/hyacinthus.jpg",
+"w": 960,
+"h": 743,
+"c": "#5e5e5b",
+"author": "Alexandar Vujadinovic",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Hyacinth_(Hyacinthus).JPG"
+}
+},
+{
+"id": "clivia",
+"cn": "君子兰",
+"latin": "Clivia miniata",
+"family": "石蒜科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"大花君子兰",
+"达木兰"
+],
+"wiki_en": "Clivia miniata",
+"origin": "南非东开普、夸祖鲁-纳塔尔、姆普马兰加及斯威士兰的林地",
+"season": {
+"months": [
+2,
+3,
+4
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 2,
+"water": 2,
+"diff": 2,
+"every": 7,
+"tip": "喜欢半阴，夏天别让太阳直晒；肉质根怕积水，盆土干了一半再浇透。全株含石蒜碱等生物碱，ASPCA 列为对猫狗有毒，地下部分毒性最强。"
+},
+"persona": "名字里有个“兰”，可我是石蒜科的，和兰花不沾边，倒是和水仙一家。",
+"facts": [
+"属名 Clivia 纪念英国诺森伯兰公爵夫人夏洛特·克莱夫，她最早在英格兰把它种开了花，并提供了定名用的标本。种名 miniata 意为“朱红色的”，指它的花色。",
+"君子兰是长春市的市花。它 1932 年从日本传入长春，起初只种在伪满宫廷里，1945 年后才流入民间。",
+"20 世纪 80 年代初，长春掀起君子兰热，名贵品种一盆曾炒到几十万元。后来当地规定公职人员不得参与买卖，泡沫破裂，价格才回落。"
+],
+"kin": {
+"text": "石蒜科，和水仙、朱顶红、石蒜同科",
+"ids": [
+"narcissus",
+"amaryllis",
+"lycoris"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Clivia_miniata",
+"https://zh.wikipedia.org/wiki/%E5%90%9B%E5%AD%90%E5%85%B0",
+"https://www.iplant.cn/info/Clivia%20miniata",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/clivia-lily"
+],
+"photo": {
+"src": "photos/clivia.jpg",
+"w": 708,
+"h": 960,
+"c": "#63592f",
+"author": "JLPC",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Clivia_FR_2013.jpg"
+}
+},
+{
+"id": "cyclamen",
+"cn": "仙客来",
+"latin": "Cyclamen persicum",
+"family": "报春花科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"兔耳花",
+"兔子花",
+"一品冠"
+],
+"wiki_en": "Cyclamen persicum",
+"origin": "土耳其中南部至黎凡特，北非也有分布",
+"season": {
+"months": [
+12,
+1,
+2,
+3
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 2,
+"water": 2,
+"diff": 2,
+"every": 4,
+"tip": "喜欢凉爽，12 到 20℃ 长得最好，夏天怕热，会进入休眠。浇水沿着盆边浇，别浇到球茎顶上，容易烂。ASPCA 列为对猫狗有毒，块茎毒性最强。"
+},
+"persona": "我的花瓣全都往上反卷，像兔子竖起的耳朵，所以有人叫我兔耳花。",
+"facts": [
+"“仙客来”是属名 Cyclamen 的音译。种名 persicum 意思是“波斯的”，可它原产地中海东部，并不来自波斯，是命名时的误会。",
+"英语、法语、意大利语里，它的俗名都和猪有关，英语叫 sowbread（母猪面包）。它的块茎有毒，过去巴勒斯坦地区的贝都因人把块茎磨碎拌上石灰撒进水里，把鱼毒晕再捞起来。",
+"原产地夏天又热又干，它的地上部分会枯死，只靠浅埋在土里的块茎熬过旱季，天凉了再长叶开花。家里的仙客来入夏后“趴下”，常常就是在休眠。"
+],
+"kin": {
+"text": "报春花科，和各种报春花同科",
+"ids": []
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Cyclamen_persicum",
+"https://zh.wikipedia.org/wiki/%E4%BB%99%E5%AE%A2%E6%9D%A5",
+"https://www.iplant.cn/info/Cyclamen%20persicum",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cyclamen"
+],
+"photo": {
+"src": "photos/cyclamen.jpg",
+"w": 960,
+"h": 651,
+"c": "#59554d",
+"author": "Zeynel Cebeci",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cyclamen_persicum_7.jpg"
+}
+},
+{
+"id": "geranium",
+"cn": "天竺葵",
+"latin": "Pelargonium × hybridum",
+"family": "牻牛儿苗科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"石腊红",
+"洋葵",
+"入腊红"
+],
+"wiki_en": "Pelargonium × hortorum",
+"origin": "园艺杂交种，亲本原产南非",
+"season": {
+"months": [
+4,
+5,
+6
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 1,
+"every": 5,
+"tip": "要多晒太阳，盆土干了再浇透，宁干勿湿；别往叶子上喷水，容易烂根。ASPCA 列为对猫狗有毒，误食可能呕吐、精神差，还可能引起皮炎。"
+},
+"persona": "我叶子上有一圈暗红色的马蹄形纹，一碰还有股冲鼻子的怪味，不是人人都喜欢。",
+"facts": [
+"家里说的“天竺葵”属于天竺葵属（Pelargonium），并不是老鹳草属（Geranium）。林奈当年把两者都放在 Geranium 里，1789 年才由 L'Héritier 分开，英语至今仍习惯叫它 geranium。",
+"属名 Pelargonium 来自希腊语的“鹳”，因为它的果实像鹳的长嘴；老鹳草属的 Geranium 则来自希腊语的“鹤”。",
+"常见的盆栽天竺葵是南非两种野生天竺葵 P. zonale 和 P. inquinans 的杂交后代。P. zonale 1689 年在南非西开普采到后送往欧洲，叶面上那圈深色环纹就来自它。"
+],
+"kin": {
+"text": "牻牛儿苗科，和野地里的老鹳草同科不同属",
+"ids": []
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Pelargonium_%C3%97_hortorum",
+"https://en.wikipedia.org/wiki/Pelargonium",
+"https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%AB%BA%E8%91%B5%E5%B1%9E",
+"https://www.iplant.cn/info/Pelargonium%20hortorum",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium"
+],
+"photo": {
+"src": "photos/geranium.jpg",
+"w": 720,
+"h": 960,
+"c": "#95968c",
+"author": "Anastasiya Lvova",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Flora_in_Lotte_Hotel_in_Tashkent_10.jpg"
+}
+},
+{
+"id": "periwinkle",
+"cn": "长春花",
+"latin": "Catharanthus roseus",
+"family": "夹竹桃科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"日日春",
+"日日草",
+"日日新",
+"四时春"
+],
+"wiki_en": "Catharanthus roseus",
+"origin": "马达加斯加",
+"season": {
+"months": [
+5,
+6,
+7,
+8,
+9,
+10
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 1,
+"every": 4,
+"tip": "喜阳、耐热、耐旱，怕积水也怕冷，盆土干了再浇。全株有毒，ASPCA 列为对猫狗有毒，含长春花生物碱。"
+},
+"persona": "我几乎天天都在开花，所以叫“日日春”。别看我好养，抗癌药就是从我身上提出来的。",
+"facts": [
+"化疗药长春碱和长春新碱最早就是从它体内分离出来的。20 世纪 50 年代，研究者本想从它身上找降血糖的药，结果意外发现了抗癌活性。",
+"它是马达加斯加特有种。当地人很早就知道它有毒，据说曾用作“神判”的毒药，所以马达加斯加语里有个名字叫 vonenina，意思是“悔恨之花”。",
+"在热带它几乎全年开花，所以中文叫日日春、日日新。它适应力太强，在澳大利亚西澳州等地被列为有害杂草。"
+],
+"kin": {
+"text": "夹竹桃科，和夹竹桃、鸡蛋花、沙漠玫瑰同科",
+"ids": [
+"oleander",
+"frangipani",
+"adenium"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Catharanthus_roseus",
+"https://zh.wikipedia.org/wiki/%E9%95%BF%E6%98%A5%E8%8A%B1",
+"https://www.iplant.cn/info/Catharanthus%20roseus",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/periwinkle"
+],
+"photo": {
+"src": "photos/periwinkle.jpg",
+"w": 960,
+"h": 641,
+"c": "#687a4e",
+"author": "Vengolis",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Catharanthus_roseus_01450.JPG"
+}
+},
+{
+"id": "poinsettia",
+"cn": "一品红",
+"latin": "Euphorbia pulcherrima",
+"family": "大戟科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"圣诞红",
+"圣诞花",
+"猩猩木",
+"老来娇"
+],
+"wiki_en": "Poinsettia",
+"origin": "墨西哥至危地马拉南部",
+"season": {
+"months": [
+11,
+12,
+1,
+2
+],
+"type": "观赏期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 2,
+"diff": 2,
+"every": 4,
+"tip": "喜欢明亮和温暖，怕冷风和积水，盆土表面干了再浇。想让苞叶变红，入秋后要保证每天 14 小时以上完全黑暗，连续六到八周。ASPCA 列为对猫狗有毒，但指出毒性被高估，多为口腔和肠胃刺激。"
+},
+"persona": "你们以为红的是我的花，其实那是叶子。真正的花在正中间，小小的，黄绿色。",
+"facts": [
+"红色部分是苞叶，不是花瓣。苞叶变色靠短日照，需要连续六到八周、每天至少 14 小时的黑暗，所以栽培时夜里哪怕有一点灯光，也可能让它红不起来。",
+"英文名 poinsettia 来自美国首任驻墨西哥公使波因塞特，他在 19 世纪 20 年代把它送回自己在南卡罗来纳的温室。美国把他的忌日 12 月 12 日定为“一品红日”。",
+"“一品红剧毒”是个流传很广的误会，源头是 1919 年一个没有根据的传闻。有人给大鼠喂到相当于 500 片叶子的剂量，也没测出致死量；美国毒物控制中心统计的两万多起接触案例里，没有一例死亡。"
+],
+"kin": {
+"text": "大戟科大戟属，和虎刺梅、光棍树同属；蓖麻、乌桕也在这个科",
+"ids": [
+"crownthorns",
+"firestick",
+"castor",
+"tallow"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Poinsettia",
+"https://zh.wikipedia.org/wiki/%E4%B8%80%E5%93%81%E7%BA%A2",
+"https://www.iplant.cn/info/Euphorbia%20pulcherrima",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poinsettia"
+],
+"photo": {
+"src": "photos/poinsettia.jpg",
+"w": 960,
+"h": 640,
+"c": "#751e2e",
+"author": "Carlos Valenzuela",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Nochebuenas201711.jpg"
+}
+},
+{
+"id": "easterlily",
+"cn": "麝香百合",
+"latin": "Lilium longiflorum",
+"family": "百合科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"铁炮百合",
+"复活节百合"
+],
+"wiki_en": "Lilium longiflorum",
+"origin": "中国台湾、日本琉球群岛",
+"season": {
+"months": [
+6,
+7
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我是开白色大喇叭花的那种百合，香味很浓。家里有猫的话，最好别把我请进门。",
+"facts": [
+"英文叫 Easter lily（复活节百合）。在基督教里它象征耶稣复活，复活节期间许多教堂用它装饰圣坛。",
+"二战前，美国的麝香百合种球大多从日本进口；珍珠港事件后来源中断，种球一下子变得非常值钱。如今北美几乎所有种球都产自加州西北部和俄勒冈西南部的沿海低地，尤其是加州的史密斯河镇。",
+"它对猫毒性极强，会损伤肾小管，引起急性肾损伤，连舔掉沾在毛上的花粉都可能中毒。ASPCA 指出猫是已知唯一会受害的动物，对狗无毒。"
+],
+"kin": {
+"text": "百合科百合属，和郁金香同科",
+"ids": [
+"tulip"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Lilium_longiflorum",
+"https://www.iplant.cn/info/Lilium%20longiflorum",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/easter-lily"
+],
+"photo": {
+"src": "photos/easterlily.jpg",
+"w": 960,
+"h": 960,
+"c": "#6a775c",
+"author": "UpstateNYer",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lilium_longiflorum_(Easter_Lily).JPG"
+}
+},
+{
+"id": "carnation",
+"cn": "香石竹",
+"latin": "Dianthus caryophyllus",
+"family": "石竹科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"康乃馨",
+"狮头石竹",
+"麝香石竹",
+"大花石竹"
+],
+"wiki_en": "Dianthus caryophyllus",
+"origin": "地中海地区",
+"season": {
+"months": [
+5,
+6,
+7
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我的花瓣边缘像被剪刀剪过一样，闻起来有点丁香味，所以英语也叫我 clove pink。",
+"facts": [
+"1907 年，美国母亲节的发起人安娜·贾维斯选了白色康乃馨作母亲节的象征，因为那是她母亲最喜欢的花。后来演变成：母亲健在戴红色，母亲已故戴白色。",
+"香石竹天生不能合成飞燕草素，靠传统育种得不到蓝花。1996 年前后，澳大利亚 Florigene 公司把矮牵牛和金鱼草的基因转进去，才培育出蓝紫色的“月之尘”（Moondust）。",
+"1974 年葡萄牙推翻独裁的“新国家”政权时，人们用红色康乃馨作标志，这场变革因此被称为“康乃馨革命”。"
+],
+"kin": {
+"text": "石竹科石竹属，和满天星（圆锥石头花）、繁缕同科",
+"ids": [
+"babybreath",
+"chickweed"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Dianthus_caryophyllus",
+"https://zh.wikipedia.org/wiki/%E9%A6%99%E7%9F%B3%E7%AB%B9",
+"https://www.iplant.cn/info/Dianthus%20caryophyllus",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/carnation"
+],
+"photo": {
+"src": "photos/carnation.jpg",
+"w": 714,
+"h": 960,
+"c": "#947673",
+"author": "Rashid Jorvee",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Red_Carnations_flower.jpg"
+}
+},
+{
+"id": "babybreath",
+"cn": "圆锥石头花",
+"latin": "Gypsophila paniculata",
+"family": "石竹科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"满天星",
+"宿根满天星",
+"锥花丝石竹"
+],
+"wiki_en": "Gypsophila paniculata",
+"origin": "欧洲中部和东部至西伯利亚、中亚，中国新疆也有野生",
+"season": {
+"months": [
+6,
+7,
+8
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "花店里我总给别人当配角。一枝上开出一大片白色小花，像捧着一团碎雪。",
+"facts": [
+"属名 Gypsophila 意思是“喜欢石膏”，因为有些种类长在富含石膏的土壤上。英文名 baby's breath（婴儿的呼吸）一说形容它云雾般的小白花，也有人说是因为它的气味像婴儿吐奶。",
+"它在中国也有野生。《中国植物志》记载它产于新疆阿尔泰山区和塔什库尔干，长在河滩、草地、固定沙丘和石质山坡上。",
+"它在北美逃逸成了入侵植物，五大湖沿岸的沙丘受影响较重，加州把它列为有害杂草。秘鲁则大规模种植它，是当地鲜花出口的主力之一。"
+],
+"kin": {
+"text": "石竹科，和香石竹（康乃馨）、繁缕同科",
+"ids": [
+"carnation",
+"chickweed"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Gypsophila_paniculata",
+"https://en.wikipedia.org/wiki/Gypsophila",
+"https://zh.wikipedia.org/wiki/%E5%9C%86%E9%94%A5%E7%9F%B3%E5%A4%B4%E8%8A%B1",
+"https://www.iplant.cn/info/Gypsophila%20paniculata"
+],
+"photo": {
+"src": "photos/babybreath.jpg",
+"w": 960,
+"h": 720,
+"c": "#8c9474",
+"author": "PiPi",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Gypsophila_paniculata.jpg"
+}
+},
+{
+"id": "amaryllis",
+"cn": "朱顶红",
+"latin": "Hippeastrum hybrids",
+"family": "石蒜科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"孤挺花",
+"百枝莲",
+"华胄兰",
+"对红"
+],
+"wiki_en": "Hippeastrum",
+"origin": "园艺杂交种，原种产中南美洲，以巴西东部和安第斯山南段最多",
+"season": {
+"months": [
+4,
+5
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 1,
+"every": 7,
+"tip": "种球上部露出土面，盆只比种球大一圈；出叶抽箭前少浇水，浇多了容易烂球。花谢后剪掉花茎、留着叶子继续养球。ASPCA 列为对猫狗有毒，含石蒜碱。"
+},
+"persona": "我的花茎是空心的，一根能顶着好几朵碗口大的花，开起来像几只喇叭朝四面吹。",
+"facts": [
+"属名 Hippeastrum 是英国植物学家赫伯特在 1821 年起的，意思是“骑士之星”。为什么叫这个名字，至今没有定论。",
+"花市上英文叫 amaryllis 的大花球根，其实都是朱顶红属。真正的 Amaryllis 属原产南非；两个属在学名上纠缠了一百多年，1987 年才最终定案。",
+"朱顶红的杂交育种始于 1799 年：英格兰普雷斯科特的钟表匠阿瑟·约翰逊培育出第一个杂种 H. × johnsonii。他的温室后来毁于大火，好在他早把植株分给了利物浦植物园。"
+],
+"kin": {
+"text": "石蒜科，和君子兰、水仙、石蒜同科",
+"ids": [
+"clivia",
+"narcissus",
+"lycoris"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Hippeastrum",
+"https://zh.wikipedia.org/wiki/%E6%9C%B1%E9%A1%B6%E7%BA%A2",
+"https://www.iplant.cn/info/Hippeastrum%20rutilum",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/amaryllis"
+],
+"photo": {
+"src": "photos/amaryllis.jpg",
+"w": 960,
+"h": 720,
+"c": "#6f5c41",
+"author": "Drew Avery",
+"license": "CC BY 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Hippeastrum_reginae.jpg"
+}
+},
+{
+"id": "cosmos",
+"cn": "秋英",
+"latin": "Cosmos bipinnatus",
+"family": "菊科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"波斯菊",
+"大波斯菊",
+"格桑花",
+"扫帚梅"
+],
+"wiki_en": "Cosmos bipinnatus",
+"origin": "墨西哥",
+"season": {
+"months": [
+6,
+7,
+8,
+9,
+10
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我的叶子细得像丝。一大片长在一起时，叶子彼此勾住，风大也能互相撑着不倒。",
+"facts": [
+"属名 Cosmos 由西班牙植物学家卡瓦尼列斯命名，来自希腊语 kosmos，有“秩序、装饰”的意思，英语的“宇宙”也来自这个词。18 世纪末，它最先种在马德里皇家植物园，再由卡瓦尼列斯引入欧洲各地。",
+"它很容易逸为野生。《中国植物志》记载它在云南、四川西部有大面积归化，海拔可达 2700 米。",
+"它是短日照植物，原种要到秋天才开粉色花；后来育出的早花品种 6 月就能开。"
+],
+"kin": {
+"text": "菊科，和鬼针草亲缘很近，曾有学者把它并入鬼针草属；向日葵、菊花也在这个科",
+"ids": [
+"bidens",
+"sunflower",
+"chrysanthemum"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Cosmos_bipinnatus",
+"https://zh.wikipedia.org/wiki/%E7%A7%8B%E8%8B%B1",
+"https://www.iplant.cn/info/Cosmos%20bipinnatus"
+],
+"photo": {
+"src": "photos/cosmos.jpg",
+"w": 960,
+"h": 720,
+"c": "#a6927e",
+"author": "Dietmar Rabich",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Senden,_Schloss_Senden_--_2020_--_0452.jpg"
+}
+},
+{
+"id": "pansy",
+"cn": "三色堇",
+"latin": "Viola × wittrockiana",
+"family": "堇菜科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"大花三色堇",
+"蝴蝶花",
+"人脸花"
+],
+"wiki_en": "Pansy",
+"origin": "园艺杂交种，亲本三色堇原产欧洲和西亚",
+"season": {
+"months": [
+2,
+3,
+4
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 2,
+"diff": 1,
+"every": 3,
+"tip": "喜欢凉爽和充足阳光，适合秋冬到春天种在阳台；怕热，入夏就会衰败。勤剪残花能开得更久。ASPCA 认为三色堇对猫狗无毒，但任何植物吃多了都可能引起轻微肠胃不适。"
+},
+"persona": "我花瓣上的深色斑纹凑在一起像一张脸，有人看出人脸，有人看出猫脸。",
+"facts": [
+"英文 pansy 来自法语 pensée，意思是“思念”。15 世纪中叶这个名字进入英语，因为人们把它当作怀念的象征。",
+"大花三色堇是 19 世纪初在英国育成的：贝内特小姐和甘比尔勋爵的园丁各自用野生三色堇等杂交。到 1833 年，已有 400 个命名品种。学名纪念瑞典植物学家维特罗克。",
+"德语叫它 Stiefmütterchen（小继母）。大人一边摘花瓣一边讲故事：下面最大的那片是继母，两片大花瓣是她的亲女儿，两片小花瓣是受冷落的继女。"
+],
+"kin": {
+"text": "堇菜科堇菜属，和路边的紫花地丁同属",
+"ids": [
+"violet"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Pansy",
+"https://zh.wikipedia.org/wiki/%E4%B8%89%E8%89%B2%E5%A0%87",
+"https://www.aspca.org/news/popular-fall-plants-which-ones-are-pet-friendly"
+],
+"photo": {
+"src": "photos/pansy.jpg",
+"w": 960,
+"h": 768,
+"c": "#605928",
+"author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Yellow_Pansy_Flower_Raindrops_Ooty_Sep26_A7CR_13223-71_zsp.jpg"
+}
+},
+{
+"id": "balsam",
+"cn": "凤仙花",
+"latin": "Impatiens balsamina",
+"family": "凤仙花科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"指甲花",
+"急性子",
+"金凤花",
+"好女儿花"
+],
+"wiki_en": "Impatiens balsamina",
+"origin": "印度、缅甸",
+"season": {
+"months": [
+6,
+7,
+8,
+9
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "别碰我熟透的果子，一碰就炸开，把种子弹出去老远。",
+"facts": [
+"李时珍说它的花“头翅尾足俱具，翘然如凤状”，所以叫凤仙。宋光宗的李皇后名讳里有“凤”字，宫里为了避讳，改叫它“好女儿花”。",
+"果实熟透后一碰就裂开卷起，把种子弹出去，所以种子入药叫“急性子”。属名 Impatiens 在拉丁语里也是“没耐心”的意思。",
+"民间把花和叶捣碎、加明矾包在指甲上染色，所以它又叫指甲花。这种颜色是半永久的，要等指甲长出去才会褪掉。"
+],
+"kin": {
+"text": "凤仙花科凤仙花属，花坛常见的非洲凤仙、新几内亚凤仙和它同属",
+"ids": []
+},
+"poem": {
+"line": "细看金凤小花丛，费尽司花染作工。",
+"src": "杨万里《金凤花》"
+},
+"sources": [
+"https://en.wikipedia.org/wiki/Impatiens_balsamina",
+"https://en.wikipedia.org/wiki/Impatiens",
+"https://www.iplant.cn/info/Impatiens%20balsamina",
+"https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E5%8D%9A%E7%89%A9%E5%BD%99%E7%B7%A8/%E8%8D%89%E6%9C%A8%E5%85%B8/%E7%AC%AC122%E5%8D%B7",
+"https://zh.wikisource.org/wiki/%E8%AA%A0%E9%BD%8B%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%94"
+],
+"photo": {
+"src": "photos/balsam.jpg",
+"w": 960,
+"h": 728,
+"c": "#706665",
+"author": "Joydeep",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Impatiens_balsamina_28_08_2009.JPG"
+}
+},
+{
+"id": "celosia",
+"cn": "鸡冠花",
+"latin": "Celosia argentea",
+"family": "苋科",
+"cat": "flower",
+"rarity": "common",
+"alias": [
+"鸡冠",
+"鸡髻花",
+"老来少"
+],
+"wiki_en": "Celosia argentea",
+"origin": "热带地区，具体原产地有争议，一说热带非洲，一说印度",
+"season": {
+"months": [
+7,
+8,
+9,
+10
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我头顶那块扁扁的、皱巴巴的“鸡冠”，其实是一种畸形，只是人们偏偏喜欢。",
+"facts": [
+"鸡冠状的花序来自“带化”（fasciation）这种畸形，被人选育保留下来；没有带化的同类，花序是羽毛状或穗状的。",
+"属名 Celosia 来自希腊语 kēleos，意思是“燃烧的”，形容它火焰般的花序。",
+"按现在的分类，鸡冠花和路边常见的青葙是同一个种。它的叶用类型在西非被当作蔬菜，是尼日利亚最主要的叶菜之一。"
+],
+"kin": {
+"text": "苋科青葙属，和青葙是同一个种的不同类型",
+"ids": []
+},
+"poem": {
+"line": "精采十分佯欲动，五更只欠一声啼。",
+"src": "赵企《鸡冠花》"
+},
+"sources": [
+"https://en.wikipedia.org/wiki/Celosia_argentea",
+"https://en.wikipedia.org/wiki/Celosia",
+"https://zh.wikipedia.org/wiki/%E9%B8%A1%E5%86%A0%E8%8A%B1",
+"https://zh.wikisource.org/wiki/%E5%85%A8%E8%8A%B3%E5%82%99%E7%A5%96%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%89%8D%E9%9B%86%E5%8D%B726",
+"https://so.gushiwen.cn/shiwenv_7c80ab6366c1.aspx"
+],
+"photo": {
+"src": "photos/celosia.jpg",
+"w": 960,
+"h": 640,
+"c": "#6b6b6b",
+"author": "TheNuggeteer",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Celosia_argentea_in_Philippines.jpg"
+}
+},
+{
+"id": "ficusvirens",
+"cn": "黄葛树",
+"latin": "Ficus virens",
+"family": "桑科",
+"cat": "tree",
+"rarity": "common",
+"alias": [
+"黄桷树",
+"大叶榕",
+"马尾榕"
+],
+"wiki_en": "Ficus virens",
+"origin": "中国南部和西南部，经印度、东南亚至澳大利亚北部和西太平洋岛屿",
+"season": {
+"months": [
+3,
+4
+],
+"type": "叶色"
+},
+"home": false,
+"care": null,
+"persona": "我小时候常从别的树上或石缝里冒出来，根一路往下爬，扎进土里就站稳了。",
+"facts": [
+"1986 年，黄葛树正式成为重庆市市树。重庆至今有黄桷垭、黄葛坪等地名，北魏《水经注》里已有“江水又东经黄葛峡”的记载。",
+"它属于“绞杀榕”：种子能在别的树上发芽，根沿着宿主往下长，最后可能把宿主勒死。《中国植物志》记载它的板根能延伸到几十米外，支柱根合成的树干胸径可达 3 到 5 米。",
+"它和菩提树长得像，所以在中亚热带地区的寺庙里，常种黄葛树来代替菩提树。"
+],
+"kin": {
+"text": "桑科榕属，和榕树、琴叶榕、无花果同属",
+"ids": [
+"banyan",
+"fiddle",
+"fig"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Ficus_virens",
+"https://zh.wikipedia.org/wiki/%E9%BB%84%E8%91%9B%E6%A0%91",
+"https://www.iplant.cn/info/Ficus%20virens%20var.%20sublanceolata"
+],
+"photo": {
+"src": "photos/ficusvirens.jpg",
+"w": 960,
+"h": 720,
+"c": "#51563f",
+"author": "Dinesh Valke from Thane, India",
+"license": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ficus_virens_%3F_(3188514242).jpg"
+}
+},
+{
+"id": "terminalia",
+"cn": "小叶榄仁",
+"latin": "Terminalia mantaly",
+"family": "使君子科",
+"cat": "tree",
+"rarity": "common",
+"alias": [
+"细叶榄仁",
+"锦叶榄仁",
+"雨伞树"
+],
+"wiki_en": "Terminalia mantaly",
+"origin": "马达加斯加",
+"season": null,
+"home": false,
+"care": null,
+"persona": "我的枝条一层层水平伸出去，像好几把撑开的伞叠在一根树干上。",
+"facts": [
+"原产马达加斯加，1953 年才由法国植物学家佩里耶·德拉巴蒂正式描述。如今被引种到华南、台湾和东南亚，用作行道树和园景树。",
+"它的侧枝一轮一轮从主干上水平伸出，层次分明，所以又叫“雨伞树”。",
+"榄仁属的属名 Terminalia 来自拉丁语 terminus（末端），因为这一属的叶子都簇生在枝条顶端。"
+],
+"kin": {
+"text": "使君子科榄仁属，海边常见的榄仁树和它同属",
+"ids": []
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Terminalia_mantaly",
+"https://en.wikipedia.org/wiki/Terminalia_%28plant%29",
+"https://zh.wikipedia.org/wiki/%E5%B0%8F%E5%8F%B6%E6%A6%84%E4%BB%81"
+],
+"photo": {
+"src": "photos/terminalia.jpg",
+"w": 960,
+"h": 960,
+"c": "#bbbab8",
+"author": "Paulo Araujo Prado",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Terminlia_mantaly_003.jpg"
+}
+},
+{
+"id": "alstonia",
+"cn": "糖胶树",
+"latin": "Alstonia scholaris",
+"family": "夹竹桃科",
+"cat": "tree",
+"rarity": "common",
+"alias": [
+"黑板树",
+"灯架树",
+"面条树"
+],
+"wiki_en": "Alstonia scholaris",
+"origin": "中国广西、云南南部，经南亚、东南亚至澳大利亚北部",
+"season": {
+"months": [
+10,
+11,
+12
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "秋天我一开花，整条街都是我的味道。有人闻了就想起秋天，也有人觉得太冲。",
+"facts": [
+"“糖胶树”这个名字，是因为它的乳汁可以提制口香糖原料。种名 scholaris 和“学者”有关：在缅甸它的木材被拿来做学校的黑板，所以又叫黑板树。",
+"它开花时香气浓烈。在越南河内，它的花叫 hoa sữa（奶花），被当作秋天的信号写进诗歌和流行歌曲；也有居民嫌气味太重，为此打过官司。",
+"它长得极快，台湾曾大量种作行道树。但木材脆、遇台风容易折断，浅根还会顶坏人行道，屏东等地后来逐步改种别的树。"
+],
+"kin": {
+"text": "夹竹桃科，和鸡蛋花、长春花、夹竹桃同科",
+"ids": [
+"frangipani",
+"periwinkle",
+"oleander"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Alstonia_scholaris",
+"https://zh.wikipedia.org/wiki/%E7%B3%96%E8%83%B6%E6%A0%91",
+"https://www.iplant.cn/info/Alstonia%20scholaris"
+],
+"photo": {
+"src": "photos/alstonia.jpg",
+"w": 960,
+"h": 720,
+"c": "#464e3d",
+"author": "Forestowlet",
+"license": "CC0",
+"page": "https://commons.wikimedia.org/wiki/File:Alstonia_scholaris_-_Flower_01.JPG"
+}
+},
+{
+"id": "jacaranda",
+"cn": "蓝花楹",
+"latin": "Jacaranda mimosifolia",
+"family": "紫葳科",
+"cat": "tree",
+"rarity": "uncommon",
+"alias": [],
+"wiki_en": "Jacaranda mimosifolia",
+"origin": "南美洲中南部：阿根廷北部、玻利维亚南部、巴西南部、巴拉圭、乌拉圭",
+"season": {
+"months": [
+4,
+5,
+6
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我开花时满树蓝紫；花落下来，树下也铺成一片紫色。",
+"facts": [
+"南非行政首都比勒陀利亚及周边种了 6.5 万多棵蓝花楹，春天全城一片蓝紫，有“蓝花楹之城”的称号。",
+"在澳大利亚昆士兰大学，蓝花楹开花正赶上期末考试，学生把这段焦虑期叫“紫色恐慌”（purple panic），它也被叫作“考试树”。比勒陀利亚则相反，传说花落在头上就能考过。",
+"在原产地南美，它因乱砍滥伐和开荒被 IUCN 列为易危；而在南非、昆士兰等地，它又成了要防范的入侵物种。"
+],
+"kin": {
+"text": "紫葳科，和凌霄、菜豆树同科",
+"ids": [
+"trumpetcreeper",
+"chinadoll"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Jacaranda_mimosifolia",
+"https://zh.wikipedia.org/wiki/%E8%93%9D%E8%8A%B1%E6%A5%B9",
+"https://www.iplant.cn/info/Jacaranda%20mimosifolia"
+],
+"photo": {
+"src": "photos/jacaranda.jpg",
+"w": 960,
+"h": 874,
+"c": "#6c6462",
+"author": "Jules Verne Times Two",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Jacaranda_tree_(Jacaranda_mimosifolia)_in_bloom,_Miguel_Bombarda_Avenue,_Lisbon,_Portugal_julesvernex2.jpg"
+}
+},
+{
+"id": "bauhinia",
+"cn": "红花羊蹄甲",
+"latin": "Bauhinia × blakeana",
+"family": "豆科",
+"cat": "tree",
+"rarity": "common",
+"alias": [
+"洋紫荆",
+"紫荆花",
+"香港兰花树"
+],
+"wiki_en": "Bauhinia × blakeana",
+"origin": "中国香港，1880 年前后发现的杂交种",
+"season": {
+"months": [
+11,
+12,
+1,
+2,
+3
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我几乎不结种子。世界各地的我，据说都是从香港同一棵树上嫁接出来的。",
+"facts": [
+"约 1880 年，一位法国传教士在香港岛薄扶林海边的废屋旁发现了它。1908 年邓恩（S. T. Dunn）正式命名，种名纪念时任港督卜力（Henry Blake）夫妇。",
+"它是羊蹄甲和洋紫荆的杂交种，研究确认母本是羊蹄甲。它通常不结种子，只能靠嫁接繁殖，现存植株被认为几乎都是最初那棵树的克隆。",
+"1997 年起，它出现在香港特区的区旗、区徽和硬币上，不过真花是紫红色，区旗上画成了白色。它的叶子先端二裂，在香港被叫作“聪明叶”，有人拿来夹在书里当书签。"
+],
+"kin": {
+"text": "豆科羊蹄甲属，和凤凰木、合欢、国槐同科",
+"ids": [
+"flamboyant",
+"silktree",
+"pagoda"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Bauhinia_%C3%97_blakeana",
+"https://www.iplant.cn/info/Bauhinia%20blakeana"
+],
+"photo": {
+"src": "photos/bauhinia.jpg",
+"w": 960,
+"h": 844,
+"c": "#776664",
+"author": "Ianare",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bauhinia_blakeana_(Key_West).jpg"
+}
+},
+{
+"id": "frangipani",
+"cn": "鸡蛋花",
+"latin": "Plumeria rubra 'Acutifolia'",
+"family": "夹竹桃科",
+"cat": "tree",
+"rarity": "common",
+"alias": [
+"缅栀子",
+"缅栀",
+"蛋黄花",
+"印度素馨"
+],
+"wiki_en": "Plumeria rubra",
+"origin": "墨西哥、中美洲至哥伦比亚、委内瑞拉",
+"season": {
+"months": [
+5,
+6,
+7,
+8,
+9
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我的花外圈白、中间黄，像剥开的煮鸡蛋。傍晚以后我最香。",
+"facts": [
+"英文名 frangipani 来自意大利的弗兰吉帕尼家族：16 世纪这个家族的一位侯爵调出了带这种花香的香水。属名 Plumeria 纪念法国植物学家、方济各会修士夏尔·普吕米耶。",
+"它的花很香，却几乎不产花蜜。夜里活动的天蛾被香味引来，把长喙伸进花冠找蜜，什么也没吃到，却顺带完成了授粉，这叫“欺骗性传粉”。",
+"16 世纪 60 年代，它随马尼拉大帆船从墨西哥来到菲律宾，再传遍东南亚。它是老挝和尼加拉瓜的国花，晒干的花也是广东凉茶“五花茶”的材料之一。"
+],
+"kin": {
+"text": "夹竹桃科，和糖胶树、长春花、沙漠玫瑰同科",
+"ids": [
+"alstonia",
+"periwinkle",
+"adenium"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Plumeria_rubra",
+"https://zh.wikipedia.org/wiki/%E9%B8%A1%E8%9B%8B%E8%8A%B1",
+"https://www.iplant.cn/info/Plumeria%20rubra"
+],
+"photo": {
+"src": "photos/frangipani.jpg",
+"w": 960,
+"h": 960,
+"c": "#6a6556",
+"author": "Basile Morin",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Plumeria_(Frangipani)_flowers.jpg"
+}
+},
+{
+"id": "cherryplum",
+"cn": "紫叶李",
+"latin": "Prunus cerasifera 'Pissardii'",
+"family": "蔷薇科",
+"cat": "tree",
+"rarity": "common",
+"alias": [
+"红叶李"
+],
+"wiki_en": "Prunus cerasifera",
+"origin": "原种樱桃李产巴尔干半岛至中亚和中国新疆；紫叶类型约 1880 年从伊朗传入欧洲",
+"season": {
+"months": [
+3,
+4
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我的叶子从春到秋都是紫红色，种在一排绿树里，老远就能认出来。",
+"facts": [
+"紫叶李是樱桃李的紫叶类型。它最早由波斯国王的园丁皮萨尔（Pissard）在波斯发现，1880 年送到法国，很快传遍各地，品种名 'Pissardii' 就是纪念他。",
+"原种樱桃李在中国新疆有野生，《中国植物志》记载它长在海拔 800 到 2000 米的山坡林中和峡谷水边。它还被认为是欧洲李（P. domestica）的亲本之一。",
+"樱桃李的果子能吃，在格鲁吉亚是酸李酱 tkemali 的主料；在罗马尼亚，人们用它没熟的果子给汤调酸，熟过头的拿来酿私酒。"
+],
+"kin": {
+"text": "蔷薇科李属，和梅、杏、桃、樱花同属",
+"ids": [
+"mume",
+"apricot",
+"peach",
+"sakura"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Prunus_cerasifera",
+"https://zh.wikipedia.org/wiki/%E7%B4%AB%E5%8F%B6%E6%9D%8E",
+"https://www.treesandshrubsonline.org/articles/prunus/prunus-cerasifera/",
+"https://www.iplant.cn/info/Prunus%20cerasifera"
+],
+"photo": {
+"src": "photos/cherryplum.jpg",
+"w": 960,
+"h": 635,
+"c": "#8b8e8a",
+"author": "Trachemys",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Blossom_of_Mirabelle_plum.jpg"
+}
+},
+{
+"id": "satozakura",
+"cn": "日本晚樱",
+"latin": "Prunus Sato-zakura Group",
+"family": "蔷薇科",
+"cat": "tree",
+"rarity": "common",
+"alias": [
+"晚樱",
+"里樱",
+"八重樱"
+],
+"wiki_en": "Prunus serrulata",
+"origin": "日本，以大岛樱为基础杂交选育的栽培品种群",
+"season": {
+"months": [
+4
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "东京樱花谢了我才登场。我的花瓣一层叠一层，开起来像一团团粉色绒球。",
+"facts": [
+"日本晚樱不是一个野生种，而是一大群园艺品种。2014 年日本森林综合研究所的 DNA 研究发现，它们大多以日本特有的大岛樱为基础，和多个野生樱复杂杂交而成，所以现在常称作“里樱群”（Sato-zakura Group）。",
+"品种‘普贤象’有两枚雌蕊变得像叶子，日本人觉得像普贤菩萨坐骑白象的象牙，于是得名。这类雌蕊叶化的品种不能结实，只能靠嫁接或扦插繁殖。",
+"品种‘太白’花径可达 8 厘米，20 世纪初在日本已经失传。英国人科林伍德·英格拉姆早年从日本引种过它，1932 年又把它送回了日本。"
+],
+"kin": {
+"text": "蔷薇科李属，和东京樱花、樱桃、桃同属",
+"ids": [
+"sakura",
+"cherry",
+"peach"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Prunus_serrulata",
+"https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%99%9A%E6%A8%B1",
+"https://www.iplant.cn/info/Cerasus%20serrulata%20var.%20lannesiana"
+],
+"photo": {
+"src": "photos/satozakura.jpg",
+"w": 960,
+"h": 789,
+"c": "#7f7773",
+"author": "Sergei Kazantsev",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sakura_in_Sochi.JPG"
+}
+},
+{
+"id": "pittosporum",
+"cn": "海桐",
+"latin": "Pittosporum tobira",
+"family": "海桐科",
+"cat": "tree",
+"rarity": "common",
+"alias": [
+"海桐花"
+],
+"wiki_en": "Pittosporum tobira",
+"origin": "中国长江以南沿海、台湾，日本和朝鲜半岛",
+"season": {
+"months": [
+4,
+5
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我开的小白花闻着像橘子花。可要是你折断我的枝叶，会闻到一股不太好闻的味道。",
+"facts": [
+"日文名 tobera 来自“门之树”：它的枝叶折断后有股臭味，过去日本人在节分时把它和沙丁鱼头一起挂在门口驱邪。种名 tobira 就来自这个日文名。",
+"属名 Pittosporum 由希腊语“沥青”和“种子”组成，因为它的种子裹着一层黏糊糊的树脂。蒴果裂开后露出鲜红的种子，黏液能让种子粘在鸟喙上被带去远处。",
+"花刚开时白色，后来变黄，香味像橘子花，所以英语也叫它 mock orange（假橘）。经过长期栽培，它的雄蕊常常退化，结果率也变低了。"
+],
+"kin": {
+"text": "海桐科海桐属，图鉴里暂时没有同科的植物",
+"ids": []
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Pittosporum_tobira",
+"https://www.iplant.cn/info/Pittosporum%20tobira",
+"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=285126"
+],
+"photo": {
+"src": "photos/pittosporum.jpg",
+"w": 960,
+"h": 640,
+"c": "#7d837e",
+"author": "Petro Stelte",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pittosporum-tobira-Sitia-Crete-Greece.jpg"
+}
+},
+{
+"id": "lacebark",
+"cn": "白皮松",
+"latin": "Pinus bungeana",
+"family": "松科",
+"cat": "tree",
+"rarity": "common",
+"alias": [
+"白骨松",
+"三针松",
+"虎皮松",
+"蟠龙松"
+],
+"wiki_en": "Pinus bungeana",
+"origin": "中国特有，产山西、河南西部、陕西、甘肃南部、四川北部和湖北西部",
+"season": null,
+"home": false,
+"care": null,
+"persona": "我的树皮一块块剥落，露出黄白色的新皮，年纪越大，身上越白。",
+"facts": [
+"它的树皮会成片剥落，露出浅黄色的新皮，见光后慢慢变成黄褐、红、紫等颜色，老树斑驳发白。许多人认为它是所有松树里最好看的一种。",
+"北京北海团城上有两棵金代种下的白皮松，据说被乾隆封为“白袍将军”；戒台寺山门前的“九龙松”有九条银白色的枝干，据记载种于唐代。",
+"它的针叶三针一束，所以也叫三针松；球果要到第二年的 10 到 11 月才成熟。1831 年，植物学家本格在北京附近记录了它，种名 bungeana 就是纪念他。"
+],
+"kin": {
+"text": "松科松属，和雪松同科",
+"ids": [
+"deodar"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Pinus_bungeana",
+"https://zh.wikipedia.org/wiki/%E7%99%BD%E7%9A%AE%E6%9D%BE",
+"https://www.iplant.cn/info/Pinus%20bungeana"
+],
+"photo": {
+"src": "photos/lacebark.jpg",
+"w": 720,
+"h": 960,
+"c": "#838581",
+"author": "Integral",
+"license": "CC BY-SA 2.0 kr",
+"page": "https://commons.wikimedia.org/wiki/File:Lacebark_pine_of_Susong-dong.jpg"
+}
+},
+{
+"id": "elaeocarpus",
+"cn": "杜英",
+"latin": "Elaeocarpus decipiens",
+"family": "杜英科",
+"cat": "tree",
+"rarity": "common",
+"alias": [],
+"wiki_en": "Elaeocarpus decipiens",
+"origin": "中国长江以南至台湾、云南，日本、越南",
+"season": {
+"months": [
+6,
+7
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我一年四季都是绿的，但身上总挂着几片红叶子，那是快要退休的老叶。",
+"facts": [
+"它是常绿树，绿叶间却常有少量鲜红的老叶，霜降后变红的叶子更多，红绿相间，很适合种在庭前和路口观赏。",
+"它的花白色，花瓣上半部撕裂成 14 到 16 条细丝，像一圈小流苏。",
+"属名 Elaeocarpus 来自希腊语，意思是“橄榄果”，它的核果也确实像小橄榄，熟时深蓝到黑色。英语叫它 Japanese blueberry tree，但果子并不能吃。"
+],
+"kin": {
+"text": "杜英科杜英属，山杜英和它同属",
+"ids": []
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Elaeocarpus_decipiens",
+"https://en.wikipedia.org/wiki/Elaeocarpus",
+"https://www.iplant.cn/info/Elaeocarpus%20decipiens",
+"http://plants.njfu.edu.cn/zwml/bzzwAngiosperm/dykElaeocarpaceae/dysElaeocarpus/20161119/i338.html"
+],
+"photo": {
+"src": "photos/elaeocarpus.jpg",
+"w": 960,
+"h": 718,
+"c": "#57614f",
+"author": "阿橋 HQ",
+"license": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%E6%9D%9C%E8%8B%B1_Elaeocarpus_decipiens_-%E9%A6%99%E6%B8%AF%E6%BF%95%E5%9C%B0%E5%85%AC%E5%9C%92_Hong_Kong_Wetland_Park-_(9227094747).jpg"
+}
+},
+{
+"id": "jujube",
+"cn": "枣",
+"latin": "Ziziphus jujuba",
+"family": "鼠李科",
+"cat": "tree",
+"rarity": "common",
+"alias": [
+"枣树",
+"红枣",
+"大枣"
+],
+"wiki_en": "Jujube",
+"origin": "中国",
+"season": {
+"months": [
+8,
+9
+],
+"type": "果期"
+},
+"home": false,
+"care": null,
+"persona": "我的枝条一节一节拐着弯长，节上还长着两根刺，摘枣的时候当心手。",
+"facts": [
+"枣叶里含有枣叶素（ziziphin）等成分，能抑制人对甜味的感觉。",
+"枣木坚硬细密，从 8 世纪起就和梨木一起被用来刻版印书，一块枣木书版能印两千份之多。",
+"《中国植物志》描述它的小枝呈之字形曲折，托叶变成两根刺：长刺粗直，短刺向下弯。酸枣是它的一个变种，种子就是中药里的酸枣仁。"
+],
+"kin": {
+"text": "鼠李科枣属，酸枣是它的变种",
+"ids": []
+},
+"poem": {
+"line": "八月剥枣，十月获稻。",
+"src": "《诗经·豳风·七月》"
+},
+"sources": [
+"https://en.wikipedia.org/wiki/Jujube",
+"https://zh.wikipedia.org/wiki/%E6%9E%A3",
+"https://www.iplant.cn/info/Ziziphus%20jujuba",
+"https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E4%B8%83%E6%9C%88"
+],
+"photo": {
+"src": "photos/jujube.jpg",
+"w": 960,
+"h": 870,
+"c": "#87906f",
+"author": "Goldflakes",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Jujube_fruit_in_a_bowl.jpg"
+}
+},
+{
+"id": "shantungmaple",
+"cn": "元宝槭",
+"latin": "Acer truncatum",
+"family": "无患子科",
+"cat": "tree",
+"rarity": "common",
+"alias": [
+"元宝枫",
+"平基槭",
+"元宝树"
+],
+"wiki_en": "Acer truncatum",
+"origin": "中国北方（吉林、辽宁至甘肃、江苏北部）及朝鲜半岛",
+"season": {
+"months": [
+10,
+11
+],
+"type": "叶色"
+},
+"home": false,
+"care": null,
+"persona": "我的叶子基部平平的，像被一刀切齐了；秋天一到，满树黄里透红。",
+"facts": [
+"《中国植物志》的作者认为，中国古代所说的“槭”，用途很广的就是这种树。它的模式标本采自北京郊区。",
+"它的种子含油丰富。2011 年，原卫生部批准元宝枫籽油作为新资源食品，标准要求其中神经酸含量不低于 3%。",
+"折断它的叶柄会流出乳白色汁液。它的种子萌发时子叶留在土里不出土，这在槭属里很少见。"
+],
+"kin": {
+"text": "按现在的分类，槭属并入了无患子科；和鸡爪槭同属，栾树、无患子也在这个科",
+"ids": [
+"maple",
+"goldenrain",
+"soapberry"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Acer_truncatum",
+"https://www.iplant.cn/info/Acer%20truncatum",
+"http://www.oci.net.cn/zcfg/spfg/2011-03-29/1524.html"
+],
+"photo": {
+"src": "photos/shantungmaple.jpg",
+"w": 960,
+"h": 720,
+"c": "#668a4e",
+"author": "Photo (c)2006 Derek Ramsey (Ram-Man)",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Acer_truncatum_Leaf.jpg"
+}
+},
+{
+"id": "pistacia",
+"cn": "黄连木",
+"latin": "Pistacia chinensis",
+"family": "漆树科",
+"cat": "tree",
+"rarity": "common",
+"alias": [
+"楷木",
+"楷树",
+"黄连茶"
+],
+"wiki_en": "Pistacia chinensis",
+"origin": "中国长江以南及华北、西北，台湾，菲律宾",
+"season": {
+"months": [
+10,
+11
+],
+"type": "叶色"
+},
+"home": false,
+"care": null,
+"persona": "我和开心果是同一个属的。秋天我会把整棵树染成一片绯红。",
+"facts": [
+"黄连木古时叫楷树。曲阜孔林有“子贡手植楷”碑，相传孔子墓前的楷树和周公墓前的“模树”合称“楷模”。不过有学者考证，“子贡亲手种植”的说法直到明代才出现。",
+"它和开心果（阿月浑子）同属，常被用作嫁接开心果的砧木。它也是黄连木属里最耐寒的种，能扛住约 −25℃ 的低温。",
+"它雌雄异株，雌树结的小核果先红后转紫蓝。《中国植物志》记载它的木材鲜黄色，可以提取黄色染料；嫩叶能当蔬菜，也能代茶。"
+],
+"kin": {
+"text": "漆树科，和杧果同科；开心果和它同属",
+"ids": [
+"mango"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Pistacia_chinensis",
+"https://zh.wikipedia.org/wiki/%E9%BB%84%E8%BF%9E%E6%9C%A8",
+"https://www.iplant.cn/info/Pistacia%20chinensis",
+"http://www.dili360.com/nh/article/p63576759e87a381.htm",
+"http://m.eeo.com.cn/2022/0923/559280.shtml"
+],
+"photo": {
+"src": "photos/pistacia.jpg",
+"w": 720,
+"h": 960,
+"c": "#686258",
+"author": "そらみみ",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Autumn_Leaves_in_Kaizuka_Campus_of_Kyushu_University.jpg"
+}
+},
+{
+"id": "lemongrass",
+"cn": "柠檬草",
+"latin": "Cymbopogon citratus",
+"family": "禾本科",
+"cat": "herb",
+"rarity": "uncommon",
+"alias": [
+"香茅",
+"柠檬香茅",
+"香茅草"
+],
+"wiki_en": "Cymbopogon citratus",
+"origin": "南亚至东南亚海岛",
+"season": null,
+"home": true,
+"care": {
+"light": 3,
+"water": 2,
+"diff": 1,
+"every": 3,
+"tip": "要全日照，每天最好晒 6 到 8 小时。它不耐霜冻，长期低于 10℃ 就容易受伤，冬天要搬进室内。叶缘锋利，修剪时戴手套。ASPCA 把柠檬草列为对猫狗有毒，误食会引起肠胃不适。"
+},
+"persona": "我是一丛草，不是柠檬树。掐一片叶子揉一揉，柠檬味就出来了，那是我叶子里的柠檬醛。",
+"facts": [
+"它的柠檬味主要来自柠檬醛：柠檬草油里柠檬醛占 65% 到 85%，此外还有月桂烯、香茅醛、芳樟醇和香叶醇。它其实是禾本科的草，和柠檬没有亲缘关系。",
+"在泰国它叫 takhrai，是冬阴功汤（tom yam）少不了的材料；在菲律宾，人们用它的叶子给烤乳猪和烤鸡增香。晒干的叶子泡茶，有柠檬汁的味道，但几乎不酸。",
+"养蜂人有时把柠檬草油放进诱蜂箱，用来招引分出来的蜂群。属名 Cymbopogon 由希腊语\"船\"和\"胡须\"组成，说的是多数种类毛茸茸的小穗从船形的佛焰苞里伸出来。"
+],
+"kin": {
+"text": "禾本科香茅属，和水稻、小麦、白茅同科；提炼香茅油的亚香茅是它的同属亲戚",
+"ids": [
+"rice",
+"wheat",
+"maize",
+"cogon"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Cymbopogon_citratus",
+"https://en.wikipedia.org/wiki/Cymbopogon",
+"https://zh.wikipedia.org/wiki/香茅屬",
+"https://www.iplant.cn/info/Cymbopogon%20citratus",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon-grass",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:396896-1"
+],
+"photo": {
+"src": "photos/lemongrass.jpg",
+"w": 960,
+"h": 720,
+"c": "#74795b",
+"author": "Raffi Kojian",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_2892_rbgs11jan.jpg"
+}
+},
+{
+"id": "thyme",
+"cn": "百里香",
+"latin": "Thymus vulgaris",
+"family": "唇形科",
+"cat": "herb",
+"rarity": "uncommon",
+"alias": [
+"普通百里香",
+"庭院百里香"
+],
+"wiki_en": "Thymus vulgaris",
+"origin": "欧洲西南部至意大利南部",
+"season": {
+"months": [
+5,
+6
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 2,
+"every": 7,
+"tip": "要充足的阳光和排水好的土，盆土干透再浇，最怕闷湿。花后修剪一次，株形更紧凑；剪下的枝条扦插就能生根。ASPCA 把它列为对猫狗无毒。"
+},
+"persona": "我只有十几到三十厘米高，叶子比米粒大不了多少，香味却很冲。炖肉放一小枝就够了。",
+"facts": [
+"在植物学中文名里，\"百里香\"指的是原产中国北方的 Thymus mongolicus。西餐里用的这一种原产欧洲西南部，正式中文名是普通百里香，和它同属不同种。",
+"古埃及人用它做尸体防腐的香料。古希腊人把它加进洗澡水，在神庙里焚烧，认为它能带来勇气。中世纪欧洲的女子也常把百里香叶送给出征的骑士。",
+"百里香精油含 20% 到 54% 的百里香酚（thymol），它有防腐作用，至今仍是李施德林等漱口水的有效成分之一。"
+],
+"kin": {
+"text": "唇形科百里香属，和迷迭香、薰衣草、薄荷、药用鼠尾草同科",
+"ids": [
+"rosemary",
+"lavender",
+"mint",
+"sage"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Thymus_vulgaris",
+"https://en.wikipedia.org/wiki/Thyme",
+"https://zh.wikipedia.org/wiki/百里香",
+"https://www.iplant.cn/info/Thymus%20vulgaris",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/thyme",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:461765-1"
+],
+"photo": {
+"src": "photos/thyme.jpg",
+"w": 960,
+"h": 600,
+"c": "#766f59",
+"author": "Christian Ferrer",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Eristalinus_aeneus_on_Thymus_vulgaris,_S%C3%A8te_03.jpg"
+}
+},
+{
+"id": "sage",
+"cn": "药用鼠尾草",
+"latin": "Salvia officinalis",
+"family": "唇形科",
+"cat": "herb",
+"rarity": "uncommon",
+"alias": [
+"欧鼠尾草",
+"鼠尾草",
+"庭院鼠尾草"
+],
+"wiki_en": "Salvia officinalis",
+"origin": "地中海地区",
+"season": {
+"months": [
+5,
+6
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 2,
+"every": 6,
+"tip": "喜欢阳光，最怕冬天又冷又湿，盆土一定要排水好，宁干勿湿。夏天剪枝条扦插很容易活。ASPCA 把它列为对猫狗无毒。"
+},
+"persona": "摸摸我的叶子，正面皱巴巴，背面毛茸茸、几乎是白的。英语里有一种灰绿色，就是照着我的叶子取名的。",
+"facts": [
+"种加词 officinalis 来自拉丁语 officina，原指修道院里存放药草的储藏室。带这个种加词的植物，过去多半是常用的药草或香料。",
+"它的叶子是灰绿色的，叶背密生短软毛，看上去几乎发白。英语里的颜色词 sage（一种灰绿色）就来自它的叶色。",
+"罗马人称它为\"圣草\"，在宗教仪式中使用。中世纪早期，查理曼大帝提倡种植它，加洛林王朝时它被种进了修道院的园子。"
+],
+"kin": {
+"text": "唇形科鼠尾草属，是这个属的模式种；迷迭香如今也被并入鼠尾草属，成了它的同属亲戚",
+"ids": [
+"rosemary",
+"thyme",
+"lavender",
+"basil"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Salvia_officinalis",
+"https://www.iplant.cn/info/Salvia%20officinalis",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sage"
+],
+"photo": {
+"src": "photos/sage.jpg",
+"w": 960,
+"h": 640,
+"c": "#7f8174",
+"author": "Flocci Nivis",
+"license": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:20260614_Salvia_officinalis_02.jpg"
+}
+},
+{
+"id": "plectranthus",
+"cn": "碰碰香",
+"latin": "Coleus hadiensis",
+"family": "唇形科",
+"cat": "herb",
+"rarity": "common",
+"alias": [
+"哈迪耶鞘蕊花",
+"一抹香",
+"苹果香"
+],
+"wiki_en": "Plectranthus hadiensis",
+"origin": "非洲东部和南部至阿拉伯半岛西南部",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 1,
+"diff": 1,
+"every": 5,
+"tip": "喜欢明亮的散射光，夏天避开暴晒。叶片肉质，比较耐旱，盆土干了再浇，积水容易烂根。枝条长了就剪，剪下来插进土里很快能生根。ASPCA 没有单独收录碰碰香，但把同属的到手香（Coleus amboinicus）列为对猫狗有毒，最好别让猫狗啃。"
+},
+"persona": "不碰我，我几乎不香。手指拂过叶子，香味就沾到你手上了，名字就是这么来的。",
+"facts": [
+"博物学家福斯科尔（Peter Forsskål）在也门的哈迪耶（Hadiyah）发现了它，1775 年把它命名为 Ocimum hadiense。种加词 hadiensis 的意思就是\"产自哈迪耶的\"。",
+"国内资料多把碰碰香写作 Plectranthus hadiensis var. tomentosus。2019 年，Paton 等人把它转入鞘蕊花属，改名 Coleus hadiensis。现在 POWO 和 WFO 都用这个名字，也不再单独承认这个变种。",
+"2017 年一项研究用固相微萃取结合气质联用分析了碰碰香叶片的挥发物，鉴定出 39 种成分。含量较高的有柠檬烯、乙酸龙脑酯和石竹烯。"
+],
+"kin": {
+"text": "唇形科鞘蕊花属，和彩叶草、到手香同属；也和罗勒、薄荷、紫苏同科",
+"ids": [
+"basil",
+"mint",
+"perilla",
+"thyme"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Plectranthus_hadiensis",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77201104-1",
+"https://www.ipni.org/n/77201104-1",
+"https://www.gbif.org/species/10964472",
+"http://chinafoodj.ijournals.cn/ch/reader/view_abstract.aspx?file_no=20170117002&st=alljournals",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/coleus"
+],
+"photo": {
+"src": "photos/plectranthus.jpg",
+"w": 960,
+"h": 561,
+"c": "#8f8b63",
+"author": "SirWalter",
+"license": "CC0",
+"page": "https://commons.wikimedia.org/wiki/File:Plectranthus_tomentosa_white_background.jpg"
+}
+},
+{
+"id": "parsley",
+"cn": "欧芹",
+"latin": "Petroselinum crispum",
+"family": "伞形科",
+"cat": "herb",
+"rarity": "uncommon",
+"alias": [
+"香芹",
+"法香",
+"洋芫荽"
+],
+"wiki_en": "Parsley",
+"origin": "希腊、巴尔干半岛至北非",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 2,
+"diff": 2,
+"every": 2,
+"tip": "种子发芽很慢，要有耐心，播种前可以先泡水。喜欢阳光和湿润、排水好的土。它第二年抽薹开花后就会枯死，想一直有叶子吃就每年重播。ASPCA 把它列为对猫狗有毒：含呋喃香豆素，大量误食可能引起光敏性皮炎。"
+},
+"persona": "西餐盘子边上那撮卷卷的绿叶就是我。很多人当装饰拨到一边，其实我是可以吃的。",
+"facts": [
+"属名 Petroselinum 来自希腊语 petroselinon，意思是\"岩石上的芹菜\"。英语 parsley 和德语 Petersilie 都是从这个词演变来的。",
+"它的种子发芽很慢，通常要 4 到 6 周，原因之一是种皮里含有呋喃香豆素。",
+"它是二年生植物：第一年长出一丛叶子和储藏养分的直根，第二年抽出高约 75 厘米的花茎，开黄绿色的小伞形花，结籽后整株死去。一些凤蝶的幼虫专吃它的叶子。"
+],
+"kin": {
+"text": "伞形科，和芫荽、水芹、野胡萝卜同科",
+"ids": [
+"coriander",
+"celery",
+"wildcarrot"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Parsley",
+"https://www.iplant.cn/info/Petroselinum%20crispum",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parsley"
+],
+"photo": {
+"src": "photos/parsley.jpg",
+"w": 960,
+"h": 720,
+"c": "#526c24",
+"author": "Blackerking",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Petersilie_-_Nahaufnahme.JPG"
+}
+},
+{
+"id": "chive",
+"cn": "韭",
+"latin": "Allium tuberosum",
+"family": "石蒜科",
+"cat": "herb",
+"rarity": "common",
+"alias": [
+"韭菜",
+"草钟乳"
+],
+"wiki_en": "Allium tuberosum",
+"origin": "中国北方（西伯利亚—蒙古—华北草原）",
+"season": {
+"months": [
+8,
+9
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 2,
+"diff": 1,
+"every": 3,
+"tip": "喜欢阳光，土保持微湿。割的时候离土面留两三厘米，根留在盆里，过几周又能长一茬。夏末抽出的白色花球可以摘下来做韭花酱。ASPCA 把同属的细香葱列为对猫狗有毒，葱属植物可能引起溶血性贫血，别让猫狗啃。"
+},
+"persona": "割了一茬又长一茬，我不用年年重种。古人管我叫懒人菜，我当是夸我。",
+"facts": [
+"《说文解字》这样解释\"韭\"字：\"一种而久者，故谓之韭。\"意思是种一次能吃很多年。宋代罗愿的《尔雅翼》还记了一句俗语：\"韭者懒人菜\"，因为它不用每年播种。",
+"南齐的周颙清贫，常年吃素。有人问他住在山里吃什么，他说：\"赤米白盐，绿葵紫蓼。\"文惠太子问他什么菜最好吃，他答：\"春初早韭，秋末晚菘。\"",
+"韭黄也是韭菜：把割过的韭菜放在不见光的地方重新长，叶子长不绿，就成了嫩黄色。隋唐时的《食经》里已经有\"韭黄\"这个叫法。"
+],
+"kin": {
+"text": "石蒜科葱属，和葱、蒜同属",
+"ids": [
+"scallion",
+"garlic"
+]
+},
+"poem": {
+"line": "夜雨剪春韭，新炊间黄粱。",
+"src": "杜甫《赠卫八处士》"
+},
+"sources": [
+"https://zh.wikipedia.org/wiki/韭菜",
+"https://zh.wikisource.org/wiki/康熙字典/韭部/韭部",
+"https://zh.wikisource.org/wiki/爾雅翼_(四庫全書本)/卷05",
+"https://zh.wikisource.org/wiki/南齊書/卷41",
+"https://zh.wikisource.org/wiki/贈衛八處士",
+"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chives"
+],
+"photo": {
+"src": "photos/chive.jpg",
+"w": 640,
+"h": 960,
+"c": "#6e7a5f",
+"author": "Krzysztof Ziarnek, Kenraiz",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Allium_tuberosum_kz01.jpg"
+}
+},
+{
+"id": "napa",
+"cn": "白菜",
+"latin": "Brassica rapa subsp. pekinensis",
+"family": "十字花科",
+"cat": "herb",
+"rarity": "common",
+"alias": [
+"大白菜",
+"黄芽白",
+"胶菜",
+"绍菜",
+"菘"
+],
+"wiki_en": "Napa cabbage",
+"origin": "中国",
+"season": null,
+"home": false,
+"care": null,
+"persona": "我的心叶裹在最里面，晒不到太阳，所以是嫩黄色的。冬天把我码在窗台下，能放好几个月。",
+"facts": [
+"白菜一类的蔬菜古称\"菘\"。宋代陆佃在《埤雅》里说它\"凌冬不凋，四时常见，有松之操\"，所以字从\"松\"。到元代，民间才开始叫它\"白菜\"。",
+"大白菜很可能是芜菁和小白菜（青菜）自然杂交的后代，人工杂交实验和分子数据都支持这一说法。三者都属于同一个种 Brassica rapa。",
+"台北故宫的\"翠玉白菜\"长 18.7 厘米，是用一块半白半绿的翡翠雕成的大白菜，叶子间还藏着一只蝗虫和一只螽斯。"
+],
+"kin": {
+"text": "十字花科芸薹属，和油菜同属；荠、二月兰、豆瓣菜也在十字花科",
+"ids": [
+"rapeseed",
+"shepherd",
+"orychophragmus",
+"watercress"
+]
+},
+"poem": null,
+"sources": [
+"https://zh.wikipedia.org/wiki/大白菜",
+"https://en.wikipedia.org/wiki/Napa_cabbage",
+"https://en.wikipedia.org/wiki/Jadeite_Cabbage"
+],
+"photo": {
+"src": "photos/napa.jpg",
+"w": 960,
+"h": 640,
+"c": "#476347",
+"author": "Igor Ovsyannykov igorovsyannykov",
+"license": "CC0",
+"page": "https://commons.wikimedia.org/wiki/File:Chinese_Cabbage_(Unsplash).jpg"
+}
+},
+{
+"id": "cucumber",
+"cn": "黄瓜",
+"latin": "Cucumis sativus",
+"family": "葫芦科",
+"cat": "herb",
+"rarity": "common",
+"alias": [
+"胡瓜",
+"青瓜",
+"刺瓜"
+],
+"wiki_en": "Cucumber",
+"origin": "南亚（在印度驯化）",
+"season": null,
+"home": false,
+"care": null,
+"persona": "我身上的小刺，长在一个个小疙瘩上。我是靠卷须一圈圈缠住架子往上爬的。",
+"facts": [
+"据老普林尼记载，罗马皇帝提比略一年到头天天要吃黄瓜。人们把黄瓜种在带轮子的苗床里，白天推出去晒太阳，冬天收进盖着透光\"镜石\"（可能是云母片）的框子里。",
+"它原产南亚，古称\"胡瓜\"，相传是张骞从西域带回来的。后来改叫\"黄瓜\"，一说是隋炀帝忌讳\"胡\"字，一说是后赵皇帝石勒忌讳。",
+"2024 年全世界产了 8800 万吨黄瓜和小黄瓜，其中 78% 来自中国。黄瓜皮微苦，是因为含有葫芦素。"
+],
+"kin": {
+"text": "葫芦科，和西瓜同科",
+"ids": [
+"watermelon"
+]
+},
+"poem": {
+"line": "牛衣古柳卖黄瓜。",
+"src": "苏轼《浣溪沙·簌簌衣巾落枣花》"
+},
+"sources": [
+"https://en.wikipedia.org/wiki/Cucumber",
+"https://zh.wikipedia.org/wiki/黄瓜",
+"https://zh.wikisource.org/wiki/浣溪沙_(蔌蔌衣巾落棗花)"
+],
+"photo": {
+"src": "photos/cucumber.jpg",
+"w": 540,
+"h": 960,
+"c": "#babcb0",
+"author": "Maathavan",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cucumber_in_jaffna.JPG"
+}
+},
+{
+"id": "eggplant",
+"cn": "茄",
+"latin": "Solanum melongena",
+"family": "茄科",
+"cat": "herb",
+"rarity": "common",
+"alias": [
+"茄子",
+"矮瓜",
+"落苏"
+],
+"wiki_en": "Eggplant",
+"origin": "南亚和东亚（至少两次独立驯化）",
+"season": null,
+"home": false,
+"care": null,
+"persona": "我的花是淡紫色的，中间一圈黄色的雄蕊，和番茄、土豆的花长得很像，因为我们是一家人。",
+"facts": [
+"英文 eggplant 最早见于 1763 年，起初指白色的品种，因为它们看上去很像鸡蛋。",
+"茄子是从野生的 Solanum incanum 驯化来的，很可能经历了两次独立驯化，一次在南亚，一次在东亚。野生的果子直径不到 3 厘米。",
+"茄子籽发苦，是因为含有或包裹着烟碱类生物碱，和它的亲戚烟草类似。切开的果肉一接触空气就很快变褐。"
+],
+"kin": {
+"text": "茄科茄属，和番茄、马铃薯、龙葵同属，和辣椒同科",
+"ids": [
+"tomato",
+"potato",
+"nightshade",
+"chili"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Eggplant",
+"https://zh.wikipedia.org/wiki/茄",
+"https://www.iplant.cn/info/Solanum%20melongena"
+],
+"photo": {
+"src": "photos/eggplant.jpg",
+"w": 879,
+"h": 960,
+"c": "#6b7f4d",
+"author": "Joydeep",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG"
+}
+},
+{
+"id": "blueberry",
+"cn": "蓝莓",
+"latin": "Vaccinium corymbosum",
+"family": "杜鹃花科",
+"cat": "herb",
+"rarity": "uncommon",
+"alias": [
+"高丛越橘",
+"高丛蓝莓",
+"伞房花越橘"
+],
+"wiki_en": "Vaccinium corymbosum",
+"origin": "北美洲东部",
+"season": {
+"months": [
+6,
+7
+],
+"type": "果期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 2,
+"diff": 3,
+"every": 2,
+"tip": "关键是酸性土，pH 要在 4.5 到 5.5 之间，用泥炭这类酸性介质种，别用普通园土。它不能自花授粉，最好种两个品种才结得好。多数品种冬天需要足够的低温才能正常开花，别整个冬天放在暖气房里。ASPCA 的名录没有收录蓝莓，美国犬业俱乐部（AKC）说狗可以适量吃蓝莓。"
+},
+"persona": "我的果子表面那层白霜不是农药，是我自己分泌的蜡。别急着擦掉，它能帮果子保鲜。",
+"facts": [
+"高丛蓝莓是 20 世纪初才被驯化的。新泽西的伊丽莎白·怀特出钱向当地人收购果子特别大的野生蓝莓植株，美国农业部的科维尔和她合作育种，到 1916 年成功栽培出蓝莓。",
+"它是四倍体，不能自花授粉。多数品种需要 800 小时以上的冬季低温才能正常开花结果，土壤还得很酸，pH 在 4.5 到 5.5 之间。",
+"蓝莓都原产北美。到 2025 年，全世界的高丛蓝莓有 35% 产自中国。"
+],
+"kin": {
+"text": "杜鹃花科越橘属，和杜鹃同科",
+"ids": [
+"azalea"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Vaccinium_corymbosum",
+"https://en.wikipedia.org/wiki/Blueberry",
+"https://www.iplant.cn/info/Vaccinium%20corymbosum",
+"https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/"
+],
+"photo": {
+"src": "photos/blueberry.jpg",
+"w": 960,
+"h": 720,
+"c": "#686f4c",
+"author": "Aconcagua",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Blaubeeren_Makro_2.jpg"
+}
+},
+{
+"id": "lychee",
+"cn": "荔枝",
+"latin": "Litchi chinensis",
+"family": "无患子科",
+"cat": "herb",
+"rarity": "uncommon",
+"alias": [
+"荔支"
+],
+"wiki_en": "Lychee",
+"origin": "中国南方",
+"season": {
+"months": [
+5,
+6,
+7
+],
+"type": "果期"
+},
+"home": false,
+"care": null,
+"persona": "剥开我的红壳，里面那层白肉其实不是果肉，是包着种子的假种皮。摘下来之后，我一天比一天不好吃。",
+"facts": [
+"荔枝能吃的那层晶莹果肉是假种皮，包在一颗深褐色的种子外面。有些品种的种子发育不全，皱缩成小片，英文叫\"鸡舌\"（chicken tongues）。这种果子能吃的部分多，卖得也更贵。",
+"唐代白居易在《荔枝图序》里写道：\"若离本枝，一日而色变，二日而香变，三日而味变，四五日外，色香味尽去矣。\"",
+"荔枝种子含亚甲基环丙基甘氨酸（MCPG）。印度和越南北部多次出现营养不良的孩子空腹吃大量荔枝（尤其是没熟的）后低血糖、引发脑病的情况。美国疾控中心调查后建议，孩子要少吃荔枝，晚饭一定要吃。"
+],
+"kin": {
+"text": "无患子科，和无患子、栾树同科；按现行分类，鸡爪槭、七叶树也在这一科",
+"ids": [
+"soapberry",
+"goldenrain",
+"maple",
+"horsechestnut"
+]
+},
+"poem": {
+"line": "一骑红尘妃子笑，无人知是荔枝来。",
+"src": "杜牧《过华清宫绝句三首·其一》"
+},
+"sources": [
+"https://en.wikipedia.org/wiki/Lychee",
+"https://zh.wikipedia.org/wiki/荔枝",
+"https://zh.wikisource.org/wiki/荔枝圖序",
+"https://zh.wikisource.org/wiki/過華清宮_(杜牧)"
+],
+"photo": {
+"src": "photos/lychee.jpg",
+"w": 960,
+"h": 661,
+"c": "#e6ceca",
+"author": "Sanjay Acharya",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lychee_Fruit.jpg"
+}
+},
+{
+"id": "mango",
+"cn": "杧果",
+"latin": "Mangifera indica",
+"family": "漆树科",
+"cat": "herb",
+"rarity": "uncommon",
+"alias": [
+"芒果",
+"檬果"
+],
+"wiki_en": "Mangifera indica",
+"origin": "印度东北部、孟加拉国至缅甸西北部",
+"season": {
+"months": [
+5,
+6,
+7,
+8
+],
+"type": "果期"
+},
+"home": false,
+"care": null,
+"persona": "在华南，我常被种成行道树，能长到三十米高。果子熟了掉下来，记得别站在树底下。",
+"facts": [
+"杧果属于漆树科，果皮里含有漆酚类物质。有些人吃完嘴角发红发痒，就是接触性皮炎。接触过毒漆藤等同科植物的人更容易出现这种反应。",
+"1968 年 8 月，巴基斯坦外长送给毛泽东一箱杧果。毛泽东把它转送给了进驻清华大学的工人宣传队。此后杧果成了被崇拜的对象，有的被泡进福尔马林，有的被封进蜡里供起来。",
+"英文 mango 经马来语传入，追根溯源来自泰米尔语。印度、巴基斯坦和菲律宾都把杧果定为国果，杧果树还是孟加拉国的国树。"
+],
+"kin": {
+"text": "漆树科，和黄连木同科；腰果、漆树也在这个科",
+"ids": [
+"pistacia"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Mangifera_indica",
+"https://en.wikipedia.org/wiki/Mango",
+"https://en.wikipedia.org/wiki/Mango_cult",
+"https://www.iplant.cn/info/Mangifera%20indica"
+],
+"photo": {
+"src": "photos/mango.jpg",
+"w": 960,
+"h": 874,
+"c": "#53573e",
+"author": "Tanvir Rahat",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chopped_Amrapali_mango_on_a_tree,_Kurigram,_Bangladesh.jpg"
+}
+},
+{
+"id": "apple",
+"cn": "苹果",
+"latin": "Malus domestica",
+"family": "蔷薇科",
+"cat": "herb",
+"rarity": "common",
+"alias": [
+"西洋苹果"
+],
+"wiki_en": "Apple",
+"origin": "中亚天山一带",
+"season": {
+"months": [
+4
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "把我拦腰切开，果核会排成一颗五角星。那五个小室才是我真正的果实，你吃的是外面那圈花托。",
+"facts": [
+"栽培苹果的野生祖先是 Malus sieversii，至今仍生长在哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦和中国西北的天山一带。苹果大约在 4000 到 10000 年前在那里被驯化，再沿丝绸之路传到欧洲。",
+"用苹果籽种出来的树，结的果子往往和母树很不一样，所以苹果品种都靠嫁接来保持。全世界有 7500 多个苹果品种。",
+"我们吃的果肉是花托膨大形成的。果核里通常有 5 个心室，少的只有 3 个，每室有一两粒种子。"
+],
+"kin": {
+"text": "蔷薇科苹果属，和垂丝海棠同属，和沙梨、枇杷、桃同科",
+"ids": [
+"crabapple",
+"pear",
+"loquat",
+"peach"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Apple",
+"https://www.iplant.cn/info/Malus%20domestica"
+],
+"photo": {
+"src": "photos/apple.jpg",
+"w": 960,
+"h": 856,
+"c": "#31311d",
+"author": "Ввласенко",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Blossom_of_appletree.jpg"
+}
+},
+{
+"id": "watermelon",
+"cn": "西瓜",
+"latin": "Citrullus lanatus",
+"family": "葫芦科",
+"cat": "herb",
+"rarity": "common",
+"alias": [
+"寒瓜"
+],
+"wiki_en": "Watermelon",
+"origin": "非洲东北部（苏丹）",
+"season": {
+"months": [
+7,
+8
+],
+"type": "果期"
+},
+"home": false,
+"care": null,
+"persona": "要长成一个形状周正的瓜，我的柱头上得均匀落上大约一千粒花粉。授粉不够，瓜里可能会空心。",
+"facts": [
+"现代西瓜是在苏丹被驯化的，苏丹科尔多凡地区的一种甜瓜可能就是它的祖先。公元前 2000 年，埃及已经在种西瓜了。",
+"南宋的洪皓出使金国，1143 年回国时带回了西瓜种子，种在中原和杭州等地。他在《松漠纪闻》里记下了\"西瓜\"这个名字。",
+"无籽西瓜是三倍体，1939 年由日本科学家最先培育出来。它的花粉不育，田里得混种有籽品种来提供花粉。"
+],
+"kin": {
+"text": "葫芦科，和黄瓜同科",
+"ids": [
+"cucumber"
+]
+},
+"poem": {
+"line": "碧蔓凌霜卧软沙，年来处处食西瓜。",
+"src": "范成大《西瓜园》"
+},
+"sources": [
+"https://en.wikipedia.org/wiki/Watermelon",
+"https://zh.wikipedia.org/wiki/西瓜",
+"https://zh.wikisource.org/wiki/石湖詩集_(四庫全書本)/卷12"
+],
+"photo": {
+"src": "photos/watermelon.jpg",
+"w": 638,
+"h": 960,
+"c": "#696946",
+"author": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg"
+}
+},
+{
+"id": "mazus",
+"cn": "通泉草",
+"latin": "Mazus pumilus",
+"family": "通泉草科",
+"cat": "wild",
+"rarity": "common",
+"alias": [],
+"wiki_en": "Mazus pumilus",
+"origin": "南亚、东亚至东南亚",
+"season": {
+"months": [
+4,
+5,
+6,
+7,
+8,
+9
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我的花只有指甲盖大，下唇上点着几块黄斑。我不挑地方，砖缝里也能开。",
+"facts": [
+"\"通泉\"这个名字的来历没有定论。一种说法是：它爱长在潮湿的草地和沟渠边，而潮湿往往意味着附近有泉水。种加词 pumilus 的意思是\"矮小的\"。",
+"它的科换过好几次：老的分类放在玄参科，后来归入透骨草科，2011 年起和几个近亲独立成了通泉草科（Mazaceae）。",
+"在北美它是入侵植物，英文叫 Japanese mazus。它不怕打扰，农田、荒地、人行道的砖缝里都能长，整个生长季都在开花。"
+],
+"kin": {
+"text": "通泉草科，这个科只有几个属；和车前科的阿拉伯婆婆纳、车前同属唇形目",
+"ids": [
+"speedwell",
+"plantain"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Mazus_pumilus",
+"https://en.wikipedia.org/wiki/Mazaceae",
+"https://zh.wikipedia.org/wiki/通泉草",
+"https://shflora.ibiodiversity.net/Pages/Mazus_pumilus.html",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:805568-1"
+],
+"photo": {
+"src": "photos/mazus.jpg",
+"w": 960,
+"h": 841,
+"c": "#697e5a",
+"author": "Mason Brock (Masebrock)",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Mazus_pumilus_var_pumilus.jpg"
+}
+},
+{
+"id": "trigonotis",
+"cn": "附地菜",
+"latin": "Trigonotis peduncularis",
+"family": "紫草科",
+"cat": "wild",
+"rarity": "common",
+"alias": [
+"地胡椒"
+],
+"wiki_en": "Trigonotis",
+"origin": "欧洲东部至亚洲温带",
+"season": {
+"months": [
+4,
+5,
+6
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我的花只有两毫米宽，淡蓝色，中心一圈小白环。你得蹲下来，才看得清我。",
+"facts": [
+"花序刚长出来时，顶端卷成一团，开花后慢慢伸直。最后花序能占全株高度的一半到五分之四，小花沿着花序一路开上去。",
+"花冠直径只有 1.5 到 2.5 毫米，淡蓝色或粉色，喉部有 5 个白色或带黄色的小附属物，围成中心那一圈。",
+"它不挑海拔，从海拔 230 米的平原到 4500 米的高原都有分布。它还有个别名叫\"地胡椒\"。"
+],
+"kin": {
+"text": "紫草科附地菜属，和花园里的勿忘我同科",
+"ids": []
+},
+"poem": null,
+"sources": [
+"https://shflora.ibiodiversity.net/Pages/Trigonotis_peduncularis.html",
+"https://zh.wikipedia.org/wiki/附地菜",
+"https://en.wikipedia.org/wiki/Trigonotis",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:121356-1"
+],
+"photo": {
+"src": "photos/trigonotis.jpg",
+"w": 960,
+"h": 720,
+"c": "#23231c",
+"author": "Greg Peterson",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Trigonotis_Peduncularis_Flowers_Cucumber_Herb_%E3%82%AD%E3%83%A5%E3%82%A6%E3%83%AA%E3%82%B0%E3%82%B5_(254309145).jpeg"
+}
+},
+{
+"id": "hemistepta",
+"cn": "泥胡菜",
+"latin": "Saussurea lyrata",
+"family": "菊科",
+"cat": "wild",
+"rarity": "common",
+"alias": [
+"猪兜菜",
+"Hemisteptia lyrata（旧学名）"
+],
+"wiki_en": "Saussurea",
+"origin": "喜马拉雅至日本、中南半岛，澳大利亚东部",
+"season": {
+"months": [
+4,
+5,
+6,
+7,
+8
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我开紫花，长得像蓟，但叶子上没有刺。把我的叶子翻过来，背面是白的。",
+"facts": [
+"POWO 和 WFO 的最新处理是把泥胡菜属并入风毛菊属，所以它的学名改成了 Saussurea lyrata。高山上那些叫\"雪莲\"的植物也在风毛菊属。国内资料仍多用旧名 Hemisteptia lyrata。",
+"认它可以看总苞：球形的总苞外有好几层苞片，苞片背面顶端下方长着一个紫红色的鸡冠状附片。",
+"它的基生叶贴地排成莲座状，呈提琴状羽状分裂，顶端的裂片最大。叶背被白色蛛丝状毛，所以翻过来是白的。"
+],
+"kin": {
+"text": "菊科，和刺儿菜同属菜蓟族；现在被并入风毛菊属，和雪莲同属",
+"ids": [
+"cirsium",
+"sowthistle",
+"youngia",
+"dandelion"
+]
+},
+"poem": null,
+"sources": [
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:242423-1",
+"https://en.wikipedia.org/wiki/Saussurea",
+"https://shflora.ibiodiversity.net/Pages/Hemisteptia_lyrata.html",
+"https://zh.wikipedia.org/wiki/泥胡菜"
+],
+"photo": {
+"src": "photos/hemistepta.jpg",
+"w": 720,
+"h": 960,
+"c": "#83854e",
+"author": "Ivar Leidus",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Saussurea_alpina_esthonica_-_Eesti_soojumikas_-_Niitv%C3%A4lja_soo2.jpg"
+}
+},
+{
+"id": "sowthistle",
+"cn": "苦苣菜",
+"latin": "Sonchus oleraceus",
+"family": "菊科",
+"cat": "wild",
+"rarity": "common",
+"alias": [
+"苦菜",
+"滇苦荬菜"
+],
+"wiki_en": "Sonchus oleraceus",
+"origin": "欧洲和西亚",
+"season": {
+"months": [
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "掐断我的茎，会流出白色的乳汁。我的茎是空心的，能长到一米多高。",
+"facts": [
+"中文常说的\"苦菜\"就包括它。嫩叶苦味轻，可以生吃；老叶蒸一下能去掉苦味。路边的植株可能沾了尘土和农药，别随手采。",
+"英文名 sow thistle 的意思是\"母猪蓟\"，因为猪爱吃它；在新西兰它叫 puha，这个名字来自毛利语。",
+"这么常见的路边野菜，其实原产欧洲和西亚，《上海数字植物志》把它列为外来种。在澳大利亚，它是农田里很难对付的入侵杂草。"
+],
+"kin": {
+"text": "菊科菊苣族，和蒲公英、黄鹌菜同族",
+"ids": [
+"dandelion",
+"youngia",
+"hemistepta"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Sonchus_oleraceus",
+"https://zh.wikipedia.org/wiki/苦菜",
+"https://shflora.ibiodiversity.net/Pages/Sonchus_oleraceus.html"
+],
+"photo": {
+"src": "photos/sowthistle.jpg",
+"w": 960,
+"h": 718,
+"c": "#677129",
+"author": "Tony Wills",
+"license": "CC BY 2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Sow-thistle_2.jpg"
+}
+},
+{
+"id": "kalimeris",
+"cn": "马兰",
+"latin": "Aster indicus",
+"family": "菊科",
+"cat": "wild",
+"rarity": "common",
+"alias": [
+"马兰头",
+"鸡儿肠",
+"田边菊",
+"红梗菜"
+],
+"wiki_en": "Kalimeris indica",
+"origin": "东亚至喜马拉雅、中南半岛",
+"season": {
+"months": [
+7,
+8,
+9
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "春天你们掐我的嫩头去拌香干，到了夏秋我开出淡紫色的小菊花，倒没什么人认得了。",
+"facts": [
+"江南人春天吃的\"马兰头\"，就是它的嫩茎叶，常用来清炒或凉拌香干。它和枸杞头、菊花脑一起被称为\"南京三宝\"。",
+"它以前的学名是 Kalimeris indica，放在马兰属；现在被并回紫菀属，学名是 Aster indicus。",
+"它除了靠种子繁殖，还会长出地下的匍匐茎，蔓延成一片。它已经被带到了美国加州和夏威夷。"
+],
+"kin": {
+"text": "菊科紫菀族，和一年蓬、加拿大一枝黄花同族，和野菊同科",
+"ids": [
+"fleabane",
+"goldenrod",
+"wildchrys"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Kalimeris_indica",
+"https://zh.wikipedia.org/wiki/马兰_(植物)",
+"https://shflora.ibiodiversity.net/Pages/Aster_indicus.html",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:181477-1"
+],
+"photo": {
+"src": "photos/kalimeris.jpg",
+"w": 720,
+"h": 960,
+"c": "#7b7552",
+"author": "Forest and Kim Starr",
+"license": "CC BY 3.0 us",
+"page": "https://commons.wikimedia.org/wiki/File:Starr-141027-2674-Kalimeris_indica_subsp_indica-flowers-Keanae_School-Maui_(24880458059).jpg"
+}
+},
+{
+"id": "fouroclock",
+"cn": "紫茉莉",
+"latin": "Mirabilis jalapa",
+"family": "紫茉莉科",
+"cat": "wild",
+"rarity": "common",
+"alias": [
+"地雷花",
+"胭脂花",
+"晚饭花",
+"洗澡花"
+],
+"wiki_en": "Mirabilis jalapa",
+"origin": "热带美洲（墨西哥至秘鲁）",
+"season": {
+"months": [
+6,
+7,
+8,
+9,
+10
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "傍晚你们做饭的时候我才开花，第二天上午就合上了。我的种子又黑又皱，像一颗颗小地雷。",
+"facts": [
+"它傍晚才开，英文名 four o'clock 说的就是下午四点到八点前后的开花时间。花开一整夜，香气浓，到早上就合上。各地叫它\"晚饭花\"\"煮饭花\"\"洗澡花\"，也是因为这个。",
+"同一株上常同时开出黄、红、粉、白等不同颜色的花，有的一朵花上还带着条纹或斑块。看起来像花瓣的部分，其实是有颜色的花萼。",
+"它原产热带美洲，据信阿兹特克人就种它，1525 年传到欧洲。种加词 jalapa 一般认为指墨西哥的哈拉帕（Xalapa），墨西哥辣椒 jalapeño 的名字也来自这座城市。"
+],
+"kin": {
+"text": "紫茉莉科，和三角梅同科",
+"ids": [
+"bougainvillea"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Mirabilis_jalapa",
+"https://zh.wikipedia.org/wiki/紫茉莉",
+"https://shflora.ibiodiversity.net/Pages/Mirabilis_jalapa.html"
+],
+"photo": {
+"src": "photos/fouroclock.jpg",
+"w": 960,
+"h": 684,
+"c": "#636b51",
+"author": "Joydeep",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mirabilis_jalapa,_Burdwan,_West_Bengal,_India_02_01_2013_(2).jpg"
+}
+},
+{
+"id": "wildcarrot",
+"cn": "野胡萝卜",
+"latin": "Daucus carota",
+"family": "伞形科",
+"cat": "wild",
+"rarity": "common",
+"alias": [
+"鹤虱草",
+"安妮女王的蕾丝"
+],
+"wiki_en": "Daucus carota",
+"origin": "欧亚大陆和北非的温带地区",
+"season": {
+"months": [
+5,
+6,
+7
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我开一大盘白色小花，正中间常点着一朵深紫色的。结籽时，花盘会向内卷成一个鸟窝。",
+"facts": [
+"白色复伞形花序正中常有一朵深红到紫色的小花。达尔文猜它是退化留下的；葡萄牙的一项研究发现，这朵深色小花像一只小甲虫，能吸引更多小圆皮蠹来访。",
+"家里种的胡萝卜就是从它驯化来的，两者是同一个种。野生的根是白色的，又细又苦，中间木质化。",
+"它和剧毒的毒参长得很像。分辨方法：野胡萝卜的茎和叶上有细毛，茎上没有紫斑，根有胡萝卜味；毒参的茎光滑、带紫色斑点，揉碎的叶子有一股鼠尿味。不认识的伞形科植物千万别采来吃。"
+],
+"kin": {
+"text": "伞形科胡萝卜属，和欧芹、芫荽、水芹同科",
+"ids": [
+"parsley",
+"coriander",
+"celery"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Daucus_carota",
+"https://shflora.ibiodiversity.net/Pages/Daucus_carota.html",
+"https://zh.wikipedia.org/wiki/野胡萝卜"
+],
+"photo": {
+"src": "photos/wildcarrot.jpg",
+"w": 960,
+"h": 689,
+"c": "#545b4d",
+"author": "Petro Stelte",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Daucus-carota-Sitia-Crete-Greece.jpg"
+}
+},
+{
+"id": "cirsium",
+"cn": "刺儿菜",
+"latin": "Cirsium arvense var. integrifolium",
+"family": "菊科",
+"cat": "wild",
+"rarity": "common",
+"alias": [
+"小蓟"
+],
+"wiki_en": "Cirsium arvense",
+"origin": "欧亚大陆",
+"season": {
+"months": [
+5,
+6,
+7
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我的叶子边缘长着刺，粉紫色的花头像一把小刷子。把我地上的部分割掉，过些天根上又冒出新苗来。",
+"facts": [
+"和蓟属的大多数种类不同，它是雌雄异株：有的植株主要开雄花，有的只开雌花。雌雄植株离得近，结的种子才多。",
+"它靠粗壮的水平根扩张，根上会长出不定芽。地上部分被割掉后，根和地下茎上的芽反而会冒出新苗，所以很难除干净。",
+"这个种（丝路蓟）的英文俗名叫 Canada thistle，其实它原产欧亚大陆，并非来自加拿大。中药里把刺儿菜的地上部分叫\"小蓟\"。"
+],
+"kin": {
+"text": "菊科蓟属，是丝路蓟的变种；和泥胡菜同属菜蓟族",
+"ids": [
+"hemistepta",
+"sowthistle",
+"wildchrys"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Cirsium_arvense",
+"https://zh.wikipedia.org/wiki/刺儿菜",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77181736-1",
+"https://www.iplant.cn/info/Cirsium%20arvense%20var.%20integrifolium"
+],
+"photo": {
+"src": "photos/cirsium.jpg",
+"w": 674,
+"h": 960,
+"c": "#4f5428",
+"author": "Ivar Leidus",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cirsium_arvense_-_p%C3%B5ldohakas.jpg"
+}
+},
+{
+"id": "youngia",
+"cn": "黄鹌菜",
+"latin": "Youngia japonica",
+"family": "菊科",
+"cat": "wild",
+"rarity": "common",
+"alias": [],
+"wiki_en": "Youngia japonica",
+"origin": "东亚",
+"season": {
+"months": [
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我在墙角只长十几厘米也照样开花，换到肥地能蹿到一米多。一朵小黄花其实是十几朵舌状小花凑成的。",
+"facts": [
+"它原产东亚，现在几乎遍布全世界，是草坪、路边和农田里的常见杂草。在美国东南部扩散很快，还会侵入自然植被。",
+"它的高矮很看环境，同一个种从 10 厘米到 150 厘米都有。",
+"它的每个头状花序只有 10 到 20 朵黄色的舌状小花。瘦果顶端带着糙毛状的冠毛，靠风传播。"
+],
+"kin": {
+"text": "菊科菊苣族，和蒲公英、苦苣菜同族",
+"ids": [
+"dandelion",
+"sowthistle"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Youngia_japonica",
+"https://shflora.ibiodiversity.net/Pages/Youngia_japonica.html",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1124129-2"
+],
+"photo": {
+"src": "photos/youngia.jpg",
+"w": 804,
+"h": 960,
+"c": "#717763",
+"author": "Mason Brock (Masebrock)",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Youngia_japonica_Japan.jpg"
+}
+},
+{
+"id": "causonis",
+"cn": "乌蔹莓",
+"latin": "Causonis japonica",
+"family": "葡萄科",
+"cat": "wild",
+"rarity": "common",
+"alias": [
+"虎葛",
+"母猪藤"
+],
+"wiki_en": "Causonis japonica",
+"origin": "亚洲热带和亚热带至澳大利亚",
+"season": {
+"months": [
+8,
+9,
+10
+],
+"type": "果期"
+},
+"home": false,
+"care": null,
+"persona": "我的一片叶子分成五片小叶，像一只鸟爪。秋天我结一串串小黑果，样子像迷你葡萄。",
+"facts": [
+"它的叶子是鸟足状复叶，5 片小叶里中间那片最大。它和葡萄、爬山虎同科，常被认成五叶地锦。区别是五叶地锦的小叶都没有小叶柄。",
+"它被带到美国南部各州后，有了个外号叫 bushkiller（灌木杀手）。它会爬满树冠挡住阳光，留在土里的根状茎还能重新长出来，所以连拿去堆肥都不推荐。",
+"1784 年，通贝里用长崎附近采到的标本把它命名为 Vitis japonica，之后它被挪到过白粉藤属、乌蔹莓属（Cayratia）等。现在通用的是 1838 年拉菲内斯克给的 Causonis japonica。"
+],
+"kin": {
+"text": "葡萄科，和葡萄、爬山虎同科",
+"ids": [
+"grape",
+"boston"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Causonis_japonica",
+"https://zh.wikipedia.org/wiki/烏蘞莓",
+"https://shflora.ibiodiversity.net/Pages/Cayratia_japonica.html",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60470155-2"
+],
+"photo": {
+"src": "photos/causonis.jpg",
+"w": 713,
+"h": 960,
+"c": "#64785a",
+"author": "KENPEI",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cayratia_japonica1.jpg"
+}
+},
+{
+"id": "calystegia",
+"cn": "打碗花",
+"latin": "Convolvulus wallichianus",
+"family": "旋花科",
+"cat": "wild",
+"rarity": "common",
+"alias": [
+"小旋花",
+"面根藤",
+"Calystegia hederacea（旧学名）"
+],
+"wiki_en": "Calystegia",
+"origin": "埃塞俄比亚、阿富汗至日本",
+"season": {
+"months": [
+5,
+6,
+7,
+8,
+9
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我的花像小喇叭，比牵牛小一号，是淡粉色的。花萼外面贴着两片大苞片，像给它戴了个托。",
+"facts": [
+"2025 年的一项分类研究把打碗花属并入旋花属，POWO 采用了这一处理，所以它的学名变成了 Convolvulus wallichianus。国内资料仍多用 Calystegia hederacea。",
+"打碗花属的名字 Calystegia 来自希腊语的\"杯\"和\"覆盖\"，说的是花萼外面紧贴着两枚大苞片。认打碗花，就看花下那两片宽卵形的苞片。",
+"它有细长的白色根状茎，富含淀粉，过去被用来酿酒、熬饴糖。"
+],
+"kin": {
+"text": "旋花科，和牵牛、蕹菜、菟丝子同科",
+"ids": [
+"morningglory",
+"waterspinach",
+"dodder"
+]
+},
+"poem": null,
+"sources": [
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:267216-1",
+"https://en.wikipedia.org/wiki/Calystegia",
+"https://zh.wikipedia.org/wiki/打碗花",
+"https://shflora.ibiodiversity.net/Pages/Calystegia_hederacea.html"
+],
+"photo": {
+"src": "photos/calystegia.jpg",
+"w": 960,
+"h": 718,
+"c": "#4f534c",
+"author": "阿橋 HQ",
+"license": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%E6%89%93%E7%A2%97%E8%8A%B1_Calystegia_hederacea_-%E5%A4%A7%E9%80%A3%E6%A4%8D%E7%89%A9%E5%9C%92_Dalian_Botanical_Garden,_China-_(9229875316).jpg"
+}
+},
+{
+"id": "whiteclover",
+"cn": "白车轴草",
+"latin": "Trifolium repens",
+"family": "豆科",
+"cat": "wild",
+"rarity": "common",
+"alias": [
+"三叶草",
+"白三叶",
+"白花三叶草"
+],
+"wiki_en": "Trifolium repens",
+"origin": "欧洲、北非和西亚",
+"season": {
+"months": [
+5,
+6,
+7,
+8,
+9
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我的茎贴着地面爬，走到哪儿就在哪儿扎根。四片叶子的我也有，只是少见。",
+"facts": [
+"一个叫\"全球城市进化项目\"的研究，由 26 个国家的科学家参与，检测了 160 座城市的 11 万多株白车轴草。结果发现，离市中心越远，能产生氰化物的植株往往越多。",
+"属名 Trifolium 是\"三片叶子\"，种加词 repens 是\"匍匐\"。它的匍匐茎一年能长 18 厘米，节上生根，所以总是连成一片。",
+"根瘤里的共生菌能固氮，在温带牧场上每公顷每年通常能固定 110 到 170 千克氮，所以常和牧草混播，用来代替化肥。"
+],
+"kin": {
+"text": "豆科车轴草属，和紫云英、救荒野豌豆同科",
+"ids": [
+"milkvetch",
+"vetch",
+"mimosa"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Trifolium_repens",
+"https://zh.wikipedia.org/wiki/白三葉草",
+"https://shflora.ibiodiversity.net/Pages/Trifolium_repens.html"
+],
+"photo": {
+"src": "photos/whiteclover.jpg",
+"w": 960,
+"h": 789,
+"c": "#4e5a43",
+"author": "Alvesgaspar",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Trifolium_March_2008-1.jpg"
+}
+},
+{
+"id": "milkvetch",
+"cn": "紫云英",
+"latin": "Astragalus sinicus",
+"family": "豆科",
+"cat": "wild",
+"rarity": "uncommon",
+"alias": [
+"红花草",
+"草子"
+],
+"wiki_en": "Astragalus sinicus",
+"origin": "中国",
+"season": {
+"months": [
+4,
+5
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我的花五到十朵围成一圈，像一把小伞。开完花，我就被翻进泥里给庄稼当肥料。",
+"facts": [
+"在长江以南，它常被大面积种作绿肥：开花后连同茎叶一起翻进土里，腐烂后就成了肥料。",
+"它也是重要的蜜源植物，能产出单一花种的紫云英蜜。",
+"种加词 sinicus 意为\"中国的\"。它和中药黄芪同属黄芪属，但入药的黄芪是另一个种（Astragalus mongholicus），两者不能混为一谈。日本叫它 renge。"
+],
+"kin": {
+"text": "豆科黄芪属，和白车轴草、救荒野豌豆、紫藤同科",
+"ids": [
+"whiteclover",
+"vetch",
+"wisteria"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Astragalus_sinicus",
+"https://zh.wikipedia.org/wiki/紫云英",
+"https://shflora.ibiodiversity.net/Pages/Astragalus_sinicus.html",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:479842-1"
+],
+"photo": {
+"src": "photos/milkvetch.jpg",
+"w": 960,
+"h": 640,
+"c": "#7e7c5e",
+"author": "くろふね",
+"license": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:%E3%83%AC%E3%83%B3%E3%82%B2%E3%82%BD%E3%82%A620240428-IMG_1100.jpg"
+}
+},
+{
+"id": "cudweed",
+"cn": "鼠曲草",
+"latin": "Pseudognaphalium affine",
+"family": "菊科",
+"cat": "wild",
+"rarity": "common",
+"alias": [
+"鼠麴草",
+"清明菜",
+"佛耳草",
+"拟鼠麴草"
+],
+"wiki_en": "Pseudognaphalium affine",
+"origin": "高加索至东亚、马来西亚",
+"season": {
+"months": [
+3,
+4,
+5,
+6
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我全身披着一层灰白的绵毛，摸起来软乎乎的。清明前后，常有人蹲下来掐我的嫩苗。",
+"facts": [
+"李时珍在《本草纲目》里解释过它的名字：\"麴\"是说它的花黄得像酒麴，又能和进米粉里吃；\"鼠耳\"是说它的叶子形状和白色绒毛像老鼠耳朵。",
+"在中国大陆和台湾，人们在清明节前后用它和米粉做草仔粿一类的点心，所以江浙、潮汕一带又叫它\"清明菜\"。",
+"在日本它叫\"母子草\"，旧称\"御形\"，是正月初七吃七草粥时用的\"春七草\"之一。"
+],
+"kin": {
+"text": "菊科，和艾、蒲公英、野菊同科；艾也常被做成清明的米粉点心",
+"ids": [
+"mugwort",
+"dandelion",
+"wildchrys"
+]
+},
+"poem": null,
+"sources": [
+"https://zh.wikipedia.org/wiki/鼠麴草",
+"https://en.wikipedia.org/wiki/Pseudognaphalium_affine",
+"https://shflora.ibiodiversity.net/Pages/Pseudognaphalium_affine.html",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:962992-1",
+"https://www.iplant.cn/info/Pseudognaphalium%20affine"
+],
+"photo": {
+"src": "photos/cudweed.jpg",
+"w": 713,
+"h": 960,
+"c": "#73775c",
+"author": "KENPEI",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gnaphalium_affine1.jpg"
+}
+},
+{
+"id": "pennywort",
+"cn": "铜钱草",
+"latin": "Hydrocotyle verticillata",
+"family": "五加科",
+"cat": "water",
+"rarity": "common",
+"alias": [
+"南美天胡荽",
+"香菇草"
+],
+"wiki_en": "Hydrocotyle verticillata",
+"origin": "北美洲、南美洲和西印度群岛",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 3,
+"diff": 1,
+"every": 3,
+"tip": "喜欢明亮的散射光，光太弱时叶柄会徒长、叶片变小。可以种在泡着浅水的盆土里，也能直接水培，水培的几天换一次水。剪一段带节的匍匐茎放进水里就能长根。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+},
+"persona": "我的叶柄插在圆叶正中间，像举着一把把小绿伞。花市里叫我铜钱草的人很多，不过这个名字不只我一个在用。",
+"facts": [
+"叶柄长在圆形叶片的正中央，叶子像一面小盾牌（盾状叶），所以英文叫 shield pennywort。它的花序分成 2～7 轮，小花一圈圈轮生，种加词 verticillata 就是“轮生的”。",
+"名字里有“南美”，其实它在北美洲、南美洲和西印度群岛都有原生。天胡荽属以前归伞形科，现在归在五加科。它在水族箱里也常见，被当作前景草。",
+"“铜钱草”是个被好几种圆叶植物共用的俗名：中文维基说南美天胡荽又叫铜钱草，iPlant 又把“铜钱草”记为积雪草的俗名。在花市买“铜钱草”“香菇草”，最好认学名。"
+],
+"kin": {
+"text": "五加科，和常春藤、鹅掌藤同科；它以前被放在伞形科，和欧芹、野胡萝卜同在伞形目",
+"ids": [
+"ivy",
+"schefflera",
+"parsley",
+"wildcarrot"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Hydrocotyle_verticillata",
+"https://en.wikipedia.org/wiki/Hydrocotyle",
+"https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Hydrocotyle~verticillata",
+"https://zh.wikipedia.org/wiki/南美天胡荽",
+"https://www.iplant.cn/info/Hydrocotyle%20verticillata",
+"https://www.iplant.cn/info/Centella%20asiatica"
+],
+"photo": {
+"src": "photos/pennywort.jpg",
+"w": 960,
+"h": 640,
+"c": "#343c2f",
+"author": "Forest &amp; Kim Starr",
+"license": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Starr_980601-1501_Hydrocotyle_verticillata.jpg"
+}
+},
+{
+"id": "watercanna",
+"cn": "水生美人蕉",
+"latin": "Canna glauca",
+"family": "美人蕉科",
+"cat": "water",
+"rarity": "common",
+"alias": [
+"粉美人蕉",
+"粉叶美人蕉"
+],
+"wiki_en": "Canna glauca",
+"origin": "美国东南部、墨西哥、中美洲、南美洲和西印度群岛",
+"season": {
+"months": [
+6,
+7,
+8,
+9,
+10
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我的根泡在浅水里，叶子蓝绿色，上面还有一层白粉。我开淡黄色的花，花瓣上没有一个斑点。",
+"facts": [
+"种加词 glauca 指叶子带白粉、呈蓝绿色。《中国植物志》描述它的叶片被白粉，叶缘有一圈白色透明的窄边；花黄色，没有斑点。",
+"它原产美洲热带的湿地，1730 年被引到英国。它是挺水植物，长在水边，能在约 15 厘米深的静水或缓流里生长；株高 1.5～2 米。",
+"美人蕉研究者田中伸幸把它分成两个变种。其中 var. siamensis 广布南亚和东南亚，被认为是在近几百年里才在当地分化出来的。"
+],
+"kin": {
+"text": "美人蕉科在姜目，和香蕉、姜、再力花、鹤望兰是同一个目",
+"ids": [
+"banana",
+"ginger",
+"thalia",
+"birdofparadise"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Canna_glauca",
+"https://www.iplant.cn/info/Canna%20glauca",
+"https://en.wikipedia.org/wiki/Zingiberales"
+],
+"photo": {
+"src": "photos/watercanna.jpg",
+"w": 720,
+"h": 960,
+"c": "#4a5736",
+"author": "Forest &amp; Kim Starr",
+"license": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Starr_071024-0184_Canna_glauca.jpg"
+}
+},
+{
+"id": "hydrilla",
+"cn": "黑藻",
+"latin": "Hydrilla verticillata",
+"family": "水鳖科",
+"cat": "water",
+"rarity": "common",
+"alias": [
+"水王孙"
+],
+"wiki_en": "Hydrilla",
+"origin": "亚洲、非洲和澳大利亚的淡水中，中国南北大多数省区都有",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 3,
+"diff": 1,
+"every": 7,
+"tip": "插进鱼缸底沙里或直接漂着养都行，光线足时长得很快，太密就剪掉一些。多余的黑藻别倒进河湖或下水道。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+},
+"persona": "我的叶子一圈圈轮生在茎上，薄到放在显微镜下，能看见里面的叶绿体在转圈。很多人第一次在显微镜里看活细胞，看的就是我。",
+"facts": [
+"叶子 3～8 片轮生，边缘锯齿明显，常带紫红色小斑点。它的雄花成熟后会从佛焰苞里脱出来，漂到水面上开放。",
+"人教版高中生物必修 1 的实验“用高倍显微镜观察叶绿体和细胞质的流动”，常用新鲜黑藻的小叶做材料。观察时看叶绿体随细胞质一起流动。",
+"1950 年代，佛罗里达一位水族商从斯里兰卡进了一批黑藻，嫌品相不好，倒进了坦帕湾附近的运河。它从此在美国扩散开，成了佛罗里达最严重的水草问题。它主要靠断枝、块茎和越冬芽繁殖，块茎能在泥里休眠好几年。"
+],
+"kin": {
+"text": "水鳖科，和苦草、海菜花同科",
+"ids": [
+"eelgrass",
+"ottelia"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Hydrilla",
+"https://zh.wikipedia.org/wiki/黑藻",
+"https://www.iplant.cn/info/Hydrilla%20verticillata",
+"https://m.fx361.com/news/2020/0726/17274634.html"
+],
+"photo": {
+"src": "photos/hydrilla.jpg",
+"w": 720,
+"h": 960,
+"c": "#839147",
+"author": "Krzysztof Ziarnek, Kenraiz",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Hydrilla_verticillata_kz01_01.jpg"
+}
+},
+{
+"id": "parrotfeather",
+"cn": "粉绿狐尾藻",
+"latin": "Myriophyllum aquaticum",
+"family": "小二仙草科",
+"cat": "water",
+"rarity": "common",
+"alias": [
+"大聚藻"
+],
+"wiki_en": "Myriophyllum aquaticum",
+"origin": "南美洲亚马孙河流域",
+"season": null,
+"home": false,
+"care": null,
+"persona": "我的叶子细得像鹦鹉的羽毛，挺出水面那一截像一排小冷杉。离开南美后，各地见到的我几乎都是雌株，靠断下来的枝条一路扩散。",
+"facts": [
+"叶子 4～6 片轮生，羽状深裂成许多细条。挺出水面的枝叶能高出水面约 30 厘米，看上去像一棵棵小冷杉。英文名 parrot's feather 就是“鹦鹉羽毛”。",
+"在南美洲以外，几乎所有植株都是雌株，从没发现过雄株，北美的植株也不结种子。它全靠断枝繁殖，所以割除、切碎的办法不但控制不住它，反而可能帮它扩散。",
+"它是公认的入侵水草。英国从 2014 年 4 月起禁止出售它，欧盟 2016 年把它列入“欧盟关注的外来入侵物种”名单。在中国，iPlant 的中国外来入侵物种信息系统把它列为 3 级（局部入侵）。"
+],
+"kin": {
+"text": "小二仙草科在虎耳草目，和玉树、芍药、枫香同目",
+"ids": [
+"jade",
+"herbpeony",
+"sweetgum"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Myriophyllum_aquaticum",
+"https://www.iplant.cn/ias/info/90",
+"https://www.iplant.cn/info/Myriophyllum%20aquaticum",
+"https://en.wikipedia.org/wiki/Saxifragales"
+],
+"photo": {
+"src": "photos/parrotfeather.jpg",
+"w": 638,
+"h": 960,
+"c": "#587147",
+"author": "André Karwath aka Aka",
+"license": "CC BY-SA 2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Myriophyllum_aquaticum_-_side_(aka).jpg"
+}
+},
+{
+"id": "waterpoppy",
+"cn": "水罂粟",
+"latin": "Hydrocleys nymphoides",
+"family": "泽泻科",
+"cat": "water",
+"rarity": "uncommon",
+"alias": [
+"水金英"
+],
+"wiki_en": "Hydrocleys nymphoides",
+"origin": "中美洲和南美洲",
+"season": {
+"months": [
+6,
+7,
+8
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 3,
+"diff": 2,
+"every": 3,
+"tip": "要全日照，水温到 21℃ 左右以上才开花。盆里保持约 15 厘米深的水层，浮在水面的走茎长出根后可以分株。它不耐冻，长江流域冬天要把盆搬进室内光亮处。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+},
+"persona": "我每朵花只开一天，第二天就换下一朵接班。叶子浮在水面上像小睡莲，其实我和慈姑才是一家。",
+"facts": [
+"每朵花通常只开一天，但整个夏天会一朵接一朵地开。花有 3 片淡黄色花瓣，中心红褐色，多开在水面匍匐的走茎上。",
+"属名 Hydrocleys 来自希腊语 hydor（水）和 kleis（钥匙）；种加词 nymphoides 意为“像睡莲的”。它的厚叶浮在水面上，确实像小号睡莲叶，但它属于泽泻科。",
+"它被当作观赏水草带到世界各地，已经在澳大利亚、新西兰、南非、斐济和美国佛罗里达、得克萨斯等地归化。密苏里植物园提醒，在冬天不结霜的地方，它可能长得有点像杂草。"
+],
+"kin": {
+"text": "泽泻科，和慈姑、东方泽泻同科",
+"ids": [
+"arrowhead",
+"alisma"
+]
+},
+"poem": null,
+"sources": [
+"https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=278316",
+"https://en.wikipedia.org/wiki/Hydrocleys_nymphoides",
+"https://zh.wikipedia.org/wiki/水金英",
+"https://www.iplant.cn/info/Hydrocleys%20nymphoides"
+],
+"photo": {
+"src": "photos/waterpoppy.jpg",
+"w": 960,
+"h": 638,
+"c": "#4d543e",
+"author": "Vengolis",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Hydrocleys_nymphoides_9675.jpg"
+}
+},
+{
+"id": "watercress",
+"cn": "豆瓣菜",
+"latin": "Nasturtium officinale",
+"family": "十字花科",
+"cat": "water",
+"rarity": "common",
+"alias": [
+"西洋菜",
+"水田芥"
+],
+"wiki_en": "Watercress",
+"origin": "欧洲和西南亚",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 3,
+"diff": 1,
+"every": 2,
+"tip": "它原本长在清澈的流水边，盆栽时要保持湿润、勤换水。茎节很容易生根，把带节的茎段插进水里，长根后水培或种进常湿的盆土都行。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+},
+"persona": "我的茎是空心的，能浮在水上，节上随时都能长出根。广东人叫我西洋菜，常拿我和猪骨一起煲汤。",
+"facts": [
+"广东一带叫它“西洋菜”。据记载，它在 19 世纪从欧洲经香港、澳门传入中国；《中国植物志》也记录两广地区常把它当蔬菜栽培。",
+"2014 年，美国疾控中心期刊《预防慢性病》发表了一项研究：按每 100 千卡热量所含的 17 种营养素给 47 种蔬果打分。豆瓣菜得了满分 100，排第一。",
+"英格兰的 Kersey、Kesgrave 等地名，都来自古英语里指豆瓣菜的词 êacerse。野外采的要当心：长在施过粪肥的环境里，它可能带有肝片吸虫等寄生虫，最好煮熟再吃。"
+],
+"kin": {
+"text": "十字花科，和油菜、白菜、荠同科",
+"ids": [
+"rapeseed",
+"napa",
+"shepherd"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Watercress",
+"https://zh.wikipedia.org/wiki/西洋菜",
+"https://www.iplant.cn/info/Nasturtium%20officinale",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC4049200/"
+],
+"photo": {
+"src": "photos/watercress.jpg",
+"w": 960,
+"h": 720,
+"c": "#364b21",
+"author": "Masparasol",
+"license": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Watercress_(2).JPG"
+}
+},
+{
+"id": "waterspinach",
+"cn": "蕹菜",
+"latin": "Ipomoea aquatica",
+"family": "旋花科",
+"cat": "water",
+"rarity": "common",
+"alias": [
+"空心菜",
+"通菜",
+"藤藤菜"
+],
+"wiki_en": "Ipomoea aquatica",
+"origin": "热带亚洲，一般认为最早在东南亚栽培",
+"season": null,
+"home": true,
+"care": {
+"light": 3,
+"water": 3,
+"diff": 1,
+"every": 1,
+"tip": "喜热、喜湿，遇霜茎叶就会枯死。买回来的空心菜留几段带节的茎，插进水里或湿土里就能长根。阳台用大盆种，掐尖能一茬一茬地吃。ASPCA 没有单列蕹菜，同属的番薯被列为对猫狗无毒。"
+},
+"persona": "我的茎是空心的，泡在水里就能浮起来。一千七百年前，就有人把我种在芦苇编的筏子上，让我跟着水位一起涨落。",
+"facts": [
+"茎的节间是空的，所以叫空心菜。这段空腔让它能浮在水上，茎节上随时会长出不定根。",
+"西晋嵇含的《南方草木状》记载：南方人用芦苇编成筏子，开小孔，把蕹菜种在孔里浮在水面上，长大后茎叶从孔中伸出，随水上下，称它是“南方之奇蔬”。书里还记了一则传说：曹操能吃下一尺长的剧毒冶葛，是因为先吃了蕹菜。",
+"它在美国被列为有害杂草，尤其在佛罗里达逸为野生。它还很会富集镉、铅、汞，所以长在污水里的空心菜不宜采来吃。"
+],
+"kin": {
+"text": "旋花科，和牵牛、打碗花、菟丝子同科",
+"ids": [
+"morningglory",
+"calystegia",
+"dodder"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Ipomoea_aquatica",
+"https://zh.wikipedia.org/wiki/蕹菜",
+"https://zh.wikisource.org/wiki/南方草木狀/卷上",
+"https://www.iplant.cn/info/Ipomoea%20aquatica",
+"https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sweet-potato-vine"
+],
+"photo": {
+"src": "photos/waterspinach.jpg",
+"w": 960,
+"h": 720,
+"c": "#56603c",
+"author": "Eric Guinther",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:N_Ipoa_D1600.JPG"
+}
+},
+{
+"id": "ottelia",
+"cn": "海菜花",
+"latin": "Ottelia acuminata",
+"family": "水鳖科",
+"cat": "water",
+"rarity": "rare",
+"alias": [
+"异叶水车前",
+"龙爪菜"
+],
+"wiki_en": "Ottelia acuminata",
+"origin": "中国特有，产广东、海南、广西、四川、贵州和云南",
+"season": {
+"months": [
+5,
+6,
+7,
+8,
+9,
+10
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我整个身子泡在水里，只把白花送出水面。水一脏我就活不下去，所以有人拿我来看湖水干不干净。",
+"facts": [
+"整株沉在水下，只有三瓣白花浮在水面开放。叶柄的长短随水深变化：浅水田里只有 4～20 厘米，深水湖里能长到 2～3 米。",
+"它雌雄异株：一个雄佛焰苞里有 40～50 朵雄花，雌佛焰苞里只有 2～3 朵雌花。《植物名实图考》里叫它“龙爪菜”。",
+"它对污染非常敏感，环保部门常把湖里有没有海菜花当作判断水质的标志；泸沽湖的波叶海菜花只长在Ⅰ类水里。它可以食用。2021 年起，海菜花属所有种都是国家二级重点保护野生植物。"
+],
+"kin": {
+"text": "水鳖科，和黑藻、苦草同科",
+"ids": [
+"hydrilla",
+"eelgrass"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Ottelia_acuminata",
+"https://www.iplant.cn/info/Ottelia%20acuminata",
+"https://news.qq.com/rain/a/20210623A06HU600",
+"https://zh.wikipedia.org/wiki/国家重点保护野生植物名录"
+],
+"photo": {
+"src": "photos/ottelia.jpg",
+"w": 960,
+"h": 720,
+"c": "#576462",
+"author": "阿橋 HQ",
+"license": "CC BY-SA 2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E8%8F%9C%E8%8A%B1_Ottelia_acuminata_-%E9%BA%97%E6%B1%9F%E9%BB%91%E9%BE%8D%E6%BD%AD%E5%85%AC%E5%9C%92_Lijiang,_China-_(9229896728).jpg"
+}
+},
+{
+"id": "nymphoides",
+"cn": "金银莲花",
+"latin": "Nymphoides indica",
+"family": "睡菜科",
+"cat": "water",
+"rarity": "uncommon",
+"alias": [
+"印度荇菜",
+"白花荇菜",
+"一叶莲"
+],
+"wiki_en": "Nymphoides indica",
+"origin": "世界热带至温带地区；中国产东北、华东、华南及河北、云南",
+"season": {
+"months": [
+8,
+9,
+10
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 3,
+"diff": 1,
+"every": 3,
+"tip": "要阳光充足，种进沉在水下 30～60 厘米的盆里或大水缸里。长江流域冬天要防冻，可以整盆移进室内光亮处。繁殖最简单的办法是把叶子上长出的小苗分下来种。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+},
+"persona": "我的白花边缘长满流苏一样的毛，远看像落在水面上的雪花。每朵花只开一天，叶子上还会冒出小苗，自己分家。",
+"facts": [
+"花冠白色、基部黄色，裂片上密生流苏状的长毛，英文叫 water snowflake（水雪花）。每朵花只开一天。",
+"它的花有长花柱和短花柱两种类型（花柱二型）。它还会在叶子上长出小苗，分下来就是新植株；在冬天温和的地方，它会扩散得比较快。",
+"“金银莲花”这个名字出自明代《草花谱》。属名 Nymphoides 的意思是“像睡莲的”，但它和睡莲不同科，和荇菜才是同属。"
+],
+"kin": {
+"text": "睡菜科，和荇菜同属；睡菜科在菊目，和菊花是远亲",
+"ids": [
+"floatingheart",
+"chrysanthemum"
+]
+},
+"poem": null,
+"sources": [
+"https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282720",
+"https://www.iplant.cn/info/Nymphoides%20indica",
+"https://en.wikipedia.org/wiki/Nymphoides_indica",
+"https://zh.wikipedia.org/wiki/印度莕菜"
+],
+"photo": {
+"src": "photos/nymphoides.jpg",
+"w": 960,
+"h": 641,
+"c": "#899b7b",
+"author": "Vengolis",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Nymphoides_indica_9687.jpg"
+}
+},
+{
+"id": "bruguiera",
+"cn": "木榄",
+"latin": "Bruguiera gymnorhiza",
+"family": "红树科",
+"cat": "water",
+"rarity": "uncommon",
+"alias": [
+"鸡爪榄",
+"大头榄"
+],
+"wiki_en": "Bruguiera gymnorhiza",
+"origin": "印度洋至西太平洋沿岸；中国产广东、广西、海南和福建南部",
+"season": null,
+"home": false,
+"care": null,
+"persona": "我的种子还挂在树上时就发了芽，掉下来时已经是一根一二十厘米长的绿“笔”，一头扎进泥里就能站住。",
+"facts": [
+"它是胎生的：果实还挂在树上，胚轴就长出来了，长 15～25 厘米。成熟后落下，竖着插进泥滩，很快生根。在中国它是红树林的优势树种之一，但很少长过 6 米，多散生在秋茄树丛里。",
+"它曾生长在台湾高雄的潟湖里。1959 年那里只剩 22 株，随着港口扩建，它在 1960 年代从台湾消失。",
+"树皮含单宁 19%～20%，过去用来染渔网、鞣兽皮。在所罗门群岛、马尔代夫等地，人们把它的胚轴削皮后反复换水煮，去掉单宁，再当蔬菜或主粮吃。"
+],
+"kin": {
+"text": "红树科，和秋茄树同科",
+"ids": [
+"kandelia"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Bruguiera_gymnorhiza",
+"https://www.iplant.cn/info/Bruguiera%20gymnorhiza",
+"https://zh.wikipedia.org/wiki/木榄"
+],
+"photo": {
+"src": "photos/bruguiera.jpg",
+"w": 640,
+"h": 960,
+"c": "#6e7c44",
+"author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Fruit_Black_Mangrove_Jozani_Zanzibar_Oct26_A7CR_14612.jpg"
+}
+},
+{
+"id": "alisma",
+"cn": "东方泽泻",
+"latin": "Alisma plantago-aquatica subsp. orientale",
+"family": "泽泻科",
+"cat": "water",
+"rarity": "uncommon",
+"alias": [
+"泽泻"
+],
+"wiki_en": "Alisma orientale",
+"origin": "喜马拉雅至东亚温带；中国大部分省区都有",
+"season": {
+"months": [
+5,
+6,
+7,
+8,
+9
+],
+"type": "花期"
+},
+"home": false,
+"care": null,
+"persona": "我的叶子像车前草，花序一层层轮生分枝，像一座小小的白塔。两千多年前，汾水边就有人采我。",
+"facts": [
+"花序长 20～70 厘米，有 3～9 轮分枝，每轮 3～9 枝，开白色或淡红色的小花。它和泽泻长得很像，只是花果更小、花柱更短。Kew 的 POWO 把它算作泽泻的一个亚种，《中国植物志》仍把它当作独立的种 Alisma orientale。",
+"《诗经·魏风·汾沮洳》写“言采其藚”，毛传解释“藚，水舄也”。三国时陆玑说藚就是当时的泽舄，“其叶如车前草大，其味亦相似，徐州广陵人食之”。",
+"它的块茎是传统中药“泽泻”的来源，日本汉方也用。不过它可能有肝毒性等副作用，不要自己采来服用。"
+],
+"kin": {
+"text": "泽泻科，和慈姑、水金英同科",
+"ids": [
+"arrowhead",
+"waterpoppy"
+]
+},
+"poem": {
+"line": "彼汾一曲，言采其藚。",
+"src": "《诗经·魏风·汾沮洳》"
+},
+"sources": [
+"https://en.wikipedia.org/wiki/Alisma_orientale",
+"https://www.iplant.cn/info/Alisma%20orientale",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60444562-2",
+"https://zh.wikisource.org/wiki/詩經/汾沮洳",
+"https://zh.wikisource.org/wiki/毛詩正義/卷五"
+],
+"photo": {
+"src": "photos/alisma.jpg",
+"w": 960,
+"h": 771,
+"c": "#63645d",
+"author": "Bff",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Alisma_plantago-aquatica20090812_259.jpg"
+}
+},
+{
+"id": "gastrodia",
+"cn": "天麻",
+"latin": "Gastrodia elata",
+"family": "兰科",
+"cat": "odd",
+"rarity": "uncommon",
+"alias": [
+"赤箭",
+"定风草"
+],
+"wiki_en": "Gastrodia elata",
+"origin": "中国、日本、朝鲜半岛、俄罗斯远东、尼泊尔、不丹和印度",
+"season": null,
+"home": false,
+"care": null,
+"persona": "我一辈子不长绿叶，也不晒太阳，吃的全靠地下的蜜环菌送上门。地面上能看到的，只有初夏冒出来的一根橙黄色花茎。",
+"facts": [
+"它没有绿叶，不能进行光合作用。蜜环菌的菌丝侵入它的块茎，它再把菌丝消化掉，从中获得养分。它的种子萌发也要靠真菌，主要是几种小菇属真菌。",
+"一个蒴果里有 2～4 万粒粉末一样细的种子。人工栽培时，先把蜜环菌接种到截好的栎、桦等硬木段上，再把天麻种在菌材旁边。",
+"《神农本草经》叫它“赤箭”。它的花茎直立、没有绿叶，多为橙黄色，栽培最广的红天麻花茎是橙红色。它是国家二级重点保护野生植物，也列在《濒危野生动植物种国际贸易公约》（CITES）附录 II。"
+],
+"kin": {
+"text": "兰科，和蝴蝶兰、春兰、鹭兰同科",
+"ids": [
+"moth",
+"cymbidium",
+"egretorchid"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Gastrodia_elata",
+"https://zh.wikipedia.org/wiki/天麻",
+"https://www.iplant.cn/info/Gastrodia%20elata",
+"https://zh.wikipedia.org/wiki/蜜環菌",
+"https://zh.wikipedia.org/wiki/国家重点保护野生植物名录"
+],
+"photo": {
+"src": "photos/gastrodia.jpg",
+"w": 720,
+"h": 960,
+"c": "#4d602d",
+"author": "Qwert1234",
+"license": "Public domain",
+"page": "https://commons.wikimedia.org/wiki/File:Gastrodia_elata_1.JPG"
+}
+},
+{
+"id": "cocodemer",
+"cn": "复椰子",
+"latin": "Lodoicea maldivica",
+"family": "棕榈科",
+"cat": "odd",
+"rarity": "legend",
+"alias": [
+"巨籽棕",
+"海椰子",
+"海底椰"
+],
+"wiki_en": "Lodoicea",
+"origin": "塞舌尔普拉兰岛和屈里厄斯岛特有",
+"season": null,
+"home": false,
+"care": null,
+"persona": "我的大叶子像一个个漏斗，下雨时把落在叶上的花粉和碎屑冲到树脚下，给我自己和落在脚边的孩子施肥。",
+"facts": [
+"它的种子是植物界最大、最重的。果实直径 40～50 厘米，重达几十公斤，要好几年才成熟（各处记载从 6 年到 10 年不等）。",
+"1768 年以前，人们只在马尔代夫等地的海滩上捡到漂来的果壳，以为它长在海底的树上，“海椰子”和学名里的 maldivica（马尔代夫的）都由此而来。其实新鲜果实太重，浮不起来，能漂走的只有腐烂中空的果壳。",
+"野生的只剩塞舌尔的普拉兰岛和屈里厄斯岛，2019 年约有 8000 株成年树，被 IUCN 列为濒危。中国市场上叫“泰国海底椰”的东西其实是糖棕，不是它。"
+],
+"kin": {
+"text": "棕榈科，和散尾葵、袖珍椰子、棕竹同科",
+"ids": [
+"arecapalm",
+"parlourpalm",
+"rhapis"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Lodoicea",
+"https://zh.wikipedia.org/wiki/海椰子",
+"https://www.iplant.cn/info/Lodoicea%20maldivica"
+],
+"photo": {
+"src": "photos/cocodemer.jpg",
+"w": 960,
+"h": 655,
+"c": "#695c53",
+"author": "NorbertNagel",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Coco_de_Mer_-_Le_Jardin_du_Roi_-_01.jpg"
+}
+},
+{
+"id": "cobralily",
+"cn": "眼镜蛇瓶子草",
+"latin": "Darlingtonia californica",
+"family": "瓶子草科",
+"cat": "odd",
+"rarity": "rare",
+"alias": [
+"加州瓶子草",
+"眼镜蛇草"
+],
+"wiki_en": "Darlingtonia californica",
+"origin": "美国加利福尼亚州北部和俄勒冈州西南部",
+"season": null,
+"home": false,
+"care": null,
+"persona": "我住在美国西海岸常年流着冷水的山间沼泽里，根得一直泡在凉水里。捕虫管顶上那个兜帽，加上垂下来的分叉“舌头”，让我看起来像一条立起来的眼镜蛇。",
+"facts": [
+"管状叶的顶端弯成兜帽，下面垂着一片分叉的叶片，像蛇的毒牙或舌头。兜帽上有许多半透明的斑块，虫子把它们当成出口，撞来撞去累了，就掉进管底。",
+"它不接雨水，而是把根吸上来的水分泌进捕虫管，自己调节管里的水位。过去人们以为它不产消化酶，全靠细菌分解猎物；后来发现它至少会分泌一种蛋白酶。",
+"它只生长在常年有冷水流过的沼泽和渗水坡上，常长在对多数植物有害的蛇纹岩土上。它的根怕热，栽培者夏天会在盆面放冰块降温。1841 年威尔克斯探险队在沙斯塔山发现它，属名纪念植物学家威廉·达林顿。"
+],
+"kin": {
+"text": "瓶子草科，和紫瓶子草同科；瓶子草科在杜鹃花目，和杜鹃、茶同目",
+"ids": [
+"sarracenia",
+"azalea",
+"tea"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Darlingtonia_californica",
+"https://zh.wikipedia.org/wiki/眼鏡蛇瓶子草",
+"https://www.iplant.cn/info/Darlingtonia%20californica"
+],
+"photo": {
+"src": "photos/cobralily.jpg",
+"w": 960,
+"h": 720,
+"c": "#696c3e",
+"author": "NoahElhardt (talk · contribs)",
+"license": "CC BY 2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Darlingtonia_californica_ne1.JPG"
+}
+},
+{
+"id": "butterwort",
+"cn": "墨兰捕虫堇",
+"latin": "Pinguicula moranensis",
+"family": "狸藻科",
+"cat": "odd",
+"rarity": "uncommon",
+"alias": [
+"捕虫堇",
+"波多西捕虫堇"
+],
+"wiki_en": "Pinguicula moranensis",
+"origin": "墨西哥、危地马拉、洪都拉斯和萨尔瓦多",
+"season": null,
+"home": true,
+"care": {
+"light": 2,
+"water": 2,
+"diff": 2,
+"every": 3,
+"tip": "放在明亮的窗边，用纯净水或雨水浇。生长期盆土保持湿润但别积水；冬天它换成不捕虫的小叶时要很少浇水。叶面的黏液能粘住家里的小飞虫。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+},
+"persona": "我的叶子摸上去油油黏黏的，那是专门粘小飞虫的胶。到了冬天，我就收起捕虫叶，缩成一团肉肉的小莲座。",
+"facts": [
+"它一年换两种样子：夏天长出平铺的大叶，叶面密布带柄的黏液腺，能粘住小飞虫，再由贴着叶面的消化腺分解、吸收；冬天换成一团不捕虫的肉质小叶，节省能量。",
+"属名 Pinguicula 来自拉丁语 pinguis（“肥”），说的是叶面油亮的质感。它的花梗上也长着腺毛，同样能粘住虫子。",
+"1799 到 1804 年间，洪堡和邦普兰在墨西哥伊达尔戈州的墨兰矿山（Mina de Morán）附近采到它，种加词 moranensis 和中文名“墨兰”都由此而来。它是栽培最普遍的捕虫堇之一。"
+],
+"kin": {
+"text": "狸藻科，和狸藻同科；狸藻科在唇形目，和薄荷、罗勒同目",
+"ids": [
+"bladderwort",
+"mint",
+"basil"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Pinguicula_moranensis",
+"https://zh.wikipedia.org/wiki/墨蘭捕蟲堇",
+"https://www.iplant.cn/info/Pinguicula%20moranensis"
+],
+"photo": {
+"src": "photos/butterwort.jpg",
+"w": 960,
+"h": 791,
+"c": "#4f4d32",
+"author": "Noah Elhardt",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pinguicula_moranensis.jpg"
+}
+},
+{
+"id": "horsetail",
+"cn": "问荆",
+"latin": "Equisetum arvense",
+"family": "木贼科",
+"cat": "odd",
+"rarity": "common",
+"alias": [
+"杉菜"
+],
+"wiki_en": "Equisetum arvense",
+"origin": "北半球寒带至温带；中国大部分省区都有",
+"season": null,
+"home": false,
+"care": null,
+"persona": "早春我先探出一根不绿的褐色小笔，散完孢子就倒下。等它退场，绿色的我才像一把把小扫帚冒出来。",
+"facts": [
+"同一条地下茎会长出两种茎：早春先冒出黄褐色、不含叶绿素的孢子茎，散完孢子就枯死；随后长出绿色的营养茎，侧枝一圈圈轮生，一直长到秋天下霜。",
+"它从土里吸收大量的硅，含硅 2%～3%。以前人们用它打磨锡器和木器，英文旧名叫 pewterwort（锡器草）。现在欧盟和英国批准它的水提取物作为农用杀菌剂。",
+"它对家畜有毒，尤其是马。它的地下茎能钻到 1.8 米深，割、烧都除不干净。它在 1920 年代被带进新西兰，现在那里禁止出售、传播和栽培它。"
+],
+"kin": {
+"text": "木贼科；按现在的分类，木贼也算蕨类，和铁线蕨、肾蕨、桫椤是一大家",
+"ids": [
+"maidenhair",
+"swordfern",
+"treefern"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Equisetum_arvense",
+"https://zh.wikipedia.org/wiki/问荆",
+"https://www.iplant.cn/info/Equisetum%20arvense"
+],
+"photo": {
+"src": "photos/horsetail.jpg",
+"w": 617,
+"h": 960,
+"c": "#78706c",
+"author": "Danny S.",
+"license": "CC BY-SA 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Equisetum_arvense-271.JPG"
+}
+},
+{
+"id": "clubmoss",
+"cn": "石松",
+"latin": "Lycopodium japonicum",
+"family": "石松科",
+"cat": "odd",
+"rarity": "uncommon",
+"alias": [
+"伸筋草",
+"日本石松"
+],
+"wiki_en": "Lycopodium japonicum",
+"origin": "尼泊尔至东亚温带、菲律宾和所罗门群岛；中国除华北、东北外广布",
+"season": null,
+"home": false,
+"care": null,
+"persona": "我是石松类，祖上在恐龙出现之前就长成过大片森林，后来被埋成了煤。我的孢子细得像烟，撒到火上会“轰”地一下烧起来。",
+"facts": [
+"石松类是最早出现的现存维管植物类群之一，约 4.1 亿年前就出现了。石炭纪时，鳞木等树状石松类组成大片森林，留下了许多煤层。",
+"石松类的孢子粉极细、含油多，和空气混合后很容易燃烧，现在用来制造舞台和魔术里的火焰效果，早年还当过摄影闪光粉。摄影术先驱尼埃普斯还拿它作燃料，造出了最早的内燃机之一。",
+"种加词 japonicum 是因为模式标本采自日本，但它从尼泊尔到东亚、菲律宾和所罗门群岛都有分布，在中国除华北、东北外几乎都能见到。中药里叫它“伸筋草”。"
+],
+"kin": {
+"text": "石松科；石松类和卷柏同属古老的石松类植物",
+"ids": [
+"selaginella"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Lycopodium_japonicum",
+"https://zh.wikipedia.org/wiki/日本石松",
+"https://zh.wikipedia.org/wiki/石松類",
+"https://en.wikipedia.org/wiki/Lycopodium_powder",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17523170-1"
+],
+"photo": {
+"src": "photos/clubmoss.jpg",
+"w": 956,
+"h": 960,
+"c": "#3e3c31",
+"author": "Carlquist, Sherwin John, 1930-2021",
+"license": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:(Waldsteinia_ternata_and_Lycopodium_japonicum_in_Mount_Norikura,_Japan)_-_DPLA_-_0cdbef1f4e530c0cfd9e0c49081c1d31.jpg"
+}
+},
+{
+"id": "egretorchid",
+"cn": "鹭草",
+"latin": "Pecteilis radiata",
+"family": "兰科",
+"cat": "odd",
+"rarity": "rare",
+"alias": [
+"鹭兰",
+"狭叶白蝶兰",
+"日本鹭草"
+],
+"wiki_en": "Pecteilis radiata",
+"origin": "日本、朝鲜半岛和俄罗斯远东；中国仅见于河南西部",
+"season": {
+"months": [
+7,
+8
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 3,
+"water": 3,
+"diff": 3,
+"every": 1,
+"tip": "块茎种在湿润的水苔里，生长期放在光照充足处，水苔不能干。花后叶子枯黄就进入休眠，把新块茎放在微湿的水苔里阴凉处过冬，来年春天再种。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+},
+"persona": "我开花时像一只张开翅膀的小白鹭，翅膀边缘撕成了一缕缕流苏。晚上有天蛾悬停在我面前，把长嘴伸进我身后那根细管里喝蜜。",
+"facts": [
+"白色唇瓣深裂成三片，两侧裂片的外缘撕成长长的流苏，整朵花像一只展翅的白鹭。唇瓣后面垂着一根 2.5～4 厘米长的细距，蜜就藏在距的末端。",
+"在日本近畿的研究中，研究者用摄像机拍到天蛾在花前悬停，把长喙伸进距里吸蜜。由于生境被破坏和过度采挖，它在日本被列为近危（NT）。",
+"《中国植物志》只记录到它分布在河南栾川老君山海拔约 1500 米的林下草地。它是东京世田谷区的区花。POWO 现在接受的学名是 Pecteilis radiata，园艺界常用的 Habenaria radiata 是它的异名。"
+],
+"kin": {
+"text": "兰科，和天麻、春兰、蝴蝶兰同科",
+"ids": [
+"gastrodia",
+"cymbidium",
+"moth"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Pecteilis_radiata",
+"https://www.iplant.cn/info/Pecteilis%20radiata",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7795838/",
+"https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649919-1"
+],
+"photo": {
+"src": "photos/egretorchid.jpg",
+"w": 960,
+"h": 768,
+"c": "#4b4b3a",
+"author": "Alpsdake",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pecteilis_radiata_(flower).jpg"
+}
+},
+{
+"id": "tumbleweed",
+"cn": "刺沙蓬",
+"latin": "Salsola tragus",
+"family": "苋科",
+"cat": "odd",
+"rarity": "uncommon",
+"alias": [
+"刺蓬",
+"风滚草"
+],
+"wiki_en": "Salsola tragus",
+"origin": "欧亚大陆（中亚、西南亚和东南欧）；中国北方的沙地和戈壁也有",
+"season": null,
+"home": false,
+"care": null,
+"persona": "秋天我会从根上断开，团成一个球让风推着跑，边滚边撒种子。在美国荒原上滚来滚去的风滚草，最常见的就是我。",
+"facts": [
+"果实成熟时，整株植物枯干变脆，茎基在大风里折断，整团植株就被风推着滚走，一路撒下种子。一棵大株能结约 20 万粒种子。",
+"它在 19 世纪 70 年代混在俄国的亚麻种子里传进美国南达科他州，很快成为北美到处可见的入侵杂草。干枯的团块很容易着火，有风时会带着火越过防火带，甚至点燃房屋。",
+"它不和菌根真菌共生，土壤里的菌根真菌侵入它的根反而会伤害甚至杀死它，所以它最容易在表土被破坏的荒地上占据优势。美国“沙尘暴”年代干草歉收，农民曾拿它喂牛。"
+],
+"kin": {
+"text": "苋科（旧称藜科），和鸡冠花同科；同在石竹目的还有马齿苋、紫茉莉",
+"ids": [
+"celosia",
+"purslane",
+"fouroclock"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Salsola_tragus",
+"https://zh.wikipedia.org/wiki/刺沙蓬",
+"https://www.iplant.cn/info/Salsola%20tragus"
+],
+"photo": {
+"src": "photos/tumbleweed.jpg",
+"w": 960,
+"h": 720,
+"c": "#827969",
+"author": "Forest &amp; Kim Starr",
+"license": "CC BY 3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Starr_070313-5636_Salsola_tragus.jpg"
+}
+},
+{
+"id": "bottletree",
+"cn": "岩生酒瓶树",
+"latin": "Brachychiton rupestris",
+"family": "锦葵科",
+"cat": "odd",
+"rarity": "uncommon",
+"alias": [
+"昆士兰瓶干树",
+"澳洲佛肚树",
+"昆士兰瓶树"
+],
+"wiki_en": "Brachychiton rupestris",
+"origin": "澳大利亚昆士兰州中部特有",
+"season": null,
+"home": true,
+"care": {
+"light": 3,
+"water": 1,
+"diff": 1,
+"every": 10,
+"tip": "要全日照和排水好的土，耐旱怕涝，宁干勿湿。它不耐寒，长江流域冬天要搬进室内。种荚里的种子包着刺激皮肤的绒毛，取种要戴手套。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+},
+"persona": "我把水存在鼓鼓的树干里，像抱着一只大酒桶。旱季我干脆把叶子落光，靠肚子里的存货过日子。",
+"facts": [
+"树干中段鼓得像酒桶，胸径可达 3.5 米。1848 年探险家米切尔在昆士兰见到它，写道树干中间鼓出来，粗得差不多是地面处的两倍。幼树要长到 5～8 年才看得出瓶子的形状。",
+"原住民会吃幼株的根和树干伤口流出的汁液，还用它的纤维织网。干旱时，农民会把整棵树砍倒，剥开树皮，用里面富含能量的软髓喂牛。",
+"昆士兰小镇罗马（Roma）有一条瓶树大道，种于 1918～1920 年，每棵树代表一位在第一次世界大战中阵亡的本地男子，共 93 位。"
+],
+"kin": {
+"text": "锦葵科梧桐亚科，和梧桐同亚科；也和猴面包树、木棉、发财树同科",
+"ids": [
+"parasol",
+"baobab",
+"kapok",
+"pachira"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Brachychiton_rupestris",
+"https://zh.wikipedia.org/wiki/昆士蘭瓶幹樹",
+"https://www.iplant.cn/info/Brachychiton%20rupestris"
+],
+"photo": {
+"src": "photos/bottletree.jpg",
+"w": 720,
+"h": 960,
+"c": "#616c47",
+"author": "Agnieszka Kwiecień, Nova",
+"license": "CC BY-SA 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Brachychiton_rupestris_Brachychiton_skalny_2023-02-24_02.jpg"
+}
+},
+{
+"id": "medinilla",
+"cn": "宝莲灯",
+"latin": "Medinilla magnifica",
+"family": "野牡丹科",
+"cat": "odd",
+"rarity": "uncommon",
+"alias": [
+"粉苞酸脚杆",
+"宝莲花",
+"珍珠宝莲"
+],
+"wiki_en": "Medinilla magnifica",
+"origin": "菲律宾",
+"season": {
+"months": [
+6,
+7,
+8
+],
+"type": "花期"
+},
+"home": true,
+"care": {
+"light": 2,
+"water": 2,
+"diff": 3,
+"every": 5,
+"tip": "喜欢明亮的散射光，怕夏天烈日直晒。要湿度高，可以把盆放在铺满湿石子的托盘上。气温低于 15℃ 就会受伤，长江流域冬天要放在温暖的室内。生长期适量浇水，冬天少浇。ASPCA 的猫狗毒性植物库里查不到它，毒性不明，别让猫狗啃。"
+},
+"persona": "在老家，我长在大树的树杈上，不吸树的养分，只吃积在树杈里的落叶和苔藓。到了花店，人们看中的是我那一串串粉红色的大苞片。",
+"facts": [
+"在菲律宾，它是附生植物，长在大树的枝杈上。它靠积在树杈里的落叶、苔藓等腐殖质获取养分，不从树上吸养分，不是寄生植物。",
+"下垂的花序可长达 50 厘米，挂着粉红色的大苞片，真正的花只有 2.5 厘米左右，粉红、红或紫色。它获得过英国皇家园艺学会的花园优异奖（AGM）。",
+"比利时国王博杜安很喜欢它，在王家温室里大量栽培，它还被印上了 10000 比利时法郎纸币。属名纪念 1820 年时的马里亚纳群岛总督梅迪尼利亚（José de Medinilla y Pineda）。"
+],
+"kin": {
+"text": "野牡丹科在桃金娘目，和紫薇、石榴、千屈菜、小叶榄仁同目",
+"ids": [
+"crapemyrtle",
+"pomegranate",
+"loosestrife",
+"terminalia"
+]
+},
+"poem": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Medinilla_magnifica",
+"https://www.rhs.org.uk/plants/11004/rose-grape/details",
+"https://www.iplant.cn/info/Medinilla%20magnifica"
+],
+"photo": {
+"src": "photos/medinilla.jpg",
+"w": 640,
+"h": 960,
+"c": "#524a4a",
+"author": "Flocci Nivis",
+"license": "CC BY 4.0",
+"page": "https://commons.wikimedia.org/wiki/File:20260317_Medinilla_magnifica_02.jpg"
+}
 }
 ];
 window.QUIZ = [
