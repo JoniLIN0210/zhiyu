@@ -792,8 +792,9 @@ function mineCard(g, i) {
     sub = `每 ${g.every} 天浇水 · <span class="${left <= 0 ? 'due' : ''}">${left <= 0 ? (left < 0 ? `晚了 ${-left} 天` : '今天该浇了') : `${left} 天后浇水`}</span>`;
     acts = `<div class="card-acts"><button data-w="${g.gid}">${ic('drop', 'style="width:13px;height:13px"')}浇好了</button><button data-end="${g.gid}">不养了</button></div>`;
   } else {
-    fig = `养过 · ${dot(start)}–${dot(g.ended || g.last)}`;
-    sub = `一共养了 ${span(start, g.ended || g.last)} 天${p && p.cn !== g.name ? ' · ' + esc(p.cn) : ''}`;
+    const end = g.ended || g.last, known = start !== end;
+    fig = known ? `养过 · ${dot(start)}–${dot(end)}` : '养过';
+    sub = `${known ? `一共养了 ${span(start, end)} 天` : `${ymd(parse(end))} 记下`}${p && p.cn !== g.name ? ' · ' + esc(p.cn) : ''}`;
     acts = `<div class="card-acts"><button data-again="${g.gid}">又养上了</button></div>`;
   }
   return `<div class="item hov sr mc" data-id="${g.gid}" style="transition-delay:${(i % 4) * 60}ms">
@@ -1100,7 +1101,49 @@ const gJournal = g => g.jid && S.journal.find(j => j.jid === g.jid);
 const gImg = g => { const j = gJournal(g), p = plantOf(g.plantId);
   return g.pic ? ownImg('g:' + g.gid, g.name) : j && (j.photo || j.pic) ? jImg(j, g.name) : p ? img(p) : `<div class="noimg">${esc((g.name || '?')[0])}</div>`; };
 // 点开在养的植物：图鉴里有就打开图鉴页，否则打开当初那页遇见手记
-const openGarden = g => { const p = plantOf(g.plantId), j = gJournal(g); if (p) openDetail(p.id); else if (j) openEntry(j); else toast(`<b>${esc(g.name)}</b> 不在图鉴里，记一次遇见时勾上「我在养」，就会有自己的一页`); };
+function openGarden(g) {
+  const p = plantOf(g.plantId), j = gJournal(g), past = g.status === 'past';
+  const start = g.added || (g.log && g.log[0]) || g.last, end = g.ended || g.last, left = waterLeft(g);
+  const line = past ? (start !== end ? `${ymd(parse(start))} – ${ymd(parse(end))} · 一共养了 ${span(start, end)} 天` : `${ymd(parse(end))} 记下`)
+    : `${ymd(parse(start))} 开始养 · 养了 ${span(start, iso(today()))} 天 · ${left <= 0 ? (left < 0 ? `浇水晚了 ${-left} 天` : '今天该浇水了') : `${left} 天后浇水`}`;
+  const sh = openSheet(`<div class="gs-h"><div class="ph">${gImg(g)}</div><div><span class="kicker spot">${past ? '养过' : '正在养'}${p ? ' · ' + esc(p.cn) : ' · 图鉴外'}</span><h2>${esc(g.name)}</h2><p>${line}</p></div></div>
+    ${past ? '' : `<button class="btn ink" id="gsW">${ic('drop')}浇好了</button>`}
+    <div class="sec-t">修改</div>
+    <div class="field"><label>昵称</label><input id="gsName" value="${esc(g.name)}" maxlength="30"></div>
+    ${past ? '' : `<div class="field"><label>几天浇一次</label><input id="gsEvery" type="number" min="1" value="${g.every}"></div>`}
+    <div class="gs-dates"><div class="field"><label>开始养</label><input id="gsAdd" type="date" value="${start}" max="${iso(today())}"></div>
+      ${past ? `<div class="field"><label>不养了</label><input id="gsEnd" type="date" value="${end}" max="${iso(today())}"></div>` : ''}</div>
+    <button class="btn out" id="gsSave">${ic('check')}保存修改</button>
+    <div class="sec-t">更多</div>
+    ${p ? `<button class="opt" id="gsP"><span class="oi">${ic('book')}</span><span><b>翻到图鉴这一页</b><small>${esc(p.cn)} · 习性和养护</small></span></button>` : ''}
+    ${j ? `<button class="opt" id="gsJ"><span class="oi">${ic('img')}</span><span><b>翻开那页遇见手记</b><small>${ymd(parse(j.date))}${j.place ? ' · ' + esc(j.place) : ''}</small></span></button>` : ''}
+    <button class="opt" id="gsMove"><span class="oi">${ic('turn')}</span><span><b>${past ? '又养上了' : '不养了'}</b><small>${past ? '移回「正在养」，从今天开始重新提醒浇水' : '移到「养过」，记下今天是最后一天'}</small></span></button>
+    <button class="opt danger" id="gsDel"><span class="oi">${ic('close')}</span><span><b>删除这条记录</b><small>从「${past ? '养过' : '正在养'}」里删掉${g.pic ? '，连同配的照片' : ''}；遇见手记和图鉴点亮都不受影响</small></span></button>`);
+  hydrate(sh);
+  const done = msg => { save(); closeSheet(); rerender(); toast(msg); };
+  if (!past) $('#gsW', sh).onclick = () => { g.last = iso(today()); g.log = [...(g.log || []), g.last].slice(-60); done(`给 <b>${esc(g.name)}</b> 浇好水了`); };
+  $('#gsSave', sh).onclick = () => {
+    const a = $('#gsAdd', sh).value, e = past ? $('#gsEnd', sh).value : '';
+    if (e && a && a > e) { toast('开始养的日子要早于不养的日子'); return; }
+    g.name = $('#gsName', sh).value.trim() || g.name;
+    if (!past) g.every = Math.max(1, +$('#gsEvery', sh).value || g.every);
+    if (a) g.added = a;
+    if (e) g.ended = e;
+    done('改好了');
+  };
+  if (p) $('#gsP', sh).onclick = () => { closeSheet(); openDetail(p.id); };
+  if (j) $('#gsJ', sh).onclick = () => { closeSheet(); openEntry(j); };
+  $('#gsMove', sh).onclick = () => {
+    if (past) { g.status = 'growing'; delete g.ended; g.last = iso(today()); done(`<b>${esc(g.name)}</b> 回到了「正在养」`); }
+    else { g.status = 'past'; g.ended = iso(today()); done(`<b>${esc(g.name)}</b> 移到了「养过」`); }
+  };
+  $('#gsDel', sh).onclick = () => {
+    if (!confirm(`删除「${g.name}」这条记录？${g.pic ? '配的照片也会一起删掉，' : ''}不能恢复。`)) return;
+    S.garden = S.garden.filter(x => x !== g);
+    if (g.pic) PHOTOS.del('g:' + g.gid);
+    done(`已删除「${esc(g.name)}」`);
+  };
+}
 function hydrate(root) {
   $$('img[data-jp]', root).forEach(im => { if (im.getAttribute('src')) return; PHOTOS.url(im.dataset.jp).then(u => { if (u) im.src = u; }).catch(() => {}); });
 }
@@ -1185,11 +1228,15 @@ async function compose(file) {
         <div id="cGuessBox"></div>
         <div class="field"><label>在哪儿遇见的 · 选填</label><input id="cPlace" placeholder="比如：小区门口、西湖边" maxlength="30"></div>
         <div class="field"><label>写一句 · 选填</label><input id="cNote" placeholder="比如：先闻到香味，才找到它" maxlength="80"></div>
-        <label class="cmp-own"><input type="checkbox" id="cOwn"><span class="sw"><i></i></span><span><b>这是我自己在养的</b><small>同时加进「正在养」，按时提醒浇水</small></span></label>
+        <div class="cmp-own"><span><b>和它的关系</b><small id="cOwnTip">路上遇见的，只记进遇见手记</small></span>
+          <div class="seg" id="cOwn" role="radiogroup">${[['', '只是遇见'], ['growing', '我在养'], ['past', '我养过']].map(([k, n], i) => `<button type="button" role="radio" aria-checked="${!i}" data-own="${k}" class="${i ? '' : 'on'}">${n}</button>`).join('')}</div></div>
       </div>
     </div>
     <div class="a-actions"><button class="btn ink" id="cBind">${ic('book')}装订成页</button></div>`);
   const inp = $('#cName', el), box = $('#cGuessBox', el);
+  let own = '';
+  const OWN_TIP = { '': '路上遇见的，只记进遇见手记', growing: '同时加进「正在养」，按时提醒浇水', past: '同时记进「养过」，开始和结束的日子之后可以改' };
+  $$('[data-own]', el).forEach(b => b.onclick = () => { own = b.dataset.own; $$('[data-own]', el).forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-checked', x === b); }); $('#cOwnTip', el).textContent = OWN_TIP[own]; });
   const setLink = (p, manual) => { picked = p; $('#cLink', el).innerHTML = linkHTML(p); if (manual) { guessed = false; guessLatin = ''; $$('[data-g]', box).forEach(x => x.classList.remove('on')); } };
   nameSuggest(inp, $('#cSug', el), setLink);
   const drawGuessBtn = () => {
@@ -1237,10 +1284,15 @@ async function compose(file) {
     ov.close();
     const saved = record(j);
     let owned = '';
-    if ($('#cOwn', el).checked) {
-      const had = p && S.garden.find(g => g.plantId === p.id && g.status !== 'past');
-      if (had) { if (!had.pic && !had.jid) had.jid = j.jid; owned = '，它本来就在「正在养」里'; }
-      else { const dd = iso(d); S.garden.push({ gid: Date.now().toString(36), plantId: p ? p.id : null, name: j.name || jName(j), every: (p && p.care && p.care.every) || 7, last: dd, log: [dd], added: dd, status: 'growing', jid: j.jid }); owned = ' · 也加进了「正在养」'; }
+    if (own) {
+      const shelf = own === 'past' ? '养过' : '正在养';
+      const had = p && S.garden.find(g => g.plantId === p.id && (g.status === 'past') === (own === 'past'));
+      if (had) { if (!had.pic && !had.jid) had.jid = j.jid; owned = `，它本来就在「${shelf}」里`; }
+      else {
+        const dd = iso(d), g = { gid: Date.now().toString(36), plantId: p ? p.id : null, name: j.name || jName(j), every: (p && p.care && p.care.every) || 7, last: dd, log: [dd], added: dd, status: own, jid: j.jid };
+        if (own === 'past') { g.ended = dd; g.log = []; }
+        S.garden.push(g); owned = ` · 也记进了「${shelf}」`;
+      }
       save();
     }
     closeArticle(el); rerender(); openEntry(saved);
@@ -1292,9 +1344,10 @@ function openEntry(j) {
         <p class="ent-foot">${j.story ? `遇见笔记由 AI 根据你的照片${p ? '和图鉴资料' : ''}撰写。` : ''}这一页只保存在你自己的浏览器里。</p>
       </div>
     </article>
-    <div class="a-actions"><button class="btn out" data-edit>修改</button><button class="btn ink" id="eShare">${ic('img')}存为图片</button></div>`);
+    <div class="a-actions"><button class="btn out" id="eDel">删除</button><button class="btn out" data-edit>修改</button><button class="btn ink" id="eShare">${ic('img')}存为图片</button></div>`);
   hydrate(el); bind(el);
   $$('[data-edit]', el).forEach(b => b.onclick = () => editEntry(j, el));
+  $('#eDel', el).onclick = () => delEntry(j, el);
   $('#eShare', el).onclick = () => shareCard(j);
 }
 
@@ -1329,11 +1382,15 @@ function editEntry(j, el) {
     }
     save(); closeSheet(); closeArticle(el); rerender(); openEntry(j);
   };
-  $('#xDel', sh).onclick = () => {
-    if (!confirm('删除这一页？照片和笔记会一起删掉，不能恢复。')) return;
-    S.journal = S.journal.filter(x => x !== j); if (j.pic) PHOTOS.del(j.jid);
-    save(); closeSheet(); closeArticle(el); rerender(); toast('已删除这一页');
-  };
+  $('#xDel', sh).onclick = () => delEntry(j, el);
+}
+function delEntry(j, el) {
+  const g = S.garden.find(x => x.jid === j.jid);
+  if (!confirm(`删除这一页？照片和笔记会一起删掉，不能恢复。${g ? `\n「${g.name}」在${g.status === 'past' ? '「养过」' : '「正在养」'}里的记录会留着。` : ''}`)) return;
+  S.journal = S.journal.filter(x => x !== j);
+  if (j.pic) PHOTOS.del(j.jid);
+  if (g) delete g.jid;
+  save(); closeSheet(); closeArticle(el); rerender(); toast('已删除这一页');
 }
 
 // ───────────────────────── 存为图片：1080×1440 的杂志页

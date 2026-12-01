@@ -650,14 +650,22 @@ body { overflow-x: clip; }
 .g-pic b, .cmp-own b { display: block; font-weight: 400; font-size: 14.5px; }
 .g-pic small, .cmp-own small { display: block; font-size: 12px; color: var(--fg3); margin-top: 2px; }
 #sheet .g-pic + .btn { margin-top: 26px; }
-/* 记遇见：我在养 */
-.cmp-own { display: flex; align-items: center; gap: 14px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); cursor: pointer; }
-.cmp-own input { position: absolute; opacity: 0; pointer-events: none; }
-.cmp-own .sw { position: relative; width: 40px; height: 22px; flex: 0 0 40px; border: 1px solid var(--fg); border-radius: 11px; transition: background-color .3s, border-color .3s; }
-.cmp-own .sw i { position: absolute; left: 3px; top: 3px; width: 14px; height: 14px; border-radius: 50%; background: var(--fg); transition: transform .35s var(--e-out), background-color .3s; }
-.cmp-own input:checked + .sw { background: var(--seal); border-color: var(--seal); }
-.cmp-own input:checked + .sw i { transform: translateX(18px); background: #fff; }
-.cmp-own input:focus-visible + .sw { outline: 2px solid var(--seal); outline-offset: 3px; }
+/* 记遇见：只是遇见 / 我在养 / 我养过 */
+.cmp-own { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px 20px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
+.seg { display: inline-flex; border: 1px solid var(--fg); }
+.seg button { padding: 9px 15px; font-size: 13px; letter-spacing: .04em; color: var(--fg); transition: background-color .25s, color .25s; }
+.seg button + button { border-left: 1px solid var(--fg); }
+.seg button:hover { background: rgba(0,0,0,.04); }
+.seg button.on { background: var(--fg); color: var(--bg, #fff); }
+.seg button:focus-visible { outline: 2px solid var(--seal); outline-offset: 2px; }
+/* 每盆植物自己的一页 */
+.gs-h { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 20px; align-items: center; }
+.gs-h .ph { width: 96px; height: 120px; overflow: hidden; position: relative; }
+.gs-h .ph > *, .gs-h .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gs-h h2 { margin-top: 6px; }
+.gs-h p { font-size: 13px; color: var(--fg3); margin-top: 6px; line-height: 1.7; }
+.gs-dates { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0 16px; }
+#sheet .btn.out + .sec-t, #sheet .btn.ink + .sec-t { margin-top: 34px; }
 @media (max-width: 760px) {
   .cs { margin-top: 48px; }
   .cs-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 10px; margin-top: 20px; }
@@ -676,3 +684,6 @@ body { overflow-x: clip; }
 .sy-acts .ul { font-size: 13px; }
 #sheet #syStat { margin-top: 12px; font-size: 12px; }
 @media (max-width: 760px) { .sy-box { grid-template-columns: 1fr; } .sy-qr { width: 200px; } }
+/* 手记页的「删除」：不抢眼，手机上只占自己的宽度 */
+.a-actions #eDel { color: var(--seal); border-color: currentColor; }
+@media (max-width: 760px) { .a-actions #eDel { flex: 0 0 auto; padding: 0 16px; } }
