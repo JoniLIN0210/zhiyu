@@ -266,14 +266,16 @@ const flipHTML = (k, i) => { const p = plantOf(k.plant); return `
 
 let browseSeed = 0, flipSeed = 0;
 const CHAPTERS = [['一', '今日'], ['二', '当季'], ['三', '闲读'], ['四', '图鉴']];
-// 封面底色：取照片主色，压暗、降饱和，每天随封面植物变化
-function tone(hex, l = .16, smax = .3) {
-  const n = parseInt(String(hex || '#26332b').slice(1), 16), r = (n >> 16 & 255) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255;
+// 封面底色：永远是深绿（和墨绿 #1F3B2D 同一家），只按照片主色在绿里微调——
+// 偏黄的照片落在橄榄绿，偏蓝/紫/红的落在松石绿，不会再出现蓝灰、近黑的封面
+function tone(hex) {
+  const n = parseInt(String(hex || '#1F3B2D').slice(1), 16), r = (n >> 16 & 255) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255;
   const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn;
   let h = 0; if (d) h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
   h = Math.round(h * 60 + 360) % 360;
-  const s = d ? d / (1 - Math.abs(mx + mn - 1)) : 0;
-  return `hsl(${h} ${Math.round(Math.min(s, smax) * 100)}% ${Math.round(l * 100)}%)`;
+  // 色相映射到 128°–162°（黄绿 → 青绿），饱和度和明度固定在看得出是绿的范围
+  const hue = 128 + Math.round(((h + 300) % 360) / 360 * 34);
+  return `hsl(${hue} 30% 18%)`;
 }
 // 把一句诗按标点切成分句；竖排时去掉句末标点（竖排的逗号句号很难看，古籍本来也不点）
 const clauses = s => (String(s).match(/[^，。！？；、,.!?;]+[，。！？；、,.!?;]?/g) || [s]).map(t => t.trim()).filter(Boolean);
